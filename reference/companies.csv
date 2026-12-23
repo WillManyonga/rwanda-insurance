@@ -1,0 +1,10 @@
+company_id,display_name,stream_id,segment,group,status,notes
+sanlamallianz_life_rw,SanlamAllianz Life (formerly Sanlam Vie),sanlamallianz_life_rw,life,SanlamAllianz,,
+sonarwa_life_rw,Sonarwa Life,sonarwa_life_rw,life,Sonarwa,,
+prime_life_rw,Prime Life,prime_life_rw,life,Prime,,
+sanlamallianz_general_rw,SanlamAllianz General (formerly Sanlam Assurances Generales),sanlamallianz_general_rw,non_life,SanlamAllianz,,
+prime_general_rw,Prime Insurance,prime_general_rw,non_life,Prime,,
+radiant_general_rw,Radiant,radiant_general_rw,non_life,Radiant,,
+oldmutual_general_rw,Old Mutual Insurance Rwanda (formerly UAP),oldmutual_general_rw,non_life,Old Mutual,,Renamed from UAP in 2021
+bk_general_rw,BK General Insurance,bk_general_rw,non_life,BK Group,,
+mayfair_general_rw,Mayfair,mayfair_general_rw,non_life,Mayfair,,

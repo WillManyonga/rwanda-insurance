@@ -1,0 +1,7 @@
+company_id,year,quarter,line,measure,value
+_market,2025,4,credit_life,claims,3774000000
+_market,2024,4,group_life,net_earned_premium,3900000000
+_market,2025,4,all_classes,gross_premium,252600000000
+sanlamallianz_life_rw,2025,4,group_life,gross_claims,1916628000
+sanlamallianz_general_rw,2025,4,nl_health,claims,7654264000
+bk_general_rw,2021,4,nl_motor,gross_premium,9068527000

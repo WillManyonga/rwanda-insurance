@@ -1,0 +1,23 @@
+kind,year,quarter,status,path,bytes,sha256,url
+stability_statement,2017,2,ok,bnr_mpfss_2017_04.pdf,4038095,3ee2114f4bcd6e55a72305f2e485747e1c8bdd98120a8db5770ab1f008f4275e,https://www.bnr.rw/documents/MPFSS_2017_4_Print_Final.pdf
+stability_statement,2023,4,ok,bnr_mpfss_2024_03.pdf,3084528,1aaaae949e0bc378786069ca7533f1fd8854d916316f1c4fa414d915eb40f763,https://www.bnr.rw/documents/MPFSS_March_2024_Final_Booklet.pdf
+stability_statement,2024,4,ok,bnr_mpfss_2025_03.pdf,3485316,6ceefea77beec788b2814a53f2060953f33b8b0c378af788ee27884005953675,https://www.bnr.rw/documents/MPFSS_Report_March_2025.pdf
+stability_statement,2025,4,ok,bnr_mpfss_2026_03.pdf,5439876,2f4d77f3a674dbd9bbb83f8dea44a39ecc256a3ca29ceb43e6c0c8879704ae4d,https://www.bnr.rw/documents/MPFSS_March_2026.pdf
+stability_statement,2026,2,ok,bnr_mpfss_2026_10.pdf,4160201,7aff072b7bf63e064e87f9dddd01c4fc61b7dba3eac3d571eb99256e2161f5b8,https://www.bnr.rw/documents/MPFSS_Report_October_2026.pdf
+stability_report,2022,2,ok,bnr_fsr_2022.pdf,6213026,8ad21df9296f08b61ab56d666d459175c4e787979ef14552fd091a4fc3cdb8e2,https://www.bnr.rw/documents/Annual_Financial_Stability_Report.pdf
+stability_report,2025,4,ok,bnr_fsr_2026_06.pdf,2849150,9a505c61363de398a03932f4e97f9bb6fc20299e2a89deba2d7ddf0385c1e653,https://www.bnr.rw/documents/Annual_Financial_Stability_Report__June_2026.pdf
+annual_report,2019,2,ok,bnr_ar_2019.md,464398,ee5e5d9eb1863d1b7b63e3c20d3e6790c58bfd3ca7ea575a7ef5ab21421a10d9,https://www.bnr.rw/documents/Annual_Report_2018_and_2019.pdf
+annual_report,2022,2,ok,bnr_ar_2022.md,490271,a78bd18a62132afe94112fcf2a72e878d5947b6f5ab9d1cb7dac2347562b58e4,https://www.bnr.rw/documents/Annual_Report_2021_22_Web_English_Versio.pdf
+insurer_accounts,2021,,ok,insurer_sanlam_life_2021.md,169058,7d024a43567c271da6c2e12c23421bb524560e6a1a326ff1e2be0436971b1a83,https://rw.sanlamallianz.com/uploads/files/Audited-Financials-for-the-period-ended-31-December-2021.pdf
+insurer_accounts,2023,,ok,insurer_sanlam_life_2023.md,281623,7e1b95f4596005b825c9b834cb82e167674d20d2cdc9f74b35878880d104ce08,https://rw.sanlamallianz.com/uploads/files/Sanlam%20Vie%20signed%20financial%20statements%202023.pdf
+insurer_accounts,2025,,ok,insurer_sanlam_life_2025.md,271611,fa886896b9539ccd95aec56844875265f7ef6b3e4df632a6c467ca1090916b4c,https://rw.sanlamallianz.com/uploads/files/Audited-Financial-Statements-2025-Sanlam-Allianz-Life-Insurance-Plc.pdf
+insurer_accounts,2023,,ok,insurer_sanlam_gi_2023.md,215351,4b47b9f80904b3a39dce22ea52cfd4fab26ac07ce8f27d76ba425aa0fb6e79d7,https://rw.sanlamallianz.com/uploads/files/sanlam-assurance-generale-plc-signed-fs-2023.pdf
+insurer_accounts,2025,,ok,insurer_sanlam_gi_2025.md,210107,a3efdf1e990464f96447fb911f6b6b278b5be4683cc7b66a97558b43813a982b,https://rw.sanlamallianz.com/uploads/files/Annuel-report-and-financial-statements-2025.pdf
+insurer_accounts,2025,,ok,insurer_sonarwa_life_2025.md,260573,e171fba2d768eb5486360bbb044648d94ec573df30c57a79e661ac5919da36d5,https://api.sonarwalife.co.rw/uploads/Annual_Report_and_Audited_Financial_Statements_for_the_Year_Ended_32_December_2025_ed3e2f15e1.pdf
+insurer_accounts,2025,,ok,insurer_prime_general_2025.md,140027,65647d4f80daf4ddcad1252d1efa0dbcb58abaf5203ae0d29d87a36f5d7defd4,https://spipimg.igihe.com/pdf/audited-financial_-statements.pdf
+insurer_accounts,2025,,ok,insurer_omir_2025.pdf,2795937,f93643f28fb697f5bab4158f0e6d96f59c602f93749b633b7415af3fb6e10c14,https://www.oldmutual.rw/om-docs/blt70d2bd6b9048149a/OMIR_Financial_Statements_2025.pdf
+insurer_accounts,2024,,ok,insurer_omir_2024.md,101378,296211c2eacaa1a45461570ba6ee16d4d8c4053382e288d80bb4932c5530ebc3,https://www.oldmutual.rw/om-docs/blt9bf018500483648c/Integrated_Report_2024.pdf
+insurer_accounts,2025,,ok,insurer_mayfair_2025.pdf,3284218,566c471aaf0f43119b855d4eae07a994607c18084a6a376ecd159c5919b103af,https://rw.mayfairinsurance.africa/wp-content/uploads/2026/05/MICR-Integrated-Annual-Report-for-2025-1.pdf
+insurer_accounts,2023,,ok,insurer_bk_2023.md,244616,b9a76666c0de0a4cd97212668be348216e56738700a79ab6f503bbef4c8547cc,https://www.bkinsurance.rw/reports_categories/2023/bkgi-signed-financials-2023
+insurer_accounts,2025,,ok,insurer_bk_2025.md,250072,a9e74a498416a0f4e614158c0edd9511b68e72be2257c3663a9bcb0e44c05115,https://www.bkinsurance.rw/reports_categories/2025/bkgi-audited-financial-statements-for-2025
+insurer_accounts,2025,,ok,insurer_short_statements.md,1468,c5beb0ea57884ab9f380601dee40635a182e87129291bf9332b45575c8bf7b12,"several, listed in the file"

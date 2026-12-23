@@ -1,0 +1,57 @@
+{
+  "name": "Rwanda",
+  "iso3": "RWA",
+  "regulator": "National Bank of Rwanda (BNR)",
+  "regulator_url": "https://www.bnr.rw",
+  "currency": "RWF",
+  "unit_multiplier": 1,
+  "strict": true,
+  "partial_insurers": true,
+  "highlight_company": "sanlamallianz_life_rw",
+  "detail_lines": [],
+  "segment_labels": {
+    "medical_aid": "Public medical insurers (RSSB, MMI)",
+    "all": "All private insurers"
+  },
+  "line_labels": {
+    "individual_life": "Ordinary and traditional life",
+    "group_life": "Term and group life",
+    "credit_life": "Credit life",
+    "funeral": "Funeral and others",
+    "medical_aid": "Public medical insurance",
+    "all_classes": "All private insurers",
+    "nl_bonds": "Guarantees and bonds",
+    "nl_health": "Medical",
+    "nl_accident": "Accident and health",
+    "nl_other": "Miscellaneous, micro and theft",
+    "nl_marine_aviation": "Transportation (marine and aviation)"
+  },
+  "source_label": "the National Bank of Rwanda's financial stability reports and insurers' own published accounts",
+  "amounts_note": "As printed by BNR and by the insurers.",
+  "notes": [
+    "Source for the market: BNR's Monetary Policy and Financial Stability Statements (August 2017, March 2024, March 2025, March 2026, October 2026). Source for insurers: the accounts they publish themselves. BNR does not publish figures by insurer.",
+    "Full-year market figures run from 2021, and products from 2022. BNR prints only half-years to June for 2013 to 2019; those are kept as separate June figures. From 2018 to 2022 they are partial (premium for June 2018 and 2019, and claims rounded to a billion).",
+    "Life and non-life here are private insurers. The two public medical insurers (RSSB Medical and MMI) are their own segment, and BNR's statement for all private insurers together is another.",
+    "The life and non-life totals are the sum of BNR's products. They are 3% to 8% below BNR's total for all private insurers; the reports do not say why, though microinsurance, captive, HMO and mutual insurers may be outside the product tables.",
+    "Risk loss ratio: BNR prints claims and net earned premium for credit life and for term life. Term life is shown as 'Term and group life', because BNR has no separate group life product; which product group schemes are reported under needs confirming.",
+    "Life claims for ordinary and traditional life include all claims BNR counts for those products.",
+    "Insurer market shares are approximate: from 2022 most accounts show IFRS 17 insurance revenue instead of premium, and they are set against BNR's gross written premium. Revenue leaves out savings deposits, so life shares are too low.",
+    "Only 9 of the 16 private insurers are covered. Sonarwa General, MUA Rwanda and the micro, captive, HMO and mutual insurers have no figures here (MUA publishes accounts, but its site could not be reached).",
+    "SanlamAllianz Life: from 2022 the accounts give revenue and claims for ordinary, credit and group life. Credit life claims for 2024 are printed as a release (minus Frw 167m), so its 2024 ratio is negative. For 2020 and 2021 claims are life and death claims after reinsurance; all benefits, with surrenders and reserve movements, are a separate measure.",
+    "SanlamAllianz General (2022 to 2025) and BK General (2021 and 2022) publish premium, claims and expenses by class.",
+    "Radiant's 2024 insurance service expenses are left out: the copy available does not agree with the printed result.",
+    "Underwriting expenses in BNR's table are shown as commission.",
+    "June 2025 and June 2026 are on the IFRS 17 basis; claims there are gross incurred claims."
+  ],
+  "coverage": [
+    "Market, private and public: full years 2021 to 2025; half-years to June 2013 to 2017, 2025 and 2026 (partial for 2018 to 2022).",
+    "Products with premium, net earned premium and claims: 2022 to 2025, and revenue and claims for June 2026.",
+    "Nine insurers from their accounts: SanlamAllianz Life and BK General from 2020, SanlamAllianz General from 2022, Old Mutual from 2023, the others for 2024 and 2025."
+  ],
+  "known_exceptions": [
+    "splits: _market: life + non-life 2022Q4",
+    "splits: _market: life + non-life 2023Q4",
+    "splits: _market: life + non-life 2024Q4",
+    "splits: _market: life + non-life 2025Q4"
+  ]
+}

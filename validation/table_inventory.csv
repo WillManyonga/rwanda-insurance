@@ -1,0 +1,73 @@
+source_file,year,quarter,where,title,rows_read,table_key,layout
+data/raw/bnr_ar_2019.md,2019,2,insurance,Chart: private insurance (half-year to June),2,chart_private_insurance_half_year_to_jun,figures
+data/raw/bnr_ar_2022.md,2022,2,chart 23,"Chart 23: claims, rounded to a billion (half-year to June)",5,chart_23_claims_rounded_to_a_billion_hal,figures
+data/raw/bnr_mpfss_2017_04.pdf,2017,2,77,Table 38 (half-year to June),80,table_38_half_year_to_june,figures
+data/raw/bnr_mpfss_2024_03.pdf,2021,4,64,Financial performance highlights of the insurance sector,18,financial_performance_highlights_of_the_,figures
+data/raw/bnr_mpfss_2024_03.pdf,2022,4,60,Product performance table,27,product_performance_table,figures
+data/raw/bnr_mpfss_2024_03.pdf,2022,4,60,Product performance table (derived: sum of products),3,product_performance_table_derived_sum_of,figures
+data/raw/bnr_mpfss_2024_03.pdf,2022,4,61,Product performance table,15,product_performance_table,figures
+data/raw/bnr_mpfss_2024_03.pdf,2022,4,61,Product performance table (derived: sum of products),3,product_performance_table_derived_sum_of,figures
+data/raw/bnr_mpfss_2025_03.pdf,2022,4,60,Financial performance highlights of the insurance sector,18,financial_performance_highlights_of_the_,figures
+data/raw/bnr_mpfss_2025_03.pdf,2023,4,59,Product performance table,42,product_performance_table,figures
+data/raw/bnr_mpfss_2025_03.pdf,2023,4,59,Product performance table (derived: sum of products),6,product_performance_table_derived_sum_of,figures
+data/raw/bnr_mpfss_2026_03.pdf,2023,4,68,Financial performance highlights of the insurance sector,18,financial_performance_highlights_of_the_,figures
+data/raw/bnr_mpfss_2026_03.pdf,2024,4,68,Financial performance highlights of the insurance sector,18,financial_performance_highlights_of_the_,figures
+data/raw/bnr_mpfss_2026_03.pdf,2024,4,69,Product performance table,27,product_performance_table,figures
+data/raw/bnr_mpfss_2026_03.pdf,2024,4,69,Product performance table (derived: sum of products),3,product_performance_table_derived_sum_of,figures
+data/raw/bnr_mpfss_2026_03.pdf,2024,4,70,Product performance table,15,product_performance_table,figures
+data/raw/bnr_mpfss_2026_03.pdf,2024,4,70,Product performance table (derived: sum of products),3,product_performance_table_derived_sum_of,figures
+data/raw/bnr_mpfss_2026_03.pdf,2025,4,68,Financial performance highlights of the insurance sector,18,financial_performance_highlights_of_the_,figures
+data/raw/bnr_mpfss_2026_03.pdf,2025,4,69,Product performance table,27,product_performance_table,figures
+data/raw/bnr_mpfss_2026_03.pdf,2025,4,69,Product performance table (derived: sum of products),3,product_performance_table_derived_sum_of,figures
+data/raw/bnr_mpfss_2026_03.pdf,2025,4,70,Product performance table,15,product_performance_table,figures
+data/raw/bnr_mpfss_2026_03.pdf,2025,4,70,Product performance table (derived: sum of products),3,product_performance_table_derived_sum_of,figures
+data/raw/bnr_mpfss_2026_10.pdf,2026,2,71,"Table 20 (half-year to June, IFRS 17)",28,table_20_half_year_to_june_ifrs_17,figures
+data/raw/bnr_mpfss_2026_10.pdf,2026,2,72,"Table 21 (half-year to June, IFRS 17)",39,table_21_half_year_to_june_ifrs_17,figures
+data/raw/bnr_mpfss_2026_10.pdf,2026,2,72,"Table 21 (half-year to June, IFRS 17), derived",3,table_21_half_year_to_june_ifrs_17_deriv,figures
+data/raw/insurer_bk_2023.md,2022,4,statements,Statement of profit or loss / financial position,7,statement_of_profit_or_loss_financial_po,figures
+data/raw/insurer_bk_2023.md,2023,4,statements,Statement of profit or loss / financial position,7,statement_of_profit_or_loss_financial_po,figures
+data/raw/insurer_bk_2025.md,2024,4,statements,Statement of profit or loss / financial position,7,statement_of_profit_or_loss_financial_po,figures
+data/raw/insurer_bk_2025.md,2025,4,statements,Statement of profit or loss / financial position,7,statement_of_profit_or_loss_financial_po,figures
+data/raw/insurer_mayfair_2025.pdf,2024,4,statements,Statement of profit or loss / financial position,7,statement_of_profit_or_loss_financial_po,figures
+data/raw/insurer_mayfair_2025.pdf,2025,4,directors' report,Text,1,text,figures
+data/raw/insurer_mayfair_2025.pdf,2025,4,statements,Statement of profit or loss / financial position,7,statement_of_profit_or_loss_financial_po,figures
+data/raw/insurer_omir_2024.md,2023,4,statements,Statement of profit or loss / financial position,7,statement_of_profit_or_loss_financial_po,figures
+data/raw/insurer_omir_2025.pdf,2024,4,statements,Statement of profit or loss / financial position,7,statement_of_profit_or_loss_financial_po,figures
+data/raw/insurer_omir_2025.pdf,2025,4,statements,Statement of profit or loss / financial position,7,statement_of_profit_or_loss_financial_po,figures
+data/raw/insurer_prime_general_2025.md,2024,4,statements,Statement of profit or loss / financial position,7,statement_of_profit_or_loss_financial_po,figures
+data/raw/insurer_prime_general_2025.md,2025,4,statements,Statement of profit or loss / financial position,7,statement_of_profit_or_loss_financial_po,figures
+data/raw/insurer_sanlam_gi_2023.md,2022,4,appendix IV,Detailed revenue account,54,detailed_revenue_account,figures
+data/raw/insurer_sanlam_gi_2023.md,2022,4,appendix IV,Detailed revenue account (derived),18,detailed_revenue_account_derived,figures
+data/raw/insurer_sanlam_gi_2023.md,2022,4,statements,Statement of profit or loss / financial position,7,statement_of_profit_or_loss_financial_po,figures
+data/raw/insurer_sanlam_gi_2023.md,2023,4,appendix IV,Detailed revenue account,54,detailed_revenue_account,figures
+data/raw/insurer_sanlam_gi_2023.md,2023,4,appendix IV,Detailed revenue account (derived),18,detailed_revenue_account_derived,figures
+data/raw/insurer_sanlam_gi_2023.md,2023,4,statements,Statement of profit or loss / financial position,7,statement_of_profit_or_loss_financial_po,figures
+data/raw/insurer_sanlam_gi_2025.md,2024,4,appendix IV,Detailed revenue account,54,detailed_revenue_account,figures
+data/raw/insurer_sanlam_gi_2025.md,2024,4,appendix IV,Detailed revenue account (derived),18,detailed_revenue_account_derived,figures
+data/raw/insurer_sanlam_gi_2025.md,2024,4,statements,Statement of profit or loss / financial position,7,statement_of_profit_or_loss_financial_po,figures
+data/raw/insurer_sanlam_gi_2025.md,2025,4,appendix IV,Detailed revenue account,54,detailed_revenue_account,figures
+data/raw/insurer_sanlam_gi_2025.md,2025,4,appendix IV,Detailed revenue account (derived),18,detailed_revenue_account_derived,figures
+data/raw/insurer_sanlam_gi_2025.md,2025,4,statements,Statement of profit or loss / financial position,7,statement_of_profit_or_loss_financial_po,figures
+data/raw/insurer_sanlam_life_2021.md,2021,4,note 5,Gross written premium by product,16,gross_written_premium_by_product,figures
+data/raw/insurer_sanlam_life_2021.md,2021,4,statements,Statement of profit or loss / financial position,24,statement_of_profit_or_loss_financial_po,figures
+data/raw/insurer_sanlam_life_2023.md,2022,4,note 3,Insurance revenue by class,3,insurance_revenue_by_class,figures
+data/raw/insurer_sanlam_life_2023.md,2022,4,note 3,Insurance service expenses by class: claims,4,insurance_service_expenses_by_class_clai,figures
+data/raw/insurer_sanlam_life_2023.md,2022,4,statements,Statement of profit or loss / financial position,7,statement_of_profit_or_loss_financial_po,figures
+data/raw/insurer_sanlam_life_2023.md,2023,4,note 3,Insurance revenue by class,3,insurance_revenue_by_class,figures
+data/raw/insurer_sanlam_life_2023.md,2023,4,note 3,Insurance service expenses by class: claims,4,insurance_service_expenses_by_class_clai,figures
+data/raw/insurer_sanlam_life_2023.md,2023,4,statements,Statement of profit or loss / financial position,7,statement_of_profit_or_loss_financial_po,figures
+data/raw/insurer_sanlam_life_2025.md,2024,4,note 3,Insurance revenue by class,3,insurance_revenue_by_class,figures
+data/raw/insurer_sanlam_life_2025.md,2024,4,note 3,Insurance service expenses by class: claims,4,insurance_service_expenses_by_class_clai,figures
+data/raw/insurer_sanlam_life_2025.md,2024,4,statements,Statement of profit or loss / financial position,7,statement_of_profit_or_loss_financial_po,figures
+data/raw/insurer_sanlam_life_2025.md,2025,4,note 3,Insurance revenue by class,3,insurance_revenue_by_class,figures
+data/raw/insurer_sanlam_life_2025.md,2025,4,note 3,Insurance service expenses by class: claims,4,insurance_service_expenses_by_class_clai,figures
+data/raw/insurer_sanlam_life_2025.md,2025,4,statements,Statement of profit or loss / financial position,7,statement_of_profit_or_loss_financial_po,figures
+data/raw/insurer_short_statements.md,2021,4,2021,Revenue account by class,63,revenue_account_by_class,figures
+data/raw/insurer_short_statements.md,2021,4,2021,Revenue account by class (derived),9,revenue_account_by_class_derived,figures
+data/raw/insurer_short_statements.md,2021,4,2021,Statement of comprehensive income,16,statement_of_comprehensive_income,figures
+data/raw/insurer_short_statements.md,2022,4,2022,Revenue account by class,77,revenue_account_by_class,figures
+data/raw/insurer_short_statements.md,2022,4,2022,Revenue account by class (derived),11,revenue_account_by_class_derived,figures
+data/raw/insurer_short_statements.md,2024,4,statements,Statement of profit or loss / financial position,13,statement_of_profit_or_loss_financial_po,figures
+data/raw/insurer_short_statements.md,2025,4,statements,Statement of profit or loss / financial position,14,statement_of_profit_or_loss_financial_po,figures
+data/raw/insurer_sonarwa_life_2025.md,2024,4,statements,Statement of profit or loss / financial position,7,statement_of_profit_or_loss_financial_po,figures
+data/raw/insurer_sonarwa_life_2025.md,2025,4,statements,Statement of profit or loss / financial position,7,statement_of_profit_or_loss_financial_po,figures

@@ -1,0 +1,4 @@
+effective_date,event_type,from_company_id,to_company_id,stream_id,description,source_url
+2021,rename,oldmutual_general_rw,oldmutual_general_rw,oldmutual_general_rw,UAP Insurance Rwanda becomes Old Mutual Insurance Rwanda,Provided by Wilson Manyonga
+2024,rename,sanlamallianz_life_rw,sanlamallianz_life_rw,sanlamallianz_life_rw,Sanlam Vie becomes Sanlam Allianz Life (the accounts change name between June and September 2024),Insurer's published accounts
+2024,rename,sanlamallianz_general_rw,sanlamallianz_general_rw,sanlamallianz_general_rw,Sanlam Assurances Generales becomes Sanlam Allianz General (the 2023 and 2024 accounts carry different names),Insurer's published accounts

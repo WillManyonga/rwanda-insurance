@@ -1,0 +1,26 @@
+check,source_file,where,item,expected,got,gap,ok
+splits,annual,2022Q4,_market: life lines,29715000000.0,29715000000.0,0.0,1
+splits,annual,2022Q4,_market: non-life lines,114338000000.0,114338000000.0,0.0,1
+splits,annual,2022Q4,_market: life + non-life,148200000000.0,144053000000.0,-4147000000.0,0
+splits,annual,2023Q4,_market: life lines,28856000000.0,28856000000.0,0.0,1
+splits,annual,2023Q4,_market: non-life lines,139630000000.0,139630000000.0,0.0,1
+splits,annual,2023Q4,_market: life + non-life,177100000000.0,168486000000.0,-8614000000.0,0
+splits,annual,2024Q4,_market: life lines,40376000000.0,40376000000.0,0.0,1
+splits,annual,2024Q4,_market: non-life lines,165874000000.0,165874000000.0,0.0,1
+splits,annual,2024Q4,_market: life + non-life,216100000000.0,206250000000.0,-9850000000.0,0
+splits,annual,2025Q4,_market: life lines,45503000000.0,45503000000.0,0.0,1
+splits,annual,2025Q4,_market: non-life lines,188081000000.0,188081000000.0,0.0,1
+splits,annual,2025Q4,_market: life + non-life,252600000000.0,233584000000.0,-19016000000.0,0
+splits,ytd,2026Q2,_market: non-life lines,105600000000.0,105600000000.0,0.0,1
+splits,annual,2021Q4,bk_general_rw: non-life lines,12134415000.0,12134415000.0,0.0,1
+splits,annual,2022Q4,bk_general_rw: non-life lines,11057122000.0,11057123000.0,1000.0,1
+splits,annual,2022Q4,sanlamallianz_general_rw: non-life lines,20232534000.0,20232534000.0,0.0,1
+splits,annual,2023Q4,sanlamallianz_general_rw: non-life lines,23988035000.0,23988035000.0,0.0,1
+splits,annual,2024Q4,sanlamallianz_general_rw: non-life lines,27151538000.0,27151538000.0,0.0,1
+splits,annual,2025Q4,sanlamallianz_general_rw: non-life lines,27960894000.0,27960893000.0,-1000.0,1
+splits,annual,2020Q4,sanlamallianz_life_rw: life lines,13667786000.0,13667786000.0,0.0,1
+splits,annual,2021Q4,sanlamallianz_life_rw: life lines,15210596000.0,15209736000.0,-860000.0,1
+splits,annual,2022Q4,sanlamallianz_life_rw: life lines,8533144000.0,8533144000.0,0.0,1
+splits,annual,2023Q4,sanlamallianz_life_rw: life lines,12910136000.0,12910136000.0,0.0,1
+splits,annual,2024Q4,sanlamallianz_life_rw: life lines,11402586000.0,11402586000.0,0.0,1
+splits,annual,2025Q4,sanlamallianz_life_rw: life lines,14884111000.0,14884110000.0,-1000.0,1

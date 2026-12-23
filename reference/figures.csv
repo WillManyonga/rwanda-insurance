@@ -1,0 +1,1147 @@
+report,year,quarter,segment,company_id,printed_name,product,line,measure,value,file,page,table
+2021,2021,4,all,_market,,gross_premium,all_classes,gross_premium,119500000000.0,data/raw/bnr_mpfss_2024_03.pdf,64,Financial performance highlights of the insurance sector
+2021,2021,4,all,_market,,net_premium,all_classes,net_premium,90800000000.0,data/raw/bnr_mpfss_2024_03.pdf,64,Financial performance highlights of the insurance sector
+2021,2021,4,all,_market,,net_earned_premium,all_classes,net_earned_premium,82200000000.0,data/raw/bnr_mpfss_2024_03.pdf,64,Financial performance highlights of the insurance sector
+2021,2021,4,all,_market,,claims,all_classes,claims,55400000000.0,data/raw/bnr_mpfss_2024_03.pdf,64,Financial performance highlights of the insurance sector
+2021,2021,4,all,_market,,commission,all_classes,commission,4100000000.0,data/raw/bnr_mpfss_2024_03.pdf,64,Financial performance highlights of the insurance sector
+2021,2021,4,all,_market,,management_expenses,all_classes,management_expenses,26300000000.0,data/raw/bnr_mpfss_2024_03.pdf,64,Financial performance highlights of the insurance sector
+2021,2021,4,all,_market,,underwriting_result,all_classes,underwriting_result,-3700000000.0,data/raw/bnr_mpfss_2024_03.pdf,64,Financial performance highlights of the insurance sector
+2021,2021,4,all,_market,,investment_income,all_classes,investment_income,15100000000.0,data/raw/bnr_mpfss_2024_03.pdf,64,Financial performance highlights of the insurance sector
+2021,2021,4,all,_market,,profit_after_tax,all_classes,profit_after_tax,11900000000.0,data/raw/bnr_mpfss_2024_03.pdf,64,Financial performance highlights of the insurance sector
+2022,2022,4,all,_market,,gross_premium,all_classes,gross_premium,148200000000.0,data/raw/bnr_mpfss_2025_03.pdf,60,Financial performance highlights of the insurance sector
+2022,2022,4,all,_market,,net_premium,all_classes,net_premium,106500000000.0,data/raw/bnr_mpfss_2025_03.pdf,60,Financial performance highlights of the insurance sector
+2022,2022,4,all,_market,,net_earned_premium,all_classes,net_earned_premium,97000000000.0,data/raw/bnr_mpfss_2025_03.pdf,60,Financial performance highlights of the insurance sector
+2022,2022,4,all,_market,,claims,all_classes,claims,60400000000.0,data/raw/bnr_mpfss_2025_03.pdf,60,Financial performance highlights of the insurance sector
+2022,2022,4,all,_market,,commission,all_classes,commission,2900000000.0,data/raw/bnr_mpfss_2025_03.pdf,60,Financial performance highlights of the insurance sector
+2022,2022,4,all,_market,,management_expenses,all_classes,management_expenses,33700000000.0,data/raw/bnr_mpfss_2025_03.pdf,60,Financial performance highlights of the insurance sector
+2022,2022,4,all,_market,,underwriting_result,all_classes,underwriting_result,-4000000.0,data/raw/bnr_mpfss_2025_03.pdf,60,Financial performance highlights of the insurance sector
+2022,2022,4,all,_market,,investment_income,all_classes,investment_income,17900000000.0,data/raw/bnr_mpfss_2025_03.pdf,60,Financial performance highlights of the insurance sector
+2022,2022,4,all,_market,,profit_after_tax,all_classes,profit_after_tax,14800000000.0,data/raw/bnr_mpfss_2025_03.pdf,60,Financial performance highlights of the insurance sector
+2023,2023,4,all,_market,,gross_premium,all_classes,gross_premium,177100000000.0,data/raw/bnr_mpfss_2026_03.pdf,68,Financial performance highlights of the insurance sector
+2023,2023,4,all,_market,,net_premium,all_classes,net_premium,126100000000.0,data/raw/bnr_mpfss_2026_03.pdf,68,Financial performance highlights of the insurance sector
+2023,2023,4,all,_market,,net_earned_premium,all_classes,net_earned_premium,116200000000.0,data/raw/bnr_mpfss_2026_03.pdf,68,Financial performance highlights of the insurance sector
+2023,2023,4,all,_market,,claims,all_classes,claims,67800000000.0,data/raw/bnr_mpfss_2026_03.pdf,68,Financial performance highlights of the insurance sector
+2023,2023,4,all,_market,,commission,all_classes,commission,5100000000.0,data/raw/bnr_mpfss_2026_03.pdf,68,Financial performance highlights of the insurance sector
+2023,2023,4,all,_market,,management_expenses,all_classes,management_expenses,39900000000.0,data/raw/bnr_mpfss_2026_03.pdf,68,Financial performance highlights of the insurance sector
+2023,2023,4,all,_market,,underwriting_result,all_classes,underwriting_result,3400000000.0,data/raw/bnr_mpfss_2026_03.pdf,68,Financial performance highlights of the insurance sector
+2023,2023,4,all,_market,,investment_income,all_classes,investment_income,19800000000.0,data/raw/bnr_mpfss_2026_03.pdf,68,Financial performance highlights of the insurance sector
+2023,2023,4,all,_market,,profit_after_tax,all_classes,profit_after_tax,26000000000.0,data/raw/bnr_mpfss_2026_03.pdf,68,Financial performance highlights of the insurance sector
+2024,2024,4,all,_market,,gross_premium,all_classes,gross_premium,216100000000.0,data/raw/bnr_mpfss_2026_03.pdf,68,Financial performance highlights of the insurance sector
+2024,2024,4,all,_market,,net_premium,all_classes,net_premium,160100000000.0,data/raw/bnr_mpfss_2026_03.pdf,68,Financial performance highlights of the insurance sector
+2024,2024,4,all,_market,,net_earned_premium,all_classes,net_earned_premium,147200000000.0,data/raw/bnr_mpfss_2026_03.pdf,68,Financial performance highlights of the insurance sector
+2024,2024,4,all,_market,,claims,all_classes,claims,84100000000.0,data/raw/bnr_mpfss_2026_03.pdf,68,Financial performance highlights of the insurance sector
+2024,2024,4,all,_market,,commission,all_classes,commission,5100000000.0,data/raw/bnr_mpfss_2026_03.pdf,68,Financial performance highlights of the insurance sector
+2024,2024,4,all,_market,,management_expenses,all_classes,management_expenses,50200000000.0,data/raw/bnr_mpfss_2026_03.pdf,68,Financial performance highlights of the insurance sector
+2024,2024,4,all,_market,,underwriting_result,all_classes,underwriting_result,7800000000.0,data/raw/bnr_mpfss_2026_03.pdf,68,Financial performance highlights of the insurance sector
+2024,2024,4,all,_market,,investment_income,all_classes,investment_income,26800000000.0,data/raw/bnr_mpfss_2026_03.pdf,68,Financial performance highlights of the insurance sector
+2024,2024,4,all,_market,,profit_after_tax,all_classes,profit_after_tax,30200000000.0,data/raw/bnr_mpfss_2026_03.pdf,68,Financial performance highlights of the insurance sector
+2025,2025,4,all,_market,,gross_premium,all_classes,gross_premium,252600000000.0,data/raw/bnr_mpfss_2026_03.pdf,68,Financial performance highlights of the insurance sector
+2025,2025,4,all,_market,,net_premium,all_classes,net_premium,191200000000.0,data/raw/bnr_mpfss_2026_03.pdf,68,Financial performance highlights of the insurance sector
+2025,2025,4,all,_market,,net_earned_premium,all_classes,net_earned_premium,172300000000.0,data/raw/bnr_mpfss_2026_03.pdf,68,Financial performance highlights of the insurance sector
+2025,2025,4,all,_market,,claims,all_classes,claims,97600000000.0,data/raw/bnr_mpfss_2026_03.pdf,68,Financial performance highlights of the insurance sector
+2025,2025,4,all,_market,,commission,all_classes,commission,7000000000.0,data/raw/bnr_mpfss_2026_03.pdf,68,Financial performance highlights of the insurance sector
+2025,2025,4,all,_market,,management_expenses,all_classes,management_expenses,60400000000.0,data/raw/bnr_mpfss_2026_03.pdf,68,Financial performance highlights of the insurance sector
+2025,2025,4,all,_market,,underwriting_result,all_classes,underwriting_result,7200000000.0,data/raw/bnr_mpfss_2026_03.pdf,68,Financial performance highlights of the insurance sector
+2025,2025,4,all,_market,,investment_income,all_classes,investment_income,30200000000.0,data/raw/bnr_mpfss_2026_03.pdf,68,Financial performance highlights of the insurance sector
+2025,2025,4,all,_market,,profit_after_tax,all_classes,profit_after_tax,35600000000.0,data/raw/bnr_mpfss_2026_03.pdf,68,Financial performance highlights of the insurance sector
+2021,2021,4,medical_aid,_market,,gross_premium,medical_aid,gross_premium,86400000000.0,data/raw/bnr_mpfss_2024_03.pdf,64,Financial performance highlights of the insurance sector
+2021,2021,4,medical_aid,_market,,net_premium,medical_aid,net_premium,86400000000.0,data/raw/bnr_mpfss_2024_03.pdf,64,Financial performance highlights of the insurance sector
+2021,2021,4,medical_aid,_market,,net_earned_premium,medical_aid,net_earned_premium,86400000000.0,data/raw/bnr_mpfss_2024_03.pdf,64,Financial performance highlights of the insurance sector
+2021,2021,4,medical_aid,_market,,claims,medical_aid,claims,45800000000.0,data/raw/bnr_mpfss_2024_03.pdf,64,Financial performance highlights of the insurance sector
+2021,2021,4,medical_aid,_market,,commission,medical_aid,commission,0.0,data/raw/bnr_mpfss_2024_03.pdf,64,Financial performance highlights of the insurance sector
+2021,2021,4,medical_aid,_market,,management_expenses,medical_aid,management_expenses,12300000000.0,data/raw/bnr_mpfss_2024_03.pdf,64,Financial performance highlights of the insurance sector
+2021,2021,4,medical_aid,_market,,underwriting_result,medical_aid,underwriting_result,28300000000.0,data/raw/bnr_mpfss_2024_03.pdf,64,Financial performance highlights of the insurance sector
+2021,2021,4,medical_aid,_market,,investment_income,medical_aid,investment_income,21800000000.0,data/raw/bnr_mpfss_2024_03.pdf,64,Financial performance highlights of the insurance sector
+2021,2021,4,medical_aid,_market,,profit_after_tax,medical_aid,profit_after_tax,51600000000.0,data/raw/bnr_mpfss_2024_03.pdf,64,Financial performance highlights of the insurance sector
+2022,2022,4,medical_aid,_market,,gross_premium,medical_aid,gross_premium,114100000000.0,data/raw/bnr_mpfss_2025_03.pdf,60,Financial performance highlights of the insurance sector
+2022,2022,4,medical_aid,_market,,net_premium,medical_aid,net_premium,114100000000.0,data/raw/bnr_mpfss_2025_03.pdf,60,Financial performance highlights of the insurance sector
+2022,2022,4,medical_aid,_market,,net_earned_premium,medical_aid,net_earned_premium,114100000000.0,data/raw/bnr_mpfss_2025_03.pdf,60,Financial performance highlights of the insurance sector
+2022,2022,4,medical_aid,_market,,claims,medical_aid,claims,58100000000.0,data/raw/bnr_mpfss_2025_03.pdf,60,Financial performance highlights of the insurance sector
+2022,2022,4,medical_aid,_market,,commission,medical_aid,commission,0.0,data/raw/bnr_mpfss_2025_03.pdf,60,Financial performance highlights of the insurance sector
+2022,2022,4,medical_aid,_market,,management_expenses,medical_aid,management_expenses,13400000000.0,data/raw/bnr_mpfss_2025_03.pdf,60,Financial performance highlights of the insurance sector
+2022,2022,4,medical_aid,_market,,underwriting_result,medical_aid,underwriting_result,42600000000.0,data/raw/bnr_mpfss_2025_03.pdf,60,Financial performance highlights of the insurance sector
+2022,2022,4,medical_aid,_market,,investment_income,medical_aid,investment_income,30000000000.0,data/raw/bnr_mpfss_2025_03.pdf,60,Financial performance highlights of the insurance sector
+2022,2022,4,medical_aid,_market,,profit_after_tax,medical_aid,profit_after_tax,73100000000.0,data/raw/bnr_mpfss_2025_03.pdf,60,Financial performance highlights of the insurance sector
+2023,2023,4,medical_aid,_market,,gross_premium,medical_aid,gross_premium,121500000000.0,data/raw/bnr_mpfss_2026_03.pdf,68,Financial performance highlights of the insurance sector
+2023,2023,4,medical_aid,_market,,net_premium,medical_aid,net_premium,121500000000.0,data/raw/bnr_mpfss_2026_03.pdf,68,Financial performance highlights of the insurance sector
+2023,2023,4,medical_aid,_market,,net_earned_premium,medical_aid,net_earned_premium,121500000000.0,data/raw/bnr_mpfss_2026_03.pdf,68,Financial performance highlights of the insurance sector
+2023,2023,4,medical_aid,_market,,claims,medical_aid,claims,71200000000.0,data/raw/bnr_mpfss_2026_03.pdf,68,Financial performance highlights of the insurance sector
+2023,2023,4,medical_aid,_market,,commission,medical_aid,commission,0.0,data/raw/bnr_mpfss_2026_03.pdf,68,Financial performance highlights of the insurance sector
+2023,2023,4,medical_aid,_market,,management_expenses,medical_aid,management_expenses,17800000000.0,data/raw/bnr_mpfss_2026_03.pdf,68,Financial performance highlights of the insurance sector
+2023,2023,4,medical_aid,_market,,underwriting_result,medical_aid,underwriting_result,32500000000.0,data/raw/bnr_mpfss_2026_03.pdf,68,Financial performance highlights of the insurance sector
+2023,2023,4,medical_aid,_market,,investment_income,medical_aid,investment_income,43600000000.0,data/raw/bnr_mpfss_2026_03.pdf,68,Financial performance highlights of the insurance sector
+2023,2023,4,medical_aid,_market,,profit_after_tax,medical_aid,profit_after_tax,81500000000.0,data/raw/bnr_mpfss_2026_03.pdf,68,Financial performance highlights of the insurance sector
+2024,2024,4,medical_aid,_market,,gross_premium,medical_aid,gross_premium,135200000000.0,data/raw/bnr_mpfss_2026_03.pdf,68,Financial performance highlights of the insurance sector
+2024,2024,4,medical_aid,_market,,net_premium,medical_aid,net_premium,135200000000.0,data/raw/bnr_mpfss_2026_03.pdf,68,Financial performance highlights of the insurance sector
+2024,2024,4,medical_aid,_market,,net_earned_premium,medical_aid,net_earned_premium,135200000000.0,data/raw/bnr_mpfss_2026_03.pdf,68,Financial performance highlights of the insurance sector
+2024,2024,4,medical_aid,_market,,claims,medical_aid,claims,80400000000.0,data/raw/bnr_mpfss_2026_03.pdf,68,Financial performance highlights of the insurance sector
+2024,2024,4,medical_aid,_market,,commission,medical_aid,commission,0.0,data/raw/bnr_mpfss_2026_03.pdf,68,Financial performance highlights of the insurance sector
+2024,2024,4,medical_aid,_market,,management_expenses,medical_aid,management_expenses,25300000000.0,data/raw/bnr_mpfss_2026_03.pdf,68,Financial performance highlights of the insurance sector
+2024,2024,4,medical_aid,_market,,underwriting_result,medical_aid,underwriting_result,29560000000.0,data/raw/bnr_mpfss_2026_03.pdf,68,Financial performance highlights of the insurance sector
+2024,2024,4,medical_aid,_market,,investment_income,medical_aid,investment_income,61450000000.0,data/raw/bnr_mpfss_2026_03.pdf,68,Financial performance highlights of the insurance sector
+2024,2024,4,medical_aid,_market,,profit_after_tax,medical_aid,profit_after_tax,88490000000.0,data/raw/bnr_mpfss_2026_03.pdf,68,Financial performance highlights of the insurance sector
+2025,2025,4,medical_aid,_market,,gross_premium,medical_aid,gross_premium,146500000000.0,data/raw/bnr_mpfss_2026_03.pdf,68,Financial performance highlights of the insurance sector
+2025,2025,4,medical_aid,_market,,net_premium,medical_aid,net_premium,146500000000.0,data/raw/bnr_mpfss_2026_03.pdf,68,Financial performance highlights of the insurance sector
+2025,2025,4,medical_aid,_market,,net_earned_premium,medical_aid,net_earned_premium,146500000000.0,data/raw/bnr_mpfss_2026_03.pdf,68,Financial performance highlights of the insurance sector
+2025,2025,4,medical_aid,_market,,claims,medical_aid,claims,100900000000.0,data/raw/bnr_mpfss_2026_03.pdf,68,Financial performance highlights of the insurance sector
+2025,2025,4,medical_aid,_market,,commission,medical_aid,commission,0.0,data/raw/bnr_mpfss_2026_03.pdf,68,Financial performance highlights of the insurance sector
+2025,2025,4,medical_aid,_market,,management_expenses,medical_aid,management_expenses,28000000000.0,data/raw/bnr_mpfss_2026_03.pdf,68,Financial performance highlights of the insurance sector
+2025,2025,4,medical_aid,_market,,underwriting_result,medical_aid,underwriting_result,17600000000.0,data/raw/bnr_mpfss_2026_03.pdf,68,Financial performance highlights of the insurance sector
+2025,2025,4,medical_aid,_market,,investment_income,medical_aid,investment_income,64000000000.0,data/raw/bnr_mpfss_2026_03.pdf,68,Financial performance highlights of the insurance sector
+2025,2025,4,medical_aid,_market,,profit_after_tax,medical_aid,profit_after_tax,85800000000.0,data/raw/bnr_mpfss_2026_03.pdf,68,Financial performance highlights of the insurance sector
+2017,2013,2,all,_market,,gross_premium,all_classes,gross_premium,22000000000.0,data/raw/bnr_mpfss_2017_04.pdf,77,Table 38 (half-year to June)
+2017,2014,2,all,_market,,gross_premium,all_classes,gross_premium,25400000000.0,data/raw/bnr_mpfss_2017_04.pdf,77,Table 38 (half-year to June)
+2017,2015,2,all,_market,,gross_premium,all_classes,gross_premium,27900000000.0,data/raw/bnr_mpfss_2017_04.pdf,77,Table 38 (half-year to June)
+2017,2016,2,all,_market,,gross_premium,all_classes,gross_premium,30600000000.0,data/raw/bnr_mpfss_2017_04.pdf,77,Table 38 (half-year to June)
+2017,2017,2,all,_market,,gross_premium,all_classes,gross_premium,33800000000.0,data/raw/bnr_mpfss_2017_04.pdf,77,Table 38 (half-year to June)
+2017,2013,2,all,_market,,net_premium,all_classes,net_premium,18400000000.0,data/raw/bnr_mpfss_2017_04.pdf,77,Table 38 (half-year to June)
+2017,2014,2,all,_market,,net_premium,all_classes,net_premium,18700000000.0,data/raw/bnr_mpfss_2017_04.pdf,77,Table 38 (half-year to June)
+2017,2015,2,all,_market,,net_premium,all_classes,net_premium,21500000000.0,data/raw/bnr_mpfss_2017_04.pdf,77,Table 38 (half-year to June)
+2017,2016,2,all,_market,,net_premium,all_classes,net_premium,23700000000.0,data/raw/bnr_mpfss_2017_04.pdf,77,Table 38 (half-year to June)
+2017,2017,2,all,_market,,net_premium,all_classes,net_premium,26500000000.0,data/raw/bnr_mpfss_2017_04.pdf,77,Table 38 (half-year to June)
+2017,2013,2,all,_market,,claims,all_classes,claims,9400000000.0,data/raw/bnr_mpfss_2017_04.pdf,77,Table 38 (half-year to June)
+2017,2014,2,all,_market,,claims,all_classes,claims,12000000000.0,data/raw/bnr_mpfss_2017_04.pdf,77,Table 38 (half-year to June)
+2017,2015,2,all,_market,,claims,all_classes,claims,13600000000.0,data/raw/bnr_mpfss_2017_04.pdf,77,Table 38 (half-year to June)
+2017,2016,2,all,_market,,claims,all_classes,claims,18500000000.0,data/raw/bnr_mpfss_2017_04.pdf,77,Table 38 (half-year to June)
+2017,2017,2,all,_market,,claims,all_classes,claims,18400000000.0,data/raw/bnr_mpfss_2017_04.pdf,77,Table 38 (half-year to June)
+2017,2013,2,all,_market,,management_expenses,all_classes,management_expenses,9000000000.0,data/raw/bnr_mpfss_2017_04.pdf,77,Table 38 (half-year to June)
+2017,2014,2,all,_market,,management_expenses,all_classes,management_expenses,10400000000.0,data/raw/bnr_mpfss_2017_04.pdf,77,Table 38 (half-year to June)
+2017,2015,2,all,_market,,management_expenses,all_classes,management_expenses,11000000000.0,data/raw/bnr_mpfss_2017_04.pdf,77,Table 38 (half-year to June)
+2017,2016,2,all,_market,,management_expenses,all_classes,management_expenses,13200000000.0,data/raw/bnr_mpfss_2017_04.pdf,77,Table 38 (half-year to June)
+2017,2017,2,all,_market,,management_expenses,all_classes,management_expenses,12300000000.0,data/raw/bnr_mpfss_2017_04.pdf,77,Table 38 (half-year to June)
+2017,2013,2,all,_market,,underwriting_result,all_classes,underwriting_result,0.0,data/raw/bnr_mpfss_2017_04.pdf,77,Table 38 (half-year to June)
+2017,2014,2,all,_market,,underwriting_result,all_classes,underwriting_result,-3700000000.0,data/raw/bnr_mpfss_2017_04.pdf,77,Table 38 (half-year to June)
+2017,2015,2,all,_market,,underwriting_result,all_classes,underwriting_result,-3100000000.0,data/raw/bnr_mpfss_2017_04.pdf,77,Table 38 (half-year to June)
+2017,2016,2,all,_market,,underwriting_result,all_classes,underwriting_result,-8000000000.0,data/raw/bnr_mpfss_2017_04.pdf,77,Table 38 (half-year to June)
+2017,2017,2,all,_market,,underwriting_result,all_classes,underwriting_result,-4200000000.0,data/raw/bnr_mpfss_2017_04.pdf,77,Table 38 (half-year to June)
+2017,2013,2,all,_market,,investment_income,all_classes,investment_income,5200000000.0,data/raw/bnr_mpfss_2017_04.pdf,77,Table 38 (half-year to June)
+2017,2014,2,all,_market,,investment_income,all_classes,investment_income,4300000000.0,data/raw/bnr_mpfss_2017_04.pdf,77,Table 38 (half-year to June)
+2017,2015,2,all,_market,,investment_income,all_classes,investment_income,4000000000.0,data/raw/bnr_mpfss_2017_04.pdf,77,Table 38 (half-year to June)
+2017,2016,2,all,_market,,investment_income,all_classes,investment_income,4100000000.0,data/raw/bnr_mpfss_2017_04.pdf,77,Table 38 (half-year to June)
+2017,2017,2,all,_market,,investment_income,all_classes,investment_income,5200000000.0,data/raw/bnr_mpfss_2017_04.pdf,77,Table 38 (half-year to June)
+2017,2013,2,all,_market,,profit_after_tax,all_classes,profit_after_tax,4300000000.0,data/raw/bnr_mpfss_2017_04.pdf,77,Table 38 (half-year to June)
+2017,2014,2,all,_market,,profit_after_tax,all_classes,profit_after_tax,100000000.0,data/raw/bnr_mpfss_2017_04.pdf,77,Table 38 (half-year to June)
+2017,2015,2,all,_market,,profit_after_tax,all_classes,profit_after_tax,300000000.0,data/raw/bnr_mpfss_2017_04.pdf,77,Table 38 (half-year to June)
+2017,2016,2,all,_market,,profit_after_tax,all_classes,profit_after_tax,-4100000000.0,data/raw/bnr_mpfss_2017_04.pdf,77,Table 38 (half-year to June)
+2017,2017,2,all,_market,,profit_after_tax,all_classes,profit_after_tax,600000000.0,data/raw/bnr_mpfss_2017_04.pdf,77,Table 38 (half-year to June)
+2017,2013,2,all,_market,,total_assets,all_classes,total_assets,93300000000.0,data/raw/bnr_mpfss_2017_04.pdf,77,Table 38 (half-year to June)
+2017,2014,2,all,_market,,total_assets,all_classes,total_assets,102900000000.0,data/raw/bnr_mpfss_2017_04.pdf,77,Table 38 (half-year to June)
+2017,2015,2,all,_market,,total_assets,all_classes,total_assets,116700000000.0,data/raw/bnr_mpfss_2017_04.pdf,77,Table 38 (half-year to June)
+2017,2016,2,all,_market,,total_assets,all_classes,total_assets,124700000000.0,data/raw/bnr_mpfss_2017_04.pdf,77,Table 38 (half-year to June)
+2017,2017,2,all,_market,,total_assets,all_classes,total_assets,136400000000.0,data/raw/bnr_mpfss_2017_04.pdf,77,Table 38 (half-year to June)
+2017,2013,2,medical_aid,_market,,gross_premium,medical_aid,gross_premium,17400000000.0,data/raw/bnr_mpfss_2017_04.pdf,77,Table 38 (half-year to June)
+2017,2014,2,medical_aid,_market,,gross_premium,medical_aid,gross_premium,19500000000.0,data/raw/bnr_mpfss_2017_04.pdf,77,Table 38 (half-year to June)
+2017,2015,2,medical_aid,_market,,gross_premium,medical_aid,gross_premium,19600000000.0,data/raw/bnr_mpfss_2017_04.pdf,77,Table 38 (half-year to June)
+2017,2016,2,medical_aid,_market,,gross_premium,medical_aid,gross_premium,22400000000.0,data/raw/bnr_mpfss_2017_04.pdf,77,Table 38 (half-year to June)
+2017,2017,2,medical_aid,_market,,gross_premium,medical_aid,gross_premium,25800000000.0,data/raw/bnr_mpfss_2017_04.pdf,77,Table 38 (half-year to June)
+2017,2013,2,medical_aid,_market,,net_premium,medical_aid,net_premium,17400000000.0,data/raw/bnr_mpfss_2017_04.pdf,77,Table 38 (half-year to June)
+2017,2014,2,medical_aid,_market,,net_premium,medical_aid,net_premium,19500000000.0,data/raw/bnr_mpfss_2017_04.pdf,77,Table 38 (half-year to June)
+2017,2015,2,medical_aid,_market,,net_premium,medical_aid,net_premium,19600000000.0,data/raw/bnr_mpfss_2017_04.pdf,77,Table 38 (half-year to June)
+2017,2016,2,medical_aid,_market,,net_premium,medical_aid,net_premium,22400000000.0,data/raw/bnr_mpfss_2017_04.pdf,77,Table 38 (half-year to June)
+2017,2017,2,medical_aid,_market,,net_premium,medical_aid,net_premium,25800000000.0,data/raw/bnr_mpfss_2017_04.pdf,77,Table 38 (half-year to June)
+2017,2013,2,medical_aid,_market,,claims,medical_aid,claims,6400000000.0,data/raw/bnr_mpfss_2017_04.pdf,77,Table 38 (half-year to June)
+2017,2014,2,medical_aid,_market,,claims,medical_aid,claims,6700000000.0,data/raw/bnr_mpfss_2017_04.pdf,77,Table 38 (half-year to June)
+2017,2015,2,medical_aid,_market,,claims,medical_aid,claims,8400000000.0,data/raw/bnr_mpfss_2017_04.pdf,77,Table 38 (half-year to June)
+2017,2016,2,medical_aid,_market,,claims,medical_aid,claims,11800000000.0,data/raw/bnr_mpfss_2017_04.pdf,77,Table 38 (half-year to June)
+2017,2017,2,medical_aid,_market,,claims,medical_aid,claims,12500000000.0,data/raw/bnr_mpfss_2017_04.pdf,77,Table 38 (half-year to June)
+2017,2013,2,medical_aid,_market,,management_expenses,medical_aid,management_expenses,2700000000.0,data/raw/bnr_mpfss_2017_04.pdf,77,Table 38 (half-year to June)
+2017,2014,2,medical_aid,_market,,management_expenses,medical_aid,management_expenses,2800000000.0,data/raw/bnr_mpfss_2017_04.pdf,77,Table 38 (half-year to June)
+2017,2015,2,medical_aid,_market,,management_expenses,medical_aid,management_expenses,2600000000.0,data/raw/bnr_mpfss_2017_04.pdf,77,Table 38 (half-year to June)
+2017,2016,2,medical_aid,_market,,management_expenses,medical_aid,management_expenses,4000000000.0,data/raw/bnr_mpfss_2017_04.pdf,77,Table 38 (half-year to June)
+2017,2017,2,medical_aid,_market,,management_expenses,medical_aid,management_expenses,2900000000.0,data/raw/bnr_mpfss_2017_04.pdf,77,Table 38 (half-year to June)
+2017,2013,2,medical_aid,_market,,underwriting_result,medical_aid,underwriting_result,8400000000.0,data/raw/bnr_mpfss_2017_04.pdf,77,Table 38 (half-year to June)
+2017,2014,2,medical_aid,_market,,underwriting_result,medical_aid,underwriting_result,10000000000.0,data/raw/bnr_mpfss_2017_04.pdf,77,Table 38 (half-year to June)
+2017,2015,2,medical_aid,_market,,underwriting_result,medical_aid,underwriting_result,8600000000.0,data/raw/bnr_mpfss_2017_04.pdf,77,Table 38 (half-year to June)
+2017,2016,2,medical_aid,_market,,underwriting_result,medical_aid,underwriting_result,6600000000.0,data/raw/bnr_mpfss_2017_04.pdf,77,Table 38 (half-year to June)
+2017,2017,2,medical_aid,_market,,underwriting_result,medical_aid,underwriting_result,10500000000.0,data/raw/bnr_mpfss_2017_04.pdf,77,Table 38 (half-year to June)
+2017,2013,2,medical_aid,_market,,investment_income,medical_aid,investment_income,3800000000.0,data/raw/bnr_mpfss_2017_04.pdf,77,Table 38 (half-year to June)
+2017,2014,2,medical_aid,_market,,investment_income,medical_aid,investment_income,4600000000.0,data/raw/bnr_mpfss_2017_04.pdf,77,Table 38 (half-year to June)
+2017,2015,2,medical_aid,_market,,investment_income,medical_aid,investment_income,5800000000.0,data/raw/bnr_mpfss_2017_04.pdf,77,Table 38 (half-year to June)
+2017,2016,2,medical_aid,_market,,investment_income,medical_aid,investment_income,7500000000.0,data/raw/bnr_mpfss_2017_04.pdf,77,Table 38 (half-year to June)
+2017,2017,2,medical_aid,_market,,investment_income,medical_aid,investment_income,7500000000.0,data/raw/bnr_mpfss_2017_04.pdf,77,Table 38 (half-year to June)
+2017,2013,2,medical_aid,_market,,profit_after_tax,medical_aid,profit_after_tax,12200000000.0,data/raw/bnr_mpfss_2017_04.pdf,77,Table 38 (half-year to June)
+2017,2014,2,medical_aid,_market,,profit_after_tax,medical_aid,profit_after_tax,14500000000.0,data/raw/bnr_mpfss_2017_04.pdf,77,Table 38 (half-year to June)
+2017,2015,2,medical_aid,_market,,profit_after_tax,medical_aid,profit_after_tax,14400000000.0,data/raw/bnr_mpfss_2017_04.pdf,77,Table 38 (half-year to June)
+2017,2016,2,medical_aid,_market,,profit_after_tax,medical_aid,profit_after_tax,14100000000.0,data/raw/bnr_mpfss_2017_04.pdf,77,Table 38 (half-year to June)
+2017,2017,2,medical_aid,_market,,profit_after_tax,medical_aid,profit_after_tax,17900000000.0,data/raw/bnr_mpfss_2017_04.pdf,77,Table 38 (half-year to June)
+2017,2013,2,medical_aid,_market,,total_assets,medical_aid,total_assets,126100000000.0,data/raw/bnr_mpfss_2017_04.pdf,77,Table 38 (half-year to June)
+2017,2014,2,medical_aid,_market,,total_assets,medical_aid,total_assets,144400000000.0,data/raw/bnr_mpfss_2017_04.pdf,77,Table 38 (half-year to June)
+2017,2015,2,medical_aid,_market,,total_assets,medical_aid,total_assets,178600000000.0,data/raw/bnr_mpfss_2017_04.pdf,77,Table 38 (half-year to June)
+2017,2016,2,medical_aid,_market,,total_assets,medical_aid,total_assets,207900000000.0,data/raw/bnr_mpfss_2017_04.pdf,77,Table 38 (half-year to June)
+2017,2017,2,medical_aid,_market,,total_assets,medical_aid,total_assets,230100000000.0,data/raw/bnr_mpfss_2017_04.pdf,77,Table 38 (half-year to June)
+2019,2018,2,all,_market,,gross_premium,all_classes,gross_premium,37700000000.0,data/raw/bnr_ar_2019.md,insurance,Chart: private insurance (half-year to June)
+2019,2019,2,all,_market,,gross_premium,all_classes,gross_premium,41000000000.0,data/raw/bnr_ar_2019.md,insurance,Chart: private insurance (half-year to June)
+2022,2018,2,all,_market,,claims,all_classes,claims,18000000000.0,data/raw/bnr_ar_2022.md,chart 23,"Chart 23: claims, rounded to a billion (half-year to June)"
+2022,2019,2,all,_market,,claims,all_classes,claims,21000000000.0,data/raw/bnr_ar_2022.md,chart 23,"Chart 23: claims, rounded to a billion (half-year to June)"
+2022,2020,2,all,_market,,claims,all_classes,claims,21000000000.0,data/raw/bnr_ar_2022.md,chart 23,"Chart 23: claims, rounded to a billion (half-year to June)"
+2022,2021,2,all,_market,,claims,all_classes,claims,25000000000.0,data/raw/bnr_ar_2022.md,chart 23,"Chart 23: claims, rounded to a billion (half-year to June)"
+2022,2022,2,all,_market,,claims,all_classes,claims,30000000000.0,data/raw/bnr_ar_2022.md,chart 23,"Chart 23: claims, rounded to a billion (half-year to June)"
+2026,2025,2,all,_market,,gross_premium,all_classes,gross_premium,122000000000.0,data/raw/bnr_mpfss_2026_10.pdf,71,"Table 20 (half-year to June, IFRS 17)"
+2026,2026,2,all,_market,,gross_premium,all_classes,gross_premium,146600000000.0,data/raw/bnr_mpfss_2026_10.pdf,71,"Table 20 (half-year to June, IFRS 17)"
+2026,2025,2,all,_market,,net_premium,all_classes,net_premium,102010000000.0,data/raw/bnr_mpfss_2026_10.pdf,71,"Table 20 (half-year to June, IFRS 17)"
+2026,2026,2,all,_market,,net_premium,all_classes,net_premium,111160000000.0,data/raw/bnr_mpfss_2026_10.pdf,71,"Table 20 (half-year to June, IFRS 17)"
+2026,2025,2,all,_market,,gross_claims,all_classes,gross_claims,55300000000.0,data/raw/bnr_mpfss_2026_10.pdf,71,"Table 20 (half-year to June, IFRS 17)"
+2026,2026,2,all,_market,,gross_claims,all_classes,gross_claims,55200000000.0,data/raw/bnr_mpfss_2026_10.pdf,71,"Table 20 (half-year to June, IFRS 17)"
+2026,2025,2,all,_market,,insurance_service_result,all_classes,insurance_service_result,12600000000.0,data/raw/bnr_mpfss_2026_10.pdf,71,"Table 20 (half-year to June, IFRS 17)"
+2026,2026,2,all,_market,,insurance_service_result,all_classes,insurance_service_result,17300000000.0,data/raw/bnr_mpfss_2026_10.pdf,71,"Table 20 (half-year to June, IFRS 17)"
+2026,2025,2,all,_market,,underwriting_result,all_classes,underwriting_result,6100000000.0,data/raw/bnr_mpfss_2026_10.pdf,71,"Table 20 (half-year to June, IFRS 17)"
+2026,2026,2,all,_market,,underwriting_result,all_classes,underwriting_result,8300000000.0,data/raw/bnr_mpfss_2026_10.pdf,71,"Table 20 (half-year to June, IFRS 17)"
+2026,2025,2,all,_market,,investment_income,all_classes,investment_income,11600000000.0,data/raw/bnr_mpfss_2026_10.pdf,71,"Table 20 (half-year to June, IFRS 17)"
+2026,2026,2,all,_market,,investment_income,all_classes,investment_income,17200000000.0,data/raw/bnr_mpfss_2026_10.pdf,71,"Table 20 (half-year to June, IFRS 17)"
+2026,2025,2,all,_market,,profit_after_tax,all_classes,profit_after_tax,17700000000.0,data/raw/bnr_mpfss_2026_10.pdf,71,"Table 20 (half-year to June, IFRS 17)"
+2026,2026,2,all,_market,,profit_after_tax,all_classes,profit_after_tax,21500000000.0,data/raw/bnr_mpfss_2026_10.pdf,71,"Table 20 (half-year to June, IFRS 17)"
+2026,2025,2,medical_aid,_market,,gross_premium,medical_aid,gross_premium,72300000000.0,data/raw/bnr_mpfss_2026_10.pdf,71,"Table 20 (half-year to June, IFRS 17)"
+2026,2026,2,medical_aid,_market,,gross_premium,medical_aid,gross_premium,76800000000.0,data/raw/bnr_mpfss_2026_10.pdf,71,"Table 20 (half-year to June, IFRS 17)"
+2026,2025,2,medical_aid,_market,,net_premium,medical_aid,net_premium,72300000000.0,data/raw/bnr_mpfss_2026_10.pdf,71,"Table 20 (half-year to June, IFRS 17)"
+2026,2026,2,medical_aid,_market,,net_premium,medical_aid,net_premium,76800000000.0,data/raw/bnr_mpfss_2026_10.pdf,71,"Table 20 (half-year to June, IFRS 17)"
+2026,2025,2,medical_aid,_market,,gross_claims,medical_aid,gross_claims,46800000000.0,data/raw/bnr_mpfss_2026_10.pdf,71,"Table 20 (half-year to June, IFRS 17)"
+2026,2026,2,medical_aid,_market,,gross_claims,medical_aid,gross_claims,54600000000.0,data/raw/bnr_mpfss_2026_10.pdf,71,"Table 20 (half-year to June, IFRS 17)"
+2026,2025,2,medical_aid,_market,,insurance_service_result,medical_aid,insurance_service_result,11100000000.0,data/raw/bnr_mpfss_2026_10.pdf,71,"Table 20 (half-year to June, IFRS 17)"
+2026,2026,2,medical_aid,_market,,insurance_service_result,medical_aid,insurance_service_result,14400000000.0,data/raw/bnr_mpfss_2026_10.pdf,71,"Table 20 (half-year to June, IFRS 17)"
+2026,2025,2,medical_aid,_market,,underwriting_result,medical_aid,underwriting_result,12600000000.0,data/raw/bnr_mpfss_2026_10.pdf,71,"Table 20 (half-year to June, IFRS 17)"
+2026,2026,2,medical_aid,_market,,underwriting_result,medical_aid,underwriting_result,5100000000.0,data/raw/bnr_mpfss_2026_10.pdf,71,"Table 20 (half-year to June, IFRS 17)"
+2026,2025,2,medical_aid,_market,,investment_income,medical_aid,investment_income,30700000000.0,data/raw/bnr_mpfss_2026_10.pdf,71,"Table 20 (half-year to June, IFRS 17)"
+2026,2026,2,medical_aid,_market,,investment_income,medical_aid,investment_income,33500000000.0,data/raw/bnr_mpfss_2026_10.pdf,71,"Table 20 (half-year to June, IFRS 17)"
+2026,2025,2,medical_aid,_market,,profit_after_tax,medical_aid,profit_after_tax,44400000000.0,data/raw/bnr_mpfss_2026_10.pdf,71,"Table 20 (half-year to June, IFRS 17)"
+2026,2026,2,medical_aid,_market,,profit_after_tax,medical_aid,profit_after_tax,38600000000.0,data/raw/bnr_mpfss_2026_10.pdf,71,"Table 20 (half-year to June, IFRS 17)"
+2022,2022,4,non_life,_market,,Motor,nl_motor,gross_premium,42036000000.0,data/raw/bnr_mpfss_2024_03.pdf,60,Product performance table
+2022,2022,4,non_life,_market,,Motor,nl_motor,net_earned_premium,37471000000.0,data/raw/bnr_mpfss_2024_03.pdf,60,Product performance table
+2022,2022,4,non_life,_market,,Motor,nl_motor,claims,24977000000.0,data/raw/bnr_mpfss_2024_03.pdf,60,Product performance table
+2022,2022,4,non_life,_market,,Property,nl_property,gross_premium,15099000000.0,data/raw/bnr_mpfss_2024_03.pdf,60,Product performance table
+2022,2022,4,non_life,_market,,Property,nl_property,net_earned_premium,4816000000.0,data/raw/bnr_mpfss_2024_03.pdf,60,Product performance table
+2022,2022,4,non_life,_market,,Property,nl_property,claims,822000000.0,data/raw/bnr_mpfss_2024_03.pdf,60,Product performance table
+2022,2022,4,non_life,_market,,Liability,nl_liability,gross_premium,3401000000.0,data/raw/bnr_mpfss_2024_03.pdf,60,Product performance table
+2022,2022,4,non_life,_market,,Liability,nl_liability,net_earned_premium,1104000000.0,data/raw/bnr_mpfss_2024_03.pdf,60,Product performance table
+2022,2022,4,non_life,_market,,Liability,nl_liability,claims,913000000.0,data/raw/bnr_mpfss_2024_03.pdf,60,Product performance table
+2022,2022,4,non_life,_market,,Transportation,nl_marine_aviation,gross_premium,1381000000.0,data/raw/bnr_mpfss_2024_03.pdf,60,Product performance table
+2022,2022,4,non_life,_market,,Transportation,nl_marine_aviation,net_earned_premium,657000000.0,data/raw/bnr_mpfss_2024_03.pdf,60,Product performance table
+2022,2022,4,non_life,_market,,Transportation,nl_marine_aviation,claims,326000000.0,data/raw/bnr_mpfss_2024_03.pdf,60,Product performance table
+2022,2022,4,non_life,_market,,Accident and health,nl_accident,gross_premium,2732000000.0,data/raw/bnr_mpfss_2024_03.pdf,60,Product performance table
+2022,2022,4,non_life,_market,,Accident and health,nl_accident,net_earned_premium,1652000000.0,data/raw/bnr_mpfss_2024_03.pdf,60,Product performance table
+2022,2022,4,non_life,_market,,Accident and health,nl_accident,claims,388000000.0,data/raw/bnr_mpfss_2024_03.pdf,60,Product performance table
+2022,2022,4,non_life,_market,,Engineering,nl_engineering,gross_premium,9034000000.0,data/raw/bnr_mpfss_2024_03.pdf,60,Product performance table
+2022,2022,4,non_life,_market,,Engineering,nl_engineering,net_earned_premium,1530000000.0,data/raw/bnr_mpfss_2024_03.pdf,60,Product performance table
+2022,2022,4,non_life,_market,,Engineering,nl_engineering,claims,359000000.0,data/raw/bnr_mpfss_2024_03.pdf,60,Product performance table
+2022,2022,4,non_life,_market,,Guarantee,nl_bonds,gross_premium,4631000000.0,data/raw/bnr_mpfss_2024_03.pdf,60,Product performance table
+2022,2022,4,non_life,_market,,Guarantee,nl_bonds,net_earned_premium,1535000000.0,data/raw/bnr_mpfss_2024_03.pdf,60,Product performance table
+2022,2022,4,non_life,_market,,Guarantee,nl_bonds,claims,110000000.0,data/raw/bnr_mpfss_2024_03.pdf,60,Product performance table
+2022,2022,4,non_life,_market,,Medical,nl_health,gross_premium,29701000000.0,data/raw/bnr_mpfss_2024_03.pdf,60,Product performance table
+2022,2022,4,non_life,_market,,Medical,nl_health,net_earned_premium,21939000000.0,data/raw/bnr_mpfss_2024_03.pdf,60,Product performance table
+2022,2022,4,non_life,_market,,Medical,nl_health,claims,14923000000.0,data/raw/bnr_mpfss_2024_03.pdf,60,Product performance table
+2022,2022,4,non_life,_market,,Miscellaneous,nl_other,gross_premium,6323000000.0,data/raw/bnr_mpfss_2024_03.pdf,60,Product performance table
+2022,2022,4,non_life,_market,,Miscellaneous,nl_other,net_earned_premium,1998000000.0,data/raw/bnr_mpfss_2024_03.pdf,60,Product performance table
+2022,2022,4,non_life,_market,,Miscellaneous,nl_other,claims,526000000.0,data/raw/bnr_mpfss_2024_03.pdf,60,Product performance table
+2022,2022,4,non_life,_market,,sum of products,nl_total,gross_premium,114338000000.0,data/raw/bnr_mpfss_2024_03.pdf,60,Product performance table (derived: sum of products)
+2022,2022,4,non_life,_market,,sum of products,nl_total,net_earned_premium,72702000000.0,data/raw/bnr_mpfss_2024_03.pdf,60,Product performance table (derived: sum of products)
+2022,2022,4,non_life,_market,,sum of products,nl_total,claims,43344000000.0,data/raw/bnr_mpfss_2024_03.pdf,60,Product performance table (derived: sum of products)
+2023,2023,4,non_life,_market,,Motor,nl_motor,gross_premium,53608000000.0,data/raw/bnr_mpfss_2025_03.pdf,59,Product performance table
+2023,2023,4,non_life,_market,,Motor,nl_motor,net_earned_premium,44687000000.0,data/raw/bnr_mpfss_2025_03.pdf,59,Product performance table
+2023,2023,4,non_life,_market,,Motor,nl_motor,claims,28062000000.0,data/raw/bnr_mpfss_2025_03.pdf,59,Product performance table
+2023,2023,4,non_life,_market,,Property,nl_property,gross_premium,19899000000.0,data/raw/bnr_mpfss_2025_03.pdf,59,Product performance table
+2023,2023,4,non_life,_market,,Property,nl_property,net_earned_premium,6036000000.0,data/raw/bnr_mpfss_2025_03.pdf,59,Product performance table
+2023,2023,4,non_life,_market,,Property,nl_property,claims,1055000000.0,data/raw/bnr_mpfss_2025_03.pdf,59,Product performance table
+2023,2023,4,non_life,_market,,Liability,nl_liability,gross_premium,4425000000.0,data/raw/bnr_mpfss_2025_03.pdf,59,Product performance table
+2023,2023,4,non_life,_market,,Liability,nl_liability,net_earned_premium,1649000000.0,data/raw/bnr_mpfss_2025_03.pdf,59,Product performance table
+2023,2023,4,non_life,_market,,Liability,nl_liability,claims,540000000.0,data/raw/bnr_mpfss_2025_03.pdf,59,Product performance table
+2023,2023,4,non_life,_market,,Transportation,nl_marine_aviation,gross_premium,1549000000.0,data/raw/bnr_mpfss_2025_03.pdf,59,Product performance table
+2023,2023,4,non_life,_market,,Transportation,nl_marine_aviation,net_earned_premium,659000000.0,data/raw/bnr_mpfss_2025_03.pdf,59,Product performance table
+2023,2023,4,non_life,_market,,Transportation,nl_marine_aviation,claims,73000000.0,data/raw/bnr_mpfss_2025_03.pdf,59,Product performance table
+2023,2023,4,non_life,_market,,Accident and health,nl_accident,gross_premium,3627000000.0,data/raw/bnr_mpfss_2025_03.pdf,59,Product performance table
+2023,2023,4,non_life,_market,,Accident and health,nl_accident,net_earned_premium,1836000000.0,data/raw/bnr_mpfss_2025_03.pdf,59,Product performance table
+2023,2023,4,non_life,_market,,Accident and health,nl_accident,claims,404000000.0,data/raw/bnr_mpfss_2025_03.pdf,59,Product performance table
+2023,2023,4,non_life,_market,,Engineering,nl_engineering,gross_premium,11611000000.0,data/raw/bnr_mpfss_2025_03.pdf,59,Product performance table
+2023,2023,4,non_life,_market,,Engineering,nl_engineering,net_earned_premium,2294000000.0,data/raw/bnr_mpfss_2025_03.pdf,59,Product performance table
+2023,2023,4,non_life,_market,,Engineering,nl_engineering,claims,508000000.0,data/raw/bnr_mpfss_2025_03.pdf,59,Product performance table
+2023,2023,4,non_life,_market,,Guarantee,nl_bonds,gross_premium,5698000000.0,data/raw/bnr_mpfss_2025_03.pdf,59,Product performance table
+2023,2023,4,non_life,_market,,Guarantee,nl_bonds,net_earned_premium,1903000000.0,data/raw/bnr_mpfss_2025_03.pdf,59,Product performance table
+2023,2023,4,non_life,_market,,Guarantee,nl_bonds,claims,347000000.0,data/raw/bnr_mpfss_2025_03.pdf,59,Product performance table
+2023,2023,4,non_life,_market,,Medical,nl_health,gross_premium,32847000000.0,data/raw/bnr_mpfss_2025_03.pdf,59,Product performance table
+2023,2023,4,non_life,_market,,Medical,nl_health,net_earned_premium,26363000000.0,data/raw/bnr_mpfss_2025_03.pdf,59,Product performance table
+2023,2023,4,non_life,_market,,Medical,nl_health,claims,16593000000.0,data/raw/bnr_mpfss_2025_03.pdf,59,Product performance table
+2023,2023,4,non_life,_market,,Miscellaneous,nl_other,gross_premium,6366000000.0,data/raw/bnr_mpfss_2025_03.pdf,59,Product performance table
+2023,2023,4,non_life,_market,,Miscellaneous,nl_other,net_earned_premium,2418000000.0,data/raw/bnr_mpfss_2025_03.pdf,59,Product performance table
+2023,2023,4,non_life,_market,,Miscellaneous,nl_other,claims,624000000.0,data/raw/bnr_mpfss_2025_03.pdf,59,Product performance table
+2023,2023,4,non_life,_market,,sum of products,nl_total,gross_premium,139630000000.0,data/raw/bnr_mpfss_2025_03.pdf,59,Product performance table (derived: sum of products)
+2023,2023,4,non_life,_market,,sum of products,nl_total,net_earned_premium,87845000000.0,data/raw/bnr_mpfss_2025_03.pdf,59,Product performance table (derived: sum of products)
+2023,2023,4,non_life,_market,,sum of products,nl_total,claims,48206000000.0,data/raw/bnr_mpfss_2025_03.pdf,59,Product performance table (derived: sum of products)
+2024,2024,4,non_life,_market,,Motor,nl_motor,gross_premium,67638000000.0,data/raw/bnr_mpfss_2026_03.pdf,69,Product performance table
+2024,2024,4,non_life,_market,,Motor,nl_motor,net_earned_premium,60495000000.0,data/raw/bnr_mpfss_2026_03.pdf,69,Product performance table
+2024,2024,4,non_life,_market,,Motor,nl_motor,claims,32226000000.0,data/raw/bnr_mpfss_2026_03.pdf,69,Product performance table
+2024,2024,4,non_life,_market,,Property,nl_property,gross_premium,21261000000.0,data/raw/bnr_mpfss_2026_03.pdf,69,Product performance table
+2024,2024,4,non_life,_market,,Property,nl_property,net_earned_premium,7432000000.0,data/raw/bnr_mpfss_2026_03.pdf,69,Product performance table
+2024,2024,4,non_life,_market,,Property,nl_property,claims,1084000000.0,data/raw/bnr_mpfss_2026_03.pdf,69,Product performance table
+2024,2024,4,non_life,_market,,Liability,nl_liability,gross_premium,4795000000.0,data/raw/bnr_mpfss_2026_03.pdf,69,Product performance table
+2024,2024,4,non_life,_market,,Liability,nl_liability,net_earned_premium,1881000000.0,data/raw/bnr_mpfss_2026_03.pdf,69,Product performance table
+2024,2024,4,non_life,_market,,Liability,nl_liability,claims,159000000.0,data/raw/bnr_mpfss_2026_03.pdf,69,Product performance table
+2024,2024,4,non_life,_market,,Transportation,nl_marine_aviation,gross_premium,1582000000.0,data/raw/bnr_mpfss_2026_03.pdf,69,Product performance table
+2024,2024,4,non_life,_market,,Transportation,nl_marine_aviation,net_earned_premium,690000000.0,data/raw/bnr_mpfss_2026_03.pdf,69,Product performance table
+2024,2024,4,non_life,_market,,Transportation,nl_marine_aviation,claims,162000000.0,data/raw/bnr_mpfss_2026_03.pdf,69,Product performance table
+2024,2024,4,non_life,_market,,Accident and health,nl_accident,gross_premium,3097000000.0,data/raw/bnr_mpfss_2026_03.pdf,69,Product performance table
+2024,2024,4,non_life,_market,,Accident and health,nl_accident,net_earned_premium,2067000000.0,data/raw/bnr_mpfss_2026_03.pdf,69,Product performance table
+2024,2024,4,non_life,_market,,Accident and health,nl_accident,claims,330000000.0,data/raw/bnr_mpfss_2026_03.pdf,69,Product performance table
+2024,2024,4,non_life,_market,,Engineering,nl_engineering,gross_premium,16369000000.0,data/raw/bnr_mpfss_2026_03.pdf,69,Product performance table
+2024,2024,4,non_life,_market,,Engineering,nl_engineering,net_earned_premium,1971000000.0,data/raw/bnr_mpfss_2026_03.pdf,69,Product performance table
+2024,2024,4,non_life,_market,,Engineering,nl_engineering,claims,872000000.0,data/raw/bnr_mpfss_2026_03.pdf,69,Product performance table
+2024,2024,4,non_life,_market,,Guarantee,nl_bonds,gross_premium,3524000000.0,data/raw/bnr_mpfss_2026_03.pdf,69,Product performance table
+2024,2024,4,non_life,_market,,Guarantee,nl_bonds,net_earned_premium,2251000000.0,data/raw/bnr_mpfss_2026_03.pdf,69,Product performance table
+2024,2024,4,non_life,_market,,Guarantee,nl_bonds,claims,3140000000.0,data/raw/bnr_mpfss_2026_03.pdf,69,Product performance table
+2024,2024,4,non_life,_market,,Medical,nl_health,gross_premium,36395000000.0,data/raw/bnr_mpfss_2026_03.pdf,69,Product performance table
+2024,2024,4,non_life,_market,,Medical,nl_health,net_earned_premium,29455000000.0,data/raw/bnr_mpfss_2026_03.pdf,69,Product performance table
+2024,2024,4,non_life,_market,,Medical,nl_health,claims,21339000000.0,data/raw/bnr_mpfss_2026_03.pdf,69,Product performance table
+2024,2024,4,non_life,_market,,Miscellaneous,nl_other,gross_premium,11213000000.0,data/raw/bnr_mpfss_2026_03.pdf,69,Product performance table
+2024,2024,4,non_life,_market,,Miscellaneous,nl_other,net_earned_premium,2865000000.0,data/raw/bnr_mpfss_2026_03.pdf,69,Product performance table
+2024,2024,4,non_life,_market,,Miscellaneous,nl_other,claims,1070000000.0,data/raw/bnr_mpfss_2026_03.pdf,69,Product performance table
+2024,2024,4,non_life,_market,,sum of products,nl_total,gross_premium,165874000000.0,data/raw/bnr_mpfss_2026_03.pdf,69,Product performance table (derived: sum of products)
+2024,2024,4,non_life,_market,,sum of products,nl_total,net_earned_premium,109107000000.0,data/raw/bnr_mpfss_2026_03.pdf,69,Product performance table (derived: sum of products)
+2024,2024,4,non_life,_market,,sum of products,nl_total,claims,60382000000.0,data/raw/bnr_mpfss_2026_03.pdf,69,Product performance table (derived: sum of products)
+2025,2025,4,non_life,_market,,Motor,nl_motor,gross_premium,79845000000.0,data/raw/bnr_mpfss_2026_03.pdf,69,Product performance table
+2025,2025,4,non_life,_market,,Motor,nl_motor,net_earned_premium,71026000000.0,data/raw/bnr_mpfss_2026_03.pdf,69,Product performance table
+2025,2025,4,non_life,_market,,Motor,nl_motor,claims,37161000000.0,data/raw/bnr_mpfss_2026_03.pdf,69,Product performance table
+2025,2025,4,non_life,_market,,Property,nl_property,gross_premium,25859000000.0,data/raw/bnr_mpfss_2026_03.pdf,69,Product performance table
+2025,2025,4,non_life,_market,,Property,nl_property,net_earned_premium,9025000000.0,data/raw/bnr_mpfss_2026_03.pdf,69,Product performance table
+2025,2025,4,non_life,_market,,Property,nl_property,claims,1434000000.0,data/raw/bnr_mpfss_2026_03.pdf,69,Product performance table
+2025,2025,4,non_life,_market,,Liability,nl_liability,gross_premium,5783000000.0,data/raw/bnr_mpfss_2026_03.pdf,69,Product performance table
+2025,2025,4,non_life,_market,,Liability,nl_liability,net_earned_premium,2367000000.0,data/raw/bnr_mpfss_2026_03.pdf,69,Product performance table
+2025,2025,4,non_life,_market,,Liability,nl_liability,claims,536000000.0,data/raw/bnr_mpfss_2026_03.pdf,69,Product performance table
+2025,2025,4,non_life,_market,,Transportation,nl_marine_aviation,gross_premium,2008000000.0,data/raw/bnr_mpfss_2026_03.pdf,69,Product performance table
+2025,2025,4,non_life,_market,,Transportation,nl_marine_aviation,net_earned_premium,919000000.0,data/raw/bnr_mpfss_2026_03.pdf,69,Product performance table
+2025,2025,4,non_life,_market,,Transportation,nl_marine_aviation,claims,296000000.0,data/raw/bnr_mpfss_2026_03.pdf,69,Product performance table
+2025,2025,4,non_life,_market,,Accident and health,nl_accident,gross_premium,3088000000.0,data/raw/bnr_mpfss_2026_03.pdf,69,Product performance table
+2025,2025,4,non_life,_market,,Accident and health,nl_accident,net_earned_premium,2200000000.0,data/raw/bnr_mpfss_2026_03.pdf,69,Product performance table
+2025,2025,4,non_life,_market,,Accident and health,nl_accident,claims,438000000.0,data/raw/bnr_mpfss_2026_03.pdf,69,Product performance table
+2025,2025,4,non_life,_market,,Engineering,nl_engineering,gross_premium,11478000000.0,data/raw/bnr_mpfss_2026_03.pdf,69,Product performance table
+2025,2025,4,non_life,_market,,Engineering,nl_engineering,net_earned_premium,2829000000.0,data/raw/bnr_mpfss_2026_03.pdf,69,Product performance table
+2025,2025,4,non_life,_market,,Engineering,nl_engineering,claims,496000000.0,data/raw/bnr_mpfss_2026_03.pdf,69,Product performance table
+2025,2025,4,non_life,_market,,Guarantee,nl_bonds,gross_premium,4549000000.0,data/raw/bnr_mpfss_2026_03.pdf,69,Product performance table
+2025,2025,4,non_life,_market,,Guarantee,nl_bonds,net_earned_premium,2269000000.0,data/raw/bnr_mpfss_2026_03.pdf,69,Product performance table
+2025,2025,4,non_life,_market,,Guarantee,nl_bonds,claims,904000000.0,data/raw/bnr_mpfss_2026_03.pdf,69,Product performance table
+2025,2025,4,non_life,_market,,Medical,nl_health,gross_premium,43078000000.0,data/raw/bnr_mpfss_2026_03.pdf,69,Product performance table
+2025,2025,4,non_life,_market,,Medical,nl_health,net_earned_premium,34146000000.0,data/raw/bnr_mpfss_2026_03.pdf,69,Product performance table
+2025,2025,4,non_life,_market,,Medical,nl_health,claims,26160000000.0,data/raw/bnr_mpfss_2026_03.pdf,69,Product performance table
+2025,2025,4,non_life,_market,,Miscellaneous,nl_other,gross_premium,12393000000.0,data/raw/bnr_mpfss_2026_03.pdf,69,Product performance table
+2025,2025,4,non_life,_market,,Miscellaneous,nl_other,net_earned_premium,3708000000.0,data/raw/bnr_mpfss_2026_03.pdf,69,Product performance table
+2025,2025,4,non_life,_market,,Miscellaneous,nl_other,claims,1504000000.0,data/raw/bnr_mpfss_2026_03.pdf,69,Product performance table
+2025,2025,4,non_life,_market,,sum of products,nl_total,gross_premium,188081000000.0,data/raw/bnr_mpfss_2026_03.pdf,69,Product performance table (derived: sum of products)
+2025,2025,4,non_life,_market,,sum of products,nl_total,net_earned_premium,128489000000.0,data/raw/bnr_mpfss_2026_03.pdf,69,Product performance table (derived: sum of products)
+2025,2025,4,non_life,_market,,sum of products,nl_total,claims,68929000000.0,data/raw/bnr_mpfss_2026_03.pdf,69,Product performance table (derived: sum of products)
+2022,2022,4,life,_market,,Ordinary life,individual_life,gross_premium,12019000000.0,data/raw/bnr_mpfss_2024_03.pdf,61,Product performance table
+2022,2022,4,life,_market,,Ordinary life,individual_life,net_earned_premium,10903000000.0,data/raw/bnr_mpfss_2024_03.pdf,61,Product performance table
+2022,2022,4,life,_market,,Ordinary life,individual_life,claims,7810000000.0,data/raw/bnr_mpfss_2024_03.pdf,61,Product performance table
+2022,2022,4,life,_market,,Traditional life,individual_life,gross_premium,2623000000.0,data/raw/bnr_mpfss_2024_03.pdf,61,Product performance table
+2022,2022,4,life,_market,,Traditional life,individual_life,net_earned_premium,2169000000.0,data/raw/bnr_mpfss_2024_03.pdf,61,Product performance table
+2022,2022,4,life,_market,,Traditional life,individual_life,claims,2899000000.0,data/raw/bnr_mpfss_2024_03.pdf,61,Product performance table
+2022,2022,4,life,_market,,Term life,group_life,gross_premium,6368000000.0,data/raw/bnr_mpfss_2024_03.pdf,61,Product performance table
+2022,2022,4,life,_market,,Term life,group_life,net_earned_premium,3642000000.0,data/raw/bnr_mpfss_2024_03.pdf,61,Product performance table
+2022,2022,4,life,_market,,Term life,group_life,claims,1521000000.0,data/raw/bnr_mpfss_2024_03.pdf,61,Product performance table
+2022,2022,4,life,_market,,Credit life,credit_life,gross_premium,7036000000.0,data/raw/bnr_mpfss_2024_03.pdf,61,Product performance table
+2022,2022,4,life,_market,,Credit life,credit_life,net_earned_premium,3532000000.0,data/raw/bnr_mpfss_2024_03.pdf,61,Product performance table
+2022,2022,4,life,_market,,Credit life,credit_life,claims,3171000000.0,data/raw/bnr_mpfss_2024_03.pdf,61,Product performance table
+2022,2022,4,life,_market,,Funeral and others,funeral,gross_premium,1669000000.0,data/raw/bnr_mpfss_2024_03.pdf,61,Product performance table
+2022,2022,4,life,_market,,Funeral and others,funeral,net_earned_premium,1540000000.0,data/raw/bnr_mpfss_2024_03.pdf,61,Product performance table
+2022,2022,4,life,_market,,Funeral and others,funeral,claims,1047000000.0,data/raw/bnr_mpfss_2024_03.pdf,61,Product performance table
+2022,2022,4,life,_market,,sum of products,total,gross_premium,29715000000.0,data/raw/bnr_mpfss_2024_03.pdf,61,Product performance table (derived: sum of products)
+2022,2022,4,life,_market,,sum of products,total,net_earned_premium,21786000000.0,data/raw/bnr_mpfss_2024_03.pdf,61,Product performance table (derived: sum of products)
+2022,2022,4,life,_market,,sum of products,total,claims,16448000000.0,data/raw/bnr_mpfss_2024_03.pdf,61,Product performance table (derived: sum of products)
+2023,2023,4,life,_market,,Ordinary life,individual_life,gross_premium,12050000000.0,data/raw/bnr_mpfss_2025_03.pdf,59,Product performance table
+2023,2023,4,life,_market,,Ordinary life,individual_life,net_earned_premium,10855000000.0,data/raw/bnr_mpfss_2025_03.pdf,59,Product performance table
+2023,2023,4,life,_market,,Ordinary life,individual_life,claims,7216000000.0,data/raw/bnr_mpfss_2025_03.pdf,59,Product performance table
+2023,2023,4,life,_market,,Traditional life,individual_life,gross_premium,2834000000.0,data/raw/bnr_mpfss_2025_03.pdf,59,Product performance table
+2023,2023,4,life,_market,,Traditional life,individual_life,net_earned_premium,2040000000.0,data/raw/bnr_mpfss_2025_03.pdf,59,Product performance table
+2023,2023,4,life,_market,,Traditional life,individual_life,claims,2326000000.0,data/raw/bnr_mpfss_2025_03.pdf,59,Product performance table
+2023,2023,4,life,_market,,Term life,group_life,gross_premium,4018000000.0,data/raw/bnr_mpfss_2025_03.pdf,59,Product performance table
+2023,2023,4,life,_market,,Term life,group_life,net_earned_premium,2499000000.0,data/raw/bnr_mpfss_2025_03.pdf,59,Product performance table
+2023,2023,4,life,_market,,Term life,group_life,claims,2709000000.0,data/raw/bnr_mpfss_2025_03.pdf,59,Product performance table
+2023,2023,4,life,_market,,Credit life,credit_life,gross_premium,9086000000.0,data/raw/bnr_mpfss_2025_03.pdf,59,Product performance table
+2023,2023,4,life,_market,,Credit life,credit_life,net_earned_premium,6236000000.0,data/raw/bnr_mpfss_2025_03.pdf,59,Product performance table
+2023,2023,4,life,_market,,Credit life,credit_life,claims,3944000000.0,data/raw/bnr_mpfss_2025_03.pdf,59,Product performance table
+2023,2023,4,life,_market,,Funeral and others,funeral,gross_premium,868000000.0,data/raw/bnr_mpfss_2025_03.pdf,59,Product performance table
+2023,2023,4,life,_market,,Funeral and others,funeral,net_earned_premium,790000000.0,data/raw/bnr_mpfss_2025_03.pdf,59,Product performance table
+2023,2023,4,life,_market,,Funeral and others,funeral,claims,518000000.0,data/raw/bnr_mpfss_2025_03.pdf,59,Product performance table
+2023,2023,4,life,_market,,sum of products,total,gross_premium,28856000000.0,data/raw/bnr_mpfss_2025_03.pdf,59,Product performance table (derived: sum of products)
+2023,2023,4,life,_market,,sum of products,total,net_earned_premium,22420000000.0,data/raw/bnr_mpfss_2025_03.pdf,59,Product performance table (derived: sum of products)
+2023,2023,4,life,_market,,sum of products,total,claims,16713000000.0,data/raw/bnr_mpfss_2025_03.pdf,59,Product performance table (derived: sum of products)
+2024,2024,4,life,_market,,Ordinary life,individual_life,gross_premium,14142000000.0,data/raw/bnr_mpfss_2026_03.pdf,70,Product performance table
+2024,2024,4,life,_market,,Ordinary life,individual_life,net_earned_premium,13121000000.0,data/raw/bnr_mpfss_2026_03.pdf,70,Product performance table
+2024,2024,4,life,_market,,Ordinary life,individual_life,claims,8738000000.0,data/raw/bnr_mpfss_2026_03.pdf,70,Product performance table
+2024,2024,4,life,_market,,Traditional life,individual_life,gross_premium,3420000000.0,data/raw/bnr_mpfss_2026_03.pdf,70,Product performance table
+2024,2024,4,life,_market,,Traditional life,individual_life,net_earned_premium,3194000000.0,data/raw/bnr_mpfss_2026_03.pdf,70,Product performance table
+2024,2024,4,life,_market,,Traditional life,individual_life,claims,444000000.0,data/raw/bnr_mpfss_2026_03.pdf,70,Product performance table
+2024,2024,4,life,_market,,Term life,group_life,gross_premium,6145000000.0,data/raw/bnr_mpfss_2026_03.pdf,70,Product performance table
+2024,2024,4,life,_market,,Term life,group_life,net_earned_premium,3900000000.0,data/raw/bnr_mpfss_2026_03.pdf,70,Product performance table
+2024,2024,4,life,_market,,Term life,group_life,claims,5124000000.0,data/raw/bnr_mpfss_2026_03.pdf,70,Product performance table
+2024,2024,4,life,_market,,Credit life,credit_life,gross_premium,12218000000.0,data/raw/bnr_mpfss_2026_03.pdf,70,Product performance table
+2024,2024,4,life,_market,,Credit life,credit_life,net_earned_premium,7715000000.0,data/raw/bnr_mpfss_2026_03.pdf,70,Product performance table
+2024,2024,4,life,_market,,Credit life,credit_life,claims,4864000000.0,data/raw/bnr_mpfss_2026_03.pdf,70,Product performance table
+2024,2024,4,life,_market,,Funeral and others,funeral,gross_premium,4451000000.0,data/raw/bnr_mpfss_2026_03.pdf,70,Product performance table
+2024,2024,4,life,_market,,Funeral and others,funeral,net_earned_premium,4271000000.0,data/raw/bnr_mpfss_2026_03.pdf,70,Product performance table
+2024,2024,4,life,_market,,Funeral and others,funeral,claims,2672000000.0,data/raw/bnr_mpfss_2026_03.pdf,70,Product performance table
+2024,2024,4,life,_market,,sum of products,total,gross_premium,40376000000.0,data/raw/bnr_mpfss_2026_03.pdf,70,Product performance table (derived: sum of products)
+2024,2024,4,life,_market,,sum of products,total,net_earned_premium,32201000000.0,data/raw/bnr_mpfss_2026_03.pdf,70,Product performance table (derived: sum of products)
+2024,2024,4,life,_market,,sum of products,total,claims,21842000000.0,data/raw/bnr_mpfss_2026_03.pdf,70,Product performance table (derived: sum of products)
+2025,2025,4,life,_market,,Ordinary life,individual_life,gross_premium,15495000000.0,data/raw/bnr_mpfss_2026_03.pdf,70,Product performance table
+2025,2025,4,life,_market,,Ordinary life,individual_life,net_earned_premium,14146000000.0,data/raw/bnr_mpfss_2026_03.pdf,70,Product performance table
+2025,2025,4,life,_market,,Ordinary life,individual_life,claims,14194000000.0,data/raw/bnr_mpfss_2026_03.pdf,70,Product performance table
+2025,2025,4,life,_market,,Traditional life,individual_life,gross_premium,3937000000.0,data/raw/bnr_mpfss_2026_03.pdf,70,Product performance table
+2025,2025,4,life,_market,,Traditional life,individual_life,net_earned_premium,3591000000.0,data/raw/bnr_mpfss_2026_03.pdf,70,Product performance table
+2025,2025,4,life,_market,,Traditional life,individual_life,claims,2789000000.0,data/raw/bnr_mpfss_2026_03.pdf,70,Product performance table
+2025,2025,4,life,_market,,Term life,group_life,gross_premium,5729000000.0,data/raw/bnr_mpfss_2026_03.pdf,70,Product performance table
+2025,2025,4,life,_market,,Term life,group_life,net_earned_premium,3409000000.0,data/raw/bnr_mpfss_2026_03.pdf,70,Product performance table
+2025,2025,4,life,_market,,Term life,group_life,claims,2040000000.0,data/raw/bnr_mpfss_2026_03.pdf,70,Product performance table
+2025,2025,4,life,_market,,Credit life,credit_life,gross_premium,15185000000.0,data/raw/bnr_mpfss_2026_03.pdf,70,Product performance table
+2025,2025,4,life,_market,,Credit life,credit_life,net_earned_premium,9713000000.0,data/raw/bnr_mpfss_2026_03.pdf,70,Product performance table
+2025,2025,4,life,_market,,Credit life,credit_life,claims,3774000000.0,data/raw/bnr_mpfss_2026_03.pdf,70,Product performance table
+2025,2025,4,life,_market,,Funeral and others,funeral,gross_premium,5157000000.0,data/raw/bnr_mpfss_2026_03.pdf,70,Product performance table
+2025,2025,4,life,_market,,Funeral and others,funeral,net_earned_premium,4222000000.0,data/raw/bnr_mpfss_2026_03.pdf,70,Product performance table
+2025,2025,4,life,_market,,Funeral and others,funeral,claims,2654000000.0,data/raw/bnr_mpfss_2026_03.pdf,70,Product performance table
+2025,2025,4,life,_market,,sum of products,total,gross_premium,45503000000.0,data/raw/bnr_mpfss_2026_03.pdf,70,Product performance table (derived: sum of products)
+2025,2025,4,life,_market,,sum of products,total,net_earned_premium,35081000000.0,data/raw/bnr_mpfss_2026_03.pdf,70,Product performance table (derived: sum of products)
+2025,2025,4,life,_market,,sum of products,total,claims,25451000000.0,data/raw/bnr_mpfss_2026_03.pdf,70,Product performance table (derived: sum of products)
+2026,2026,2,non_life,_market,,Motor,nl_motor,insurance_revenue,40900000000.0,data/raw/bnr_mpfss_2026_10.pdf,72,"Table 21 (half-year to June, IFRS 17)"
+2026,2026,2,non_life,_market,,Motor,nl_motor,gross_claims,23500000000.0,data/raw/bnr_mpfss_2026_10.pdf,72,"Table 21 (half-year to June, IFRS 17)"
+2026,2026,2,non_life,_market,,Motor,nl_motor,insurance_service_result,5000000000.0,data/raw/bnr_mpfss_2026_10.pdf,72,"Table 21 (half-year to June, IFRS 17)"
+2026,2026,2,non_life,_market,,Medical,nl_health,insurance_revenue,28200000000.0,data/raw/bnr_mpfss_2026_10.pdf,72,"Table 21 (half-year to June, IFRS 17)"
+2026,2026,2,non_life,_market,,Medical,nl_health,gross_claims,19700000000.0,data/raw/bnr_mpfss_2026_10.pdf,72,"Table 21 (half-year to June, IFRS 17)"
+2026,2026,2,non_life,_market,,Medical,nl_health,insurance_service_result,-300000000.0,data/raw/bnr_mpfss_2026_10.pdf,72,"Table 21 (half-year to June, IFRS 17)"
+2026,2026,2,non_life,_market,,Fire,nl_property,insurance_revenue,14500000000.0,data/raw/bnr_mpfss_2026_10.pdf,72,"Table 21 (half-year to June, IFRS 17)"
+2026,2026,2,non_life,_market,,Fire,nl_property,gross_claims,2600000000.0,data/raw/bnr_mpfss_2026_10.pdf,72,"Table 21 (half-year to June, IFRS 17)"
+2026,2026,2,non_life,_market,,Fire,nl_property,insurance_service_result,4000000000.0,data/raw/bnr_mpfss_2026_10.pdf,72,"Table 21 (half-year to June, IFRS 17)"
+2026,2026,2,non_life,_market,,Engineering,nl_engineering,insurance_revenue,6700000000.0,data/raw/bnr_mpfss_2026_10.pdf,72,"Table 21 (half-year to June, IFRS 17)"
+2026,2026,2,non_life,_market,,Engineering,nl_engineering,gross_claims,1200000000.0,data/raw/bnr_mpfss_2026_10.pdf,72,"Table 21 (half-year to June, IFRS 17)"
+2026,2026,2,non_life,_market,,Engineering,nl_engineering,insurance_service_result,1900000000.0,data/raw/bnr_mpfss_2026_10.pdf,72,"Table 21 (half-year to June, IFRS 17)"
+2026,2026,2,non_life,_market,,Microinsurance,nl_other,insurance_revenue,6200000000.0,data/raw/bnr_mpfss_2026_10.pdf,72,"Table 21 (half-year to June, IFRS 17)"
+2026,2026,2,non_life,_market,,Microinsurance,nl_other,gross_claims,2200000000.0,data/raw/bnr_mpfss_2026_10.pdf,72,"Table 21 (half-year to June, IFRS 17)"
+2026,2026,2,non_life,_market,,Microinsurance,nl_other,insurance_service_result,1400000000.0,data/raw/bnr_mpfss_2026_10.pdf,72,"Table 21 (half-year to June, IFRS 17)"
+2026,2026,2,non_life,_market,,Liability,nl_liability,insurance_revenue,2700000000.0,data/raw/bnr_mpfss_2026_10.pdf,72,"Table 21 (half-year to June, IFRS 17)"
+2026,2026,2,non_life,_market,,Liability,nl_liability,gross_claims,400000000.0,data/raw/bnr_mpfss_2026_10.pdf,72,"Table 21 (half-year to June, IFRS 17)"
+2026,2026,2,non_life,_market,,Liability,nl_liability,insurance_service_result,800000000.0,data/raw/bnr_mpfss_2026_10.pdf,72,"Table 21 (half-year to June, IFRS 17)"
+2026,2026,2,non_life,_market,,Agriculture,nl_agriculture,insurance_revenue,1600000000.0,data/raw/bnr_mpfss_2026_10.pdf,72,"Table 21 (half-year to June, IFRS 17)"
+2026,2026,2,non_life,_market,,Agriculture,nl_agriculture,gross_claims,700000000.0,data/raw/bnr_mpfss_2026_10.pdf,72,"Table 21 (half-year to June, IFRS 17)"
+2026,2026,2,non_life,_market,,Agriculture,nl_agriculture,insurance_service_result,0.0,data/raw/bnr_mpfss_2026_10.pdf,72,"Table 21 (half-year to June, IFRS 17)"
+2026,2026,2,non_life,_market,,Bond,nl_bonds,insurance_revenue,1500000000.0,data/raw/bnr_mpfss_2026_10.pdf,72,"Table 21 (half-year to June, IFRS 17)"
+2026,2026,2,non_life,_market,,Bond,nl_bonds,gross_claims,-1600000000.0,data/raw/bnr_mpfss_2026_10.pdf,72,"Table 21 (half-year to June, IFRS 17)"
+2026,2026,2,non_life,_market,,Bond,nl_bonds,insurance_service_result,-600000000.0,data/raw/bnr_mpfss_2026_10.pdf,72,"Table 21 (half-year to June, IFRS 17)"
+2026,2026,2,non_life,_market,,Personal accident,nl_accident,insurance_revenue,1200000000.0,data/raw/bnr_mpfss_2026_10.pdf,72,"Table 21 (half-year to June, IFRS 17)"
+2026,2026,2,non_life,_market,,Personal accident,nl_accident,gross_claims,100000000.0,data/raw/bnr_mpfss_2026_10.pdf,72,"Table 21 (half-year to June, IFRS 17)"
+2026,2026,2,non_life,_market,,Personal accident,nl_accident,insurance_service_result,600000000.0,data/raw/bnr_mpfss_2026_10.pdf,72,"Table 21 (half-year to June, IFRS 17)"
+2026,2026,2,non_life,_market,,Marine,nl_marine_aviation,insurance_revenue,1100000000.0,data/raw/bnr_mpfss_2026_10.pdf,72,"Table 21 (half-year to June, IFRS 17)"
+2026,2026,2,non_life,_market,,Marine,nl_marine_aviation,gross_claims,200000000.0,data/raw/bnr_mpfss_2026_10.pdf,72,"Table 21 (half-year to June, IFRS 17)"
+2026,2026,2,non_life,_market,,Marine,nl_marine_aviation,insurance_service_result,300000000.0,data/raw/bnr_mpfss_2026_10.pdf,72,"Table 21 (half-year to June, IFRS 17)"
+2026,2026,2,non_life,_market,,Theft,nl_other,insurance_revenue,900000000.0,data/raw/bnr_mpfss_2026_10.pdf,72,"Table 21 (half-year to June, IFRS 17)"
+2026,2026,2,non_life,_market,,Theft,nl_other,gross_claims,100000000.0,data/raw/bnr_mpfss_2026_10.pdf,72,"Table 21 (half-year to June, IFRS 17)"
+2026,2026,2,non_life,_market,,Theft,nl_other,insurance_service_result,100000000.0,data/raw/bnr_mpfss_2026_10.pdf,72,"Table 21 (half-year to June, IFRS 17)"
+2026,2026,2,non_life,_market,,Aviation,nl_marine_aviation,insurance_revenue,100000000.0,data/raw/bnr_mpfss_2026_10.pdf,72,"Table 21 (half-year to June, IFRS 17)"
+2026,2026,2,non_life,_market,,Aviation,nl_marine_aviation,gross_claims,0.0,data/raw/bnr_mpfss_2026_10.pdf,72,"Table 21 (half-year to June, IFRS 17)"
+2026,2026,2,non_life,_market,,Aviation,nl_marine_aviation,insurance_service_result,0.0,data/raw/bnr_mpfss_2026_10.pdf,72,"Table 21 (half-year to June, IFRS 17)"
+2026,2026,2,non_life,_market,,sum of products,nl_total,insurance_revenue,105600000000.0,data/raw/bnr_mpfss_2026_10.pdf,72,"Table 21 (half-year to June, IFRS 17), derived"
+2026,2026,2,non_life,_market,,sum of products,nl_total,gross_claims,49100000000.0,data/raw/bnr_mpfss_2026_10.pdf,72,"Table 21 (half-year to June, IFRS 17), derived"
+2026,2026,2,non_life,_market,,sum of products,nl_total,insurance_service_result,13200000000.0,data/raw/bnr_mpfss_2026_10.pdf,72,"Table 21 (half-year to June, IFRS 17), derived"
+2026,2026,2,life,_market,,life insurance,total,insurance_revenue,16000000000.0,data/raw/bnr_mpfss_2026_10.pdf,72,"Table 21 (half-year to June, IFRS 17)"
+2026,2026,2,life,_market,,life insurance,total,gross_claims,4800000000.0,data/raw/bnr_mpfss_2026_10.pdf,72,"Table 21 (half-year to June, IFRS 17)"
+2026,2026,2,life,_market,,life insurance,total,insurance_service_result,3300000000.0,data/raw/bnr_mpfss_2026_10.pdf,72,"Table 21 (half-year to June, IFRS 17)"
+2022,2022,4,life,sanlamallianz_life_rw,sanlamallianz,insurance revenue,total,insurance_revenue,8533144000.0,data/raw/insurer_sanlam_life_2023.md,statements,Statement of profit or loss / financial position
+2022,2022,4,life,sanlamallianz_life_rw,sanlamallianz,insurance service expenses,total,insurance_service_expenses,6672830000.0,data/raw/insurer_sanlam_life_2023.md,statements,Statement of profit or loss / financial position
+2022,2022,4,life,sanlamallianz_life_rw,sanlamallianz,insurance service result,total,insurance_service_result,1577222000.0,data/raw/insurer_sanlam_life_2023.md,statements,Statement of profit or loss / financial position
+2022,2022,4,life,sanlamallianz_life_rw,sanlamallianz,investment income,total,investment_income,4609818000.0,data/raw/insurer_sanlam_life_2023.md,statements,Statement of profit or loss / financial position
+2022,2022,4,life,sanlamallianz_life_rw,sanlamallianz,profit before tax,total,profit_before_tax,2817633000.0,data/raw/insurer_sanlam_life_2023.md,statements,Statement of profit or loss / financial position
+2022,2022,4,life,sanlamallianz_life_rw,sanlamallianz,profit after tax,total,profit_after_tax,2534705000.0,data/raw/insurer_sanlam_life_2023.md,statements,Statement of profit or loss / financial position
+2022,2022,4,life,sanlamallianz_life_rw,sanlamallianz,total assets,total,total_assets,56855846000.0,data/raw/insurer_sanlam_life_2023.md,statements,Statement of profit or loss / financial position
+2023,2023,4,life,sanlamallianz_life_rw,sanlamallianz,insurance revenue,total,insurance_revenue,12910136000.0,data/raw/insurer_sanlam_life_2023.md,statements,Statement of profit or loss / financial position
+2023,2023,4,life,sanlamallianz_life_rw,sanlamallianz,insurance service expenses,total,insurance_service_expenses,6562085000.0,data/raw/insurer_sanlam_life_2023.md,statements,Statement of profit or loss / financial position
+2023,2023,4,life,sanlamallianz_life_rw,sanlamallianz,insurance service result,total,insurance_service_result,5754215000.0,data/raw/insurer_sanlam_life_2023.md,statements,Statement of profit or loss / financial position
+2023,2023,4,life,sanlamallianz_life_rw,sanlamallianz,investment income,total,investment_income,7026252000.0,data/raw/insurer_sanlam_life_2023.md,statements,Statement of profit or loss / financial position
+2023,2023,4,life,sanlamallianz_life_rw,sanlamallianz,profit before tax,total,profit_before_tax,10323080000.0,data/raw/insurer_sanlam_life_2023.md,statements,Statement of profit or loss / financial position
+2023,2023,4,life,sanlamallianz_life_rw,sanlamallianz,profit after tax,total,profit_after_tax,8596538000.0,data/raw/insurer_sanlam_life_2023.md,statements,Statement of profit or loss / financial position
+2023,2023,4,life,sanlamallianz_life_rw,sanlamallianz,total assets,total,total_assets,62238707000.0,data/raw/insurer_sanlam_life_2023.md,statements,Statement of profit or loss / financial position
+2024,2024,4,life,sanlamallianz_life_rw,sanlamallianz,insurance revenue,total,insurance_revenue,11402586000.0,data/raw/insurer_sanlam_life_2025.md,statements,Statement of profit or loss / financial position
+2024,2024,4,life,sanlamallianz_life_rw,sanlamallianz,insurance service expenses,total,insurance_service_expenses,8774015000.0,data/raw/insurer_sanlam_life_2025.md,statements,Statement of profit or loss / financial position
+2024,2024,4,life,sanlamallianz_life_rw,sanlamallianz,insurance service result,total,insurance_service_result,2915009000.0,data/raw/insurer_sanlam_life_2025.md,statements,Statement of profit or loss / financial position
+2024,2024,4,life,sanlamallianz_life_rw,sanlamallianz,investment income,total,investment_income,5993843000.0,data/raw/insurer_sanlam_life_2025.md,statements,Statement of profit or loss / financial position
+2024,2024,4,life,sanlamallianz_life_rw,sanlamallianz,profit before tax,total,profit_before_tax,7450380000.0,data/raw/insurer_sanlam_life_2025.md,statements,Statement of profit or loss / financial position
+2024,2024,4,life,sanlamallianz_life_rw,sanlamallianz,profit after tax,total,profit_after_tax,5549952000.0,data/raw/insurer_sanlam_life_2025.md,statements,Statement of profit or loss / financial position
+2024,2024,4,life,sanlamallianz_life_rw,sanlamallianz,total assets,total,total_assets,64087240000.0,data/raw/insurer_sanlam_life_2025.md,statements,Statement of profit or loss / financial position
+2025,2025,4,life,sanlamallianz_life_rw,sanlamallianz,insurance revenue,total,insurance_revenue,14884111000.0,data/raw/insurer_sanlam_life_2025.md,statements,Statement of profit or loss / financial position
+2025,2025,4,life,sanlamallianz_life_rw,sanlamallianz,insurance service expenses,total,insurance_service_expenses,13950557000.0,data/raw/insurer_sanlam_life_2025.md,statements,Statement of profit or loss / financial position
+2025,2025,4,life,sanlamallianz_life_rw,sanlamallianz,insurance service result,total,insurance_service_result,559024000.0,data/raw/insurer_sanlam_life_2025.md,statements,Statement of profit or loss / financial position
+2025,2025,4,life,sanlamallianz_life_rw,sanlamallianz,investment income,total,investment_income,6984589000.0,data/raw/insurer_sanlam_life_2025.md,statements,Statement of profit or loss / financial position
+2025,2025,4,life,sanlamallianz_life_rw,sanlamallianz,profit before tax,total,profit_before_tax,4083578000.0,data/raw/insurer_sanlam_life_2025.md,statements,Statement of profit or loss / financial position
+2025,2025,4,life,sanlamallianz_life_rw,sanlamallianz,profit after tax,total,profit_after_tax,3298789000.0,data/raw/insurer_sanlam_life_2025.md,statements,Statement of profit or loss / financial position
+2025,2025,4,life,sanlamallianz_life_rw,sanlamallianz,total assets,total,total_assets,67103833000.0,data/raw/insurer_sanlam_life_2025.md,statements,Statement of profit or loss / financial position
+2024,2024,4,life,sonarwa_life_rw,sonarwa,insurance revenue,total,insurance_revenue,5965402000.0,data/raw/insurer_sonarwa_life_2025.md,statements,Statement of profit or loss / financial position
+2024,2024,4,life,sonarwa_life_rw,sonarwa,insurance service expenses,total,insurance_service_expenses,2443835000.0,data/raw/insurer_sonarwa_life_2025.md,statements,Statement of profit or loss / financial position
+2024,2024,4,life,sonarwa_life_rw,sonarwa,insurance service result,total,insurance_service_result,2559600000.0,data/raw/insurer_sonarwa_life_2025.md,statements,Statement of profit or loss / financial position
+2024,2024,4,life,sonarwa_life_rw,sonarwa,investment income,total,investment_income,2006475000.0,data/raw/insurer_sonarwa_life_2025.md,statements,Statement of profit or loss / financial position
+2024,2024,4,life,sonarwa_life_rw,sonarwa,profit before tax,total,profit_before_tax,1638593000.0,data/raw/insurer_sonarwa_life_2025.md,statements,Statement of profit or loss / financial position
+2024,2024,4,life,sonarwa_life_rw,sonarwa,profit after tax,total,profit_after_tax,1468440000.0,data/raw/insurer_sonarwa_life_2025.md,statements,Statement of profit or loss / financial position
+2024,2024,4,life,sonarwa_life_rw,sonarwa,total assets,total,total_assets,29553337000.0,data/raw/insurer_sonarwa_life_2025.md,statements,Statement of profit or loss / financial position
+2025,2025,4,life,sonarwa_life_rw,sonarwa,insurance revenue,total,insurance_revenue,7330169000.0,data/raw/insurer_sonarwa_life_2025.md,statements,Statement of profit or loss / financial position
+2025,2025,4,life,sonarwa_life_rw,sonarwa,insurance service expenses,total,insurance_service_expenses,6380451000.0,data/raw/insurer_sonarwa_life_2025.md,statements,Statement of profit or loss / financial position
+2025,2025,4,life,sonarwa_life_rw,sonarwa,insurance service result,total,insurance_service_result,826472000.0,data/raw/insurer_sonarwa_life_2025.md,statements,Statement of profit or loss / financial position
+2025,2025,4,life,sonarwa_life_rw,sonarwa,investment income,total,investment_income,2284513000.0,data/raw/insurer_sonarwa_life_2025.md,statements,Statement of profit or loss / financial position
+2025,2025,4,life,sonarwa_life_rw,sonarwa,profit before tax,total,profit_before_tax,805537000.0,data/raw/insurer_sonarwa_life_2025.md,statements,Statement of profit or loss / financial position
+2025,2025,4,life,sonarwa_life_rw,sonarwa,profit after tax,total,profit_after_tax,545676000.0,data/raw/insurer_sonarwa_life_2025.md,statements,Statement of profit or loss / financial position
+2025,2025,4,life,sonarwa_life_rw,sonarwa,total assets,total,total_assets,32890692000.0,data/raw/insurer_sonarwa_life_2025.md,statements,Statement of profit or loss / financial position
+2024,2024,4,life,prime_life_rw,prime,insurance revenue,total,insurance_revenue,4817433000.0,data/raw/insurer_short_statements.md,statements,Statement of profit or loss / financial position
+2024,2024,4,life,prime_life_rw,prime,insurance service expenses,total,insurance_service_expenses,2560329000.0,data/raw/insurer_short_statements.md,statements,Statement of profit or loss / financial position
+2024,2024,4,life,prime_life_rw,prime,insurance service result,total,insurance_service_result,1615748000.0,data/raw/insurer_short_statements.md,statements,Statement of profit or loss / financial position
+2024,2024,4,life,prime_life_rw,prime,investment income,total,investment_income,1016138000.0,data/raw/insurer_short_statements.md,statements,Statement of profit or loss / financial position
+2024,2024,4,life,prime_life_rw,prime,profit before tax,total,profit_before_tax,1241919000.0,data/raw/insurer_short_statements.md,statements,Statement of profit or loss / financial position
+2024,2024,4,life,prime_life_rw,prime,profit after tax,total,profit_after_tax,1045560000.0,data/raw/insurer_short_statements.md,statements,Statement of profit or loss / financial position
+2024,2024,4,life,prime_life_rw,prime,total assets,total,total_assets,14993276000.0,data/raw/insurer_short_statements.md,statements,Statement of profit or loss / financial position
+2025,2025,4,life,prime_life_rw,prime,insurance revenue,total,insurance_revenue,4937484000.0,data/raw/insurer_short_statements.md,statements,Statement of profit or loss / financial position
+2025,2025,4,life,prime_life_rw,prime,insurance service expenses,total,insurance_service_expenses,3822649000.0,data/raw/insurer_short_statements.md,statements,Statement of profit or loss / financial position
+2025,2025,4,life,prime_life_rw,prime,insurance service result,total,insurance_service_result,920198000.0,data/raw/insurer_short_statements.md,statements,Statement of profit or loss / financial position
+2025,2025,4,life,prime_life_rw,prime,investment income,total,investment_income,1346283000.0,data/raw/insurer_short_statements.md,statements,Statement of profit or loss / financial position
+2025,2025,4,life,prime_life_rw,prime,profit before tax,total,profit_before_tax,474272000.0,data/raw/insurer_short_statements.md,statements,Statement of profit or loss / financial position
+2025,2025,4,life,prime_life_rw,prime,profit after tax,total,profit_after_tax,443499000.0,data/raw/insurer_short_statements.md,statements,Statement of profit or loss / financial position
+2025,2025,4,life,prime_life_rw,prime,total assets,total,total_assets,19499632000.0,data/raw/insurer_short_statements.md,statements,Statement of profit or loss / financial position
+2022,2022,4,non_life,sanlamallianz_general_rw,sanlamallianz,insurance revenue,nl_total,insurance_revenue,18920525000.0,data/raw/insurer_sanlam_gi_2023.md,statements,Statement of profit or loss / financial position
+2022,2022,4,non_life,sanlamallianz_general_rw,sanlamallianz,insurance service expenses,nl_total,insurance_service_expenses,13638675000.0,data/raw/insurer_sanlam_gi_2023.md,statements,Statement of profit or loss / financial position
+2022,2022,4,non_life,sanlamallianz_general_rw,sanlamallianz,insurance service result,nl_total,insurance_service_result,2835409000.0,data/raw/insurer_sanlam_gi_2023.md,statements,Statement of profit or loss / financial position
+2022,2022,4,non_life,sanlamallianz_general_rw,sanlamallianz,investment income,nl_total,investment_income,-1775765000.0,data/raw/insurer_sanlam_gi_2023.md,statements,Statement of profit or loss / financial position
+2022,2022,4,non_life,sanlamallianz_general_rw,sanlamallianz,profit before tax,nl_total,profit_before_tax,-3571193000.0,data/raw/insurer_sanlam_gi_2023.md,statements,Statement of profit or loss / financial position
+2022,2022,4,non_life,sanlamallianz_general_rw,sanlamallianz,profit after tax,nl_total,profit_after_tax,-2582430000.0,data/raw/insurer_sanlam_gi_2023.md,statements,Statement of profit or loss / financial position
+2022,2022,4,non_life,sanlamallianz_general_rw,sanlamallianz,total assets,nl_total,total_assets,38553225000.0,data/raw/insurer_sanlam_gi_2023.md,statements,Statement of profit or loss / financial position
+2023,2023,4,non_life,sanlamallianz_general_rw,sanlamallianz,insurance revenue,nl_total,insurance_revenue,24199807000.0,data/raw/insurer_sanlam_gi_2023.md,statements,Statement of profit or loss / financial position
+2023,2023,4,non_life,sanlamallianz_general_rw,sanlamallianz,insurance service expenses,nl_total,insurance_service_expenses,14714216000.0,data/raw/insurer_sanlam_gi_2023.md,statements,Statement of profit or loss / financial position
+2023,2023,4,non_life,sanlamallianz_general_rw,sanlamallianz,insurance service result,nl_total,insurance_service_result,5783401000.0,data/raw/insurer_sanlam_gi_2023.md,statements,Statement of profit or loss / financial position
+2023,2023,4,non_life,sanlamallianz_general_rw,sanlamallianz,investment income,nl_total,investment_income,1698588000.0,data/raw/insurer_sanlam_gi_2023.md,statements,Statement of profit or loss / financial position
+2023,2023,4,non_life,sanlamallianz_general_rw,sanlamallianz,profit before tax,nl_total,profit_before_tax,2526770000.0,data/raw/insurer_sanlam_gi_2023.md,statements,Statement of profit or loss / financial position
+2023,2023,4,non_life,sanlamallianz_general_rw,sanlamallianz,profit after tax,nl_total,profit_after_tax,797549000.0,data/raw/insurer_sanlam_gi_2023.md,statements,Statement of profit or loss / financial position
+2023,2023,4,non_life,sanlamallianz_general_rw,sanlamallianz,total assets,nl_total,total_assets,41421167000.0,data/raw/insurer_sanlam_gi_2023.md,statements,Statement of profit or loss / financial position
+2024,2024,4,non_life,sanlamallianz_general_rw,sanlamallianz,insurance revenue,nl_total,insurance_revenue,27553670000.0,data/raw/insurer_sanlam_gi_2025.md,statements,Statement of profit or loss / financial position
+2024,2024,4,non_life,sanlamallianz_general_rw,sanlamallianz,insurance service expenses,nl_total,insurance_service_expenses,18570857000.0,data/raw/insurer_sanlam_gi_2025.md,statements,Statement of profit or loss / financial position
+2024,2024,4,non_life,sanlamallianz_general_rw,sanlamallianz,insurance service result,nl_total,insurance_service_result,4433435000.0,data/raw/insurer_sanlam_gi_2025.md,statements,Statement of profit or loss / financial position
+2024,2024,4,non_life,sanlamallianz_general_rw,sanlamallianz,investment income,nl_total,investment_income,1827888000.0,data/raw/insurer_sanlam_gi_2025.md,statements,Statement of profit or loss / financial position
+2024,2024,4,non_life,sanlamallianz_general_rw,sanlamallianz,profit before tax,nl_total,profit_before_tax,851641000.0,data/raw/insurer_sanlam_gi_2025.md,statements,Statement of profit or loss / financial position
+2024,2024,4,non_life,sanlamallianz_general_rw,sanlamallianz,profit after tax,nl_total,profit_after_tax,373258000.0,data/raw/insurer_sanlam_gi_2025.md,statements,Statement of profit or loss / financial position
+2024,2024,4,non_life,sanlamallianz_general_rw,sanlamallianz,total assets,nl_total,total_assets,41911225000.0,data/raw/insurer_sanlam_gi_2025.md,statements,Statement of profit or loss / financial position
+2025,2025,4,non_life,sanlamallianz_general_rw,sanlamallianz,insurance revenue,nl_total,insurance_revenue,27064120000.0,data/raw/insurer_sanlam_gi_2025.md,statements,Statement of profit or loss / financial position
+2025,2025,4,non_life,sanlamallianz_general_rw,sanlamallianz,insurance service expenses,nl_total,insurance_service_expenses,19853406000.0,data/raw/insurer_sanlam_gi_2025.md,statements,Statement of profit or loss / financial position
+2025,2025,4,non_life,sanlamallianz_general_rw,sanlamallianz,insurance service result,nl_total,insurance_service_result,6871344000.0,data/raw/insurer_sanlam_gi_2025.md,statements,Statement of profit or loss / financial position
+2025,2025,4,non_life,sanlamallianz_general_rw,sanlamallianz,investment income,nl_total,investment_income,844581000.0,data/raw/insurer_sanlam_gi_2025.md,statements,Statement of profit or loss / financial position
+2025,2025,4,non_life,sanlamallianz_general_rw,sanlamallianz,profit before tax,nl_total,profit_before_tax,1209851000.0,data/raw/insurer_sanlam_gi_2025.md,statements,Statement of profit or loss / financial position
+2025,2025,4,non_life,sanlamallianz_general_rw,sanlamallianz,profit after tax,nl_total,profit_after_tax,814355000.0,data/raw/insurer_sanlam_gi_2025.md,statements,Statement of profit or loss / financial position
+2025,2025,4,non_life,sanlamallianz_general_rw,sanlamallianz,total assets,nl_total,total_assets,46432459000.0,data/raw/insurer_sanlam_gi_2025.md,statements,Statement of profit or loss / financial position
+2024,2024,4,non_life,prime_general_rw,prime,insurance revenue,nl_total,insurance_revenue,22326670000.0,data/raw/insurer_prime_general_2025.md,statements,Statement of profit or loss / financial position
+2024,2024,4,non_life,prime_general_rw,prime,insurance service expenses,nl_total,insurance_service_expenses,15332175000.0,data/raw/insurer_prime_general_2025.md,statements,Statement of profit or loss / financial position
+2024,2024,4,non_life,prime_general_rw,prime,insurance service result,nl_total,insurance_service_result,3638547000.0,data/raw/insurer_prime_general_2025.md,statements,Statement of profit or loss / financial position
+2024,2024,4,non_life,prime_general_rw,prime,investment income,nl_total,investment_income,2757727000.0,data/raw/insurer_prime_general_2025.md,statements,Statement of profit or loss / financial position
+2024,2024,4,non_life,prime_general_rw,prime,profit before tax,nl_total,profit_before_tax,6246786000.0,data/raw/insurer_prime_general_2025.md,statements,Statement of profit or loss / financial position
+2024,2024,4,non_life,prime_general_rw,prime,profit after tax,nl_total,profit_after_tax,4423866000.0,data/raw/insurer_prime_general_2025.md,statements,Statement of profit or loss / financial position
+2024,2024,4,non_life,prime_general_rw,prime,total assets,nl_total,total_assets,38187429000.0,data/raw/insurer_prime_general_2025.md,statements,Statement of profit or loss / financial position
+2025,2025,4,non_life,prime_general_rw,prime,insurance revenue,nl_total,insurance_revenue,24231630000.0,data/raw/insurer_prime_general_2025.md,statements,Statement of profit or loss / financial position
+2025,2025,4,non_life,prime_general_rw,prime,insurance service expenses,nl_total,insurance_service_expenses,17958009000.0,data/raw/insurer_prime_general_2025.md,statements,Statement of profit or loss / financial position
+2025,2025,4,non_life,prime_general_rw,prime,insurance service result,nl_total,insurance_service_result,3713938000.0,data/raw/insurer_prime_general_2025.md,statements,Statement of profit or loss / financial position
+2025,2025,4,non_life,prime_general_rw,prime,investment income,nl_total,investment_income,3112013000.0,data/raw/insurer_prime_general_2025.md,statements,Statement of profit or loss / financial position
+2025,2025,4,non_life,prime_general_rw,prime,profit before tax,nl_total,profit_before_tax,7028218000.0,data/raw/insurer_prime_general_2025.md,statements,Statement of profit or loss / financial position
+2025,2025,4,non_life,prime_general_rw,prime,profit after tax,nl_total,profit_after_tax,4919435000.0,data/raw/insurer_prime_general_2025.md,statements,Statement of profit or loss / financial position
+2025,2025,4,non_life,prime_general_rw,prime,total assets,nl_total,total_assets,43942506000.0,data/raw/insurer_prime_general_2025.md,statements,Statement of profit or loss / financial position
+2024,2024,4,non_life,radiant_general_rw,radiant,insurance revenue,nl_total,insurance_revenue,21983105000.0,data/raw/insurer_short_statements.md,statements,Statement of profit or loss / financial position
+2024,2024,4,non_life,radiant_general_rw,radiant,insurance service result,nl_total,insurance_service_result,2925052000.0,data/raw/insurer_short_statements.md,statements,Statement of profit or loss / financial position
+2024,2024,4,non_life,radiant_general_rw,radiant,investment income,nl_total,investment_income,2669841000.0,data/raw/insurer_short_statements.md,statements,Statement of profit or loss / financial position
+2024,2024,4,non_life,radiant_general_rw,radiant,profit before tax,nl_total,profit_before_tax,2450378000.0,data/raw/insurer_short_statements.md,statements,Statement of profit or loss / financial position
+2024,2024,4,non_life,radiant_general_rw,radiant,profit after tax,nl_total,profit_after_tax,1708006000.0,data/raw/insurer_short_statements.md,statements,Statement of profit or loss / financial position
+2024,2024,4,non_life,radiant_general_rw,radiant,total assets,nl_total,total_assets,35089699000.0,data/raw/insurer_short_statements.md,statements,Statement of profit or loss / financial position
+2025,2025,4,non_life,radiant_general_rw,radiant,insurance revenue,nl_total,insurance_revenue,25384096000.0,data/raw/insurer_short_statements.md,statements,Statement of profit or loss / financial position
+2025,2025,4,non_life,radiant_general_rw,radiant,insurance service expenses,nl_total,insurance_service_expenses,19506840000.0,data/raw/insurer_short_statements.md,statements,Statement of profit or loss / financial position
+2025,2025,4,non_life,radiant_general_rw,radiant,insurance service result,nl_total,insurance_service_result,4333118000.0,data/raw/insurer_short_statements.md,statements,Statement of profit or loss / financial position
+2025,2025,4,non_life,radiant_general_rw,radiant,investment income,nl_total,investment_income,4843116000.0,data/raw/insurer_short_statements.md,statements,Statement of profit or loss / financial position
+2025,2025,4,non_life,radiant_general_rw,radiant,profit before tax,nl_total,profit_before_tax,3573737000.0,data/raw/insurer_short_statements.md,statements,Statement of profit or loss / financial position
+2025,2025,4,non_life,radiant_general_rw,radiant,profit after tax,nl_total,profit_after_tax,2152504000.0,data/raw/insurer_short_statements.md,statements,Statement of profit or loss / financial position
+2025,2025,4,non_life,radiant_general_rw,radiant,total assets,nl_total,total_assets,41756597000.0,data/raw/insurer_short_statements.md,statements,Statement of profit or loss / financial position
+2023,2023,4,non_life,oldmutual_general_rw,oldmutual,insurance revenue,nl_total,insurance_revenue,19873782000.0,data/raw/insurer_omir_2024.md,statements,Statement of profit or loss / financial position
+2023,2023,4,non_life,oldmutual_general_rw,oldmutual,insurance service expenses,nl_total,insurance_service_expenses,16140962000.0,data/raw/insurer_omir_2024.md,statements,Statement of profit or loss / financial position
+2023,2023,4,non_life,oldmutual_general_rw,oldmutual,insurance service result,nl_total,insurance_service_result,584352000.0,data/raw/insurer_omir_2024.md,statements,Statement of profit or loss / financial position
+2023,2023,4,non_life,oldmutual_general_rw,oldmutual,investment income,nl_total,investment_income,2216187000.0,data/raw/insurer_omir_2024.md,statements,Statement of profit or loss / financial position
+2023,2023,4,non_life,oldmutual_general_rw,oldmutual,profit before tax,nl_total,profit_before_tax,1997514000.0,data/raw/insurer_omir_2024.md,statements,Statement of profit or loss / financial position
+2023,2023,4,non_life,oldmutual_general_rw,oldmutual,profit after tax,nl_total,profit_after_tax,1329179000.0,data/raw/insurer_omir_2024.md,statements,Statement of profit or loss / financial position
+2023,2023,4,non_life,oldmutual_general_rw,oldmutual,total assets,nl_total,total_assets,30658101000.0,data/raw/insurer_omir_2024.md,statements,Statement of profit or loss / financial position
+2024,2024,4,non_life,oldmutual_general_rw,oldmutual,insurance revenue,nl_total,insurance_revenue,22691857000.0,data/raw/insurer_omir_2025.pdf,statements,Statement of profit or loss / financial position
+2024,2024,4,non_life,oldmutual_general_rw,oldmutual,insurance service expenses,nl_total,insurance_service_expenses,18483675000.0,data/raw/insurer_omir_2025.pdf,statements,Statement of profit or loss / financial position
+2024,2024,4,non_life,oldmutual_general_rw,oldmutual,insurance service result,nl_total,insurance_service_result,1060489000.0,data/raw/insurer_omir_2025.pdf,statements,Statement of profit or loss / financial position
+2024,2024,4,non_life,oldmutual_general_rw,oldmutual,investment income,nl_total,investment_income,2127013000.0,data/raw/insurer_omir_2025.pdf,statements,Statement of profit or loss / financial position
+2024,2024,4,non_life,oldmutual_general_rw,oldmutual,profit before tax,nl_total,profit_before_tax,2204440000.0,data/raw/insurer_omir_2025.pdf,statements,Statement of profit or loss / financial position
+2024,2024,4,non_life,oldmutual_general_rw,oldmutual,profit after tax,nl_total,profit_after_tax,1512495000.0,data/raw/insurer_omir_2025.pdf,statements,Statement of profit or loss / financial position
+2024,2024,4,non_life,oldmutual_general_rw,oldmutual,total assets,nl_total,total_assets,31926900000.0,data/raw/insurer_omir_2025.pdf,statements,Statement of profit or loss / financial position
+2025,2025,4,non_life,oldmutual_general_rw,oldmutual,insurance revenue,nl_total,insurance_revenue,24382792000.0,data/raw/insurer_omir_2025.pdf,statements,Statement of profit or loss / financial position
+2025,2025,4,non_life,oldmutual_general_rw,oldmutual,insurance service expenses,nl_total,insurance_service_expenses,23129483000.0,data/raw/insurer_omir_2025.pdf,statements,Statement of profit or loss / financial position
+2025,2025,4,non_life,oldmutual_general_rw,oldmutual,insurance service result,nl_total,insurance_service_result,-1888345000.0,data/raw/insurer_omir_2025.pdf,statements,Statement of profit or loss / financial position
+2025,2025,4,non_life,oldmutual_general_rw,oldmutual,investment income,nl_total,investment_income,2622616000.0,data/raw/insurer_omir_2025.pdf,statements,Statement of profit or loss / financial position
+2025,2025,4,non_life,oldmutual_general_rw,oldmutual,profit before tax,nl_total,profit_before_tax,787942000.0,data/raw/insurer_omir_2025.pdf,statements,Statement of profit or loss / financial position
+2025,2025,4,non_life,oldmutual_general_rw,oldmutual,profit after tax,nl_total,profit_after_tax,490673000.0,data/raw/insurer_omir_2025.pdf,statements,Statement of profit or loss / financial position
+2025,2025,4,non_life,oldmutual_general_rw,oldmutual,total assets,nl_total,total_assets,38001393000.0,data/raw/insurer_omir_2025.pdf,statements,Statement of profit or loss / financial position
+2022,2022,4,non_life,bk_general_rw,bk,insurance revenue,nl_total,insurance_revenue,11554568000.0,data/raw/insurer_bk_2023.md,statements,Statement of profit or loss / financial position
+2022,2022,4,non_life,bk_general_rw,bk,insurance service expenses,nl_total,insurance_service_expenses,8213198000.0,data/raw/insurer_bk_2023.md,statements,Statement of profit or loss / financial position
+2022,2022,4,non_life,bk_general_rw,bk,insurance service result,nl_total,insurance_service_result,2568382000.0,data/raw/insurer_bk_2023.md,statements,Statement of profit or loss / financial position
+2022,2022,4,non_life,bk_general_rw,bk,investment income,nl_total,investment_income,1575473000.0,data/raw/insurer_bk_2023.md,statements,Statement of profit or loss / financial position
+2022,2022,4,non_life,bk_general_rw,bk,profit before tax,nl_total,profit_before_tax,4103775000.0,data/raw/insurer_bk_2023.md,statements,Statement of profit or loss / financial position
+2022,2022,4,non_life,bk_general_rw,bk,profit after tax,nl_total,profit_after_tax,2897794000.0,data/raw/insurer_bk_2023.md,statements,Statement of profit or loss / financial position
+2022,2022,4,non_life,bk_general_rw,bk,total assets,nl_total,total_assets,23508364000.0,data/raw/insurer_bk_2023.md,statements,Statement of profit or loss / financial position
+2023,2023,4,non_life,bk_general_rw,bk,insurance revenue,nl_total,insurance_revenue,12770247000.0,data/raw/insurer_bk_2023.md,statements,Statement of profit or loss / financial position
+2023,2023,4,non_life,bk_general_rw,bk,insurance service expenses,nl_total,insurance_service_expenses,9163399000.0,data/raw/insurer_bk_2023.md,statements,Statement of profit or loss / financial position
+2023,2023,4,non_life,bk_general_rw,bk,insurance service result,nl_total,insurance_service_result,2662844000.0,data/raw/insurer_bk_2023.md,statements,Statement of profit or loss / financial position
+2023,2023,4,non_life,bk_general_rw,bk,investment income,nl_total,investment_income,1942329000.0,data/raw/insurer_bk_2023.md,statements,Statement of profit or loss / financial position
+2023,2023,4,non_life,bk_general_rw,bk,profit before tax,nl_total,profit_before_tax,4568853000.0,data/raw/insurer_bk_2023.md,statements,Statement of profit or loss / financial position
+2023,2023,4,non_life,bk_general_rw,bk,profit after tax,nl_total,profit_after_tax,3161064000.0,data/raw/insurer_bk_2023.md,statements,Statement of profit or loss / financial position
+2023,2023,4,non_life,bk_general_rw,bk,total assets,nl_total,total_assets,29705720000.0,data/raw/insurer_bk_2023.md,statements,Statement of profit or loss / financial position
+2024,2024,4,non_life,bk_general_rw,bk,insurance revenue,nl_total,insurance_revenue,15351291000.0,data/raw/insurer_bk_2025.md,statements,Statement of profit or loss / financial position
+2024,2024,4,non_life,bk_general_rw,bk,insurance service expenses,nl_total,insurance_service_expenses,7489980000.0,data/raw/insurer_bk_2025.md,statements,Statement of profit or loss / financial position
+2024,2024,4,non_life,bk_general_rw,bk,insurance service result,nl_total,insurance_service_result,6442648000.0,data/raw/insurer_bk_2025.md,statements,Statement of profit or loss / financial position
+2024,2024,4,non_life,bk_general_rw,bk,investment income,nl_total,investment_income,2075954000.0,data/raw/insurer_bk_2025.md,statements,Statement of profit or loss / financial position
+2024,2024,4,non_life,bk_general_rw,bk,profit before tax,nl_total,profit_before_tax,6012513000.0,data/raw/insurer_bk_2025.md,statements,Statement of profit or loss / financial position
+2024,2024,4,non_life,bk_general_rw,bk,profit after tax,nl_total,profit_after_tax,4344348000.0,data/raw/insurer_bk_2025.md,statements,Statement of profit or loss / financial position
+2024,2024,4,non_life,bk_general_rw,bk,total assets,nl_total,total_assets,27197792000.0,data/raw/insurer_bk_2025.md,statements,Statement of profit or loss / financial position
+2025,2025,4,non_life,bk_general_rw,bk,insurance revenue,nl_total,insurance_revenue,17928694000.0,data/raw/insurer_bk_2025.md,statements,Statement of profit or loss / financial position
+2025,2025,4,non_life,bk_general_rw,bk,insurance service expenses,nl_total,insurance_service_expenses,9931212000.0,data/raw/insurer_bk_2025.md,statements,Statement of profit or loss / financial position
+2025,2025,4,non_life,bk_general_rw,bk,insurance service result,nl_total,insurance_service_result,7177794000.0,data/raw/insurer_bk_2025.md,statements,Statement of profit or loss / financial position
+2025,2025,4,non_life,bk_general_rw,bk,investment income,nl_total,investment_income,2420743000.0,data/raw/insurer_bk_2025.md,statements,Statement of profit or loss / financial position
+2025,2025,4,non_life,bk_general_rw,bk,profit before tax,nl_total,profit_before_tax,6574069000.0,data/raw/insurer_bk_2025.md,statements,Statement of profit or loss / financial position
+2025,2025,4,non_life,bk_general_rw,bk,profit after tax,nl_total,profit_after_tax,4703052000.0,data/raw/insurer_bk_2025.md,statements,Statement of profit or loss / financial position
+2025,2025,4,non_life,bk_general_rw,bk,total assets,nl_total,total_assets,31997692000.0,data/raw/insurer_bk_2025.md,statements,Statement of profit or loss / financial position
+2024,2024,4,non_life,mayfair_general_rw,mayfair,insurance revenue,nl_total,insurance_revenue,7121383000.0,data/raw/insurer_mayfair_2025.pdf,statements,Statement of profit or loss / financial position
+2024,2024,4,non_life,mayfair_general_rw,mayfair,insurance service expenses,nl_total,insurance_service_expenses,3585119000.0,data/raw/insurer_mayfair_2025.pdf,statements,Statement of profit or loss / financial position
+2024,2024,4,non_life,mayfair_general_rw,mayfair,insurance service result,nl_total,insurance_service_result,2375859000.0,data/raw/insurer_mayfair_2025.pdf,statements,Statement of profit or loss / financial position
+2024,2024,4,non_life,mayfair_general_rw,mayfair,investment income,nl_total,investment_income,757174000.0,data/raw/insurer_mayfair_2025.pdf,statements,Statement of profit or loss / financial position
+2024,2024,4,non_life,mayfair_general_rw,mayfair,profit before tax,nl_total,profit_before_tax,879902000.0,data/raw/insurer_mayfair_2025.pdf,statements,Statement of profit or loss / financial position
+2024,2024,4,non_life,mayfair_general_rw,mayfair,profit after tax,nl_total,profit_after_tax,642150000.0,data/raw/insurer_mayfair_2025.pdf,statements,Statement of profit or loss / financial position
+2024,2024,4,non_life,mayfair_general_rw,mayfair,total assets,nl_total,total_assets,15887138000.0,data/raw/insurer_mayfair_2025.pdf,statements,Statement of profit or loss / financial position
+2025,2025,4,non_life,mayfair_general_rw,mayfair,insurance revenue,nl_total,insurance_revenue,9438931000.0,data/raw/insurer_mayfair_2025.pdf,statements,Statement of profit or loss / financial position
+2025,2025,4,non_life,mayfair_general_rw,mayfair,insurance service expenses,nl_total,insurance_service_expenses,2250983000.0,data/raw/insurer_mayfair_2025.pdf,statements,Statement of profit or loss / financial position
+2025,2025,4,non_life,mayfair_general_rw,mayfair,insurance service result,nl_total,insurance_service_result,2501560000.0,data/raw/insurer_mayfair_2025.pdf,statements,Statement of profit or loss / financial position
+2025,2025,4,non_life,mayfair_general_rw,mayfair,investment income,nl_total,investment_income,746280000.0,data/raw/insurer_mayfair_2025.pdf,statements,Statement of profit or loss / financial position
+2025,2025,4,non_life,mayfair_general_rw,mayfair,profit before tax,nl_total,profit_before_tax,770832000.0,data/raw/insurer_mayfair_2025.pdf,statements,Statement of profit or loss / financial position
+2025,2025,4,non_life,mayfair_general_rw,mayfair,profit after tax,nl_total,profit_after_tax,586360000.0,data/raw/insurer_mayfair_2025.pdf,statements,Statement of profit or loss / financial position
+2025,2025,4,non_life,mayfair_general_rw,mayfair,total assets,nl_total,total_assets,14937581000.0,data/raw/insurer_mayfair_2025.pdf,statements,Statement of profit or loss / financial position
+2025,2025,4,non_life,mayfair_general_rw,mayfair,gross written premium,nl_total,gross_premium,9016000000.0,data/raw/insurer_mayfair_2025.pdf,directors' report,Text
+2022,2022,4,life,sanlamallianz_life_rw,sanlamallianz,Ordinary life,individual_life,insurance_revenue,4776769000.0,data/raw/insurer_sanlam_life_2023.md,note 3,Insurance revenue by class
+2022,2022,4,life,sanlamallianz_life_rw,sanlamallianz,Ordinary life,individual_life,gross_claims,1263331000.0,data/raw/insurer_sanlam_life_2023.md,note 3,Insurance service expenses by class: claims
+2022,2022,4,life,sanlamallianz_life_rw,sanlamallianz,Credit life,credit_life,insurance_revenue,2949366000.0,data/raw/insurer_sanlam_life_2023.md,note 3,Insurance revenue by class
+2022,2022,4,life,sanlamallianz_life_rw,sanlamallianz,Credit life,credit_life,gross_claims,454366000.0,data/raw/insurer_sanlam_life_2023.md,note 3,Insurance service expenses by class: claims
+2022,2022,4,life,sanlamallianz_life_rw,sanlamallianz,Group life,group_life,insurance_revenue,807009000.0,data/raw/insurer_sanlam_life_2023.md,note 3,Insurance revenue by class
+2022,2022,4,life,sanlamallianz_life_rw,sanlamallianz,Group life,group_life,gross_claims,1147245000.0,data/raw/insurer_sanlam_life_2023.md,note 3,Insurance service expenses by class: claims
+2022,2022,4,life,sanlamallianz_life_rw,sanlamallianz,claims,total,gross_claims,2864942000.0,data/raw/insurer_sanlam_life_2023.md,note 3,Insurance service expenses by class: claims
+2023,2023,4,life,sanlamallianz_life_rw,sanlamallianz,Ordinary life,individual_life,insurance_revenue,7319699000.0,data/raw/insurer_sanlam_life_2023.md,note 3,Insurance revenue by class
+2023,2023,4,life,sanlamallianz_life_rw,sanlamallianz,Ordinary life,individual_life,gross_claims,670645000.0,data/raw/insurer_sanlam_life_2023.md,note 3,Insurance service expenses by class: claims
+2023,2023,4,life,sanlamallianz_life_rw,sanlamallianz,Credit life,credit_life,insurance_revenue,4512475000.0,data/raw/insurer_sanlam_life_2023.md,note 3,Insurance revenue by class
+2023,2023,4,life,sanlamallianz_life_rw,sanlamallianz,Credit life,credit_life,gross_claims,321198000.0,data/raw/insurer_sanlam_life_2023.md,note 3,Insurance service expenses by class: claims
+2023,2023,4,life,sanlamallianz_life_rw,sanlamallianz,Group life,group_life,insurance_revenue,1077962000.0,data/raw/insurer_sanlam_life_2023.md,note 3,Insurance revenue by class
+2023,2023,4,life,sanlamallianz_life_rw,sanlamallianz,Group life,group_life,gross_claims,1225307000.0,data/raw/insurer_sanlam_life_2023.md,note 3,Insurance service expenses by class: claims
+2023,2023,4,life,sanlamallianz_life_rw,sanlamallianz,claims,total,gross_claims,2217151000.0,data/raw/insurer_sanlam_life_2023.md,note 3,Insurance service expenses by class: claims
+2024,2024,4,life,sanlamallianz_life_rw,sanlamallianz,Ordinary life,individual_life,insurance_revenue,6619758000.0,data/raw/insurer_sanlam_life_2025.md,note 3,Insurance revenue by class
+2024,2024,4,life,sanlamallianz_life_rw,sanlamallianz,Ordinary life,individual_life,gross_claims,2124930000.0,data/raw/insurer_sanlam_life_2025.md,note 3,Insurance service expenses by class: claims
+2024,2024,4,life,sanlamallianz_life_rw,sanlamallianz,Credit life,credit_life,insurance_revenue,3495602000.0,data/raw/insurer_sanlam_life_2025.md,note 3,Insurance revenue by class
+2024,2024,4,life,sanlamallianz_life_rw,sanlamallianz,Credit life,credit_life,gross_claims,-166884000.0,data/raw/insurer_sanlam_life_2025.md,note 3,Insurance service expenses by class: claims
+2024,2024,4,life,sanlamallianz_life_rw,sanlamallianz,Group life,group_life,insurance_revenue,1287226000.0,data/raw/insurer_sanlam_life_2025.md,note 3,Insurance revenue by class
+2024,2024,4,life,sanlamallianz_life_rw,sanlamallianz,Group life,group_life,gross_claims,1484354000.0,data/raw/insurer_sanlam_life_2025.md,note 3,Insurance service expenses by class: claims
+2024,2024,4,life,sanlamallianz_life_rw,sanlamallianz,claims,total,gross_claims,3442400000.0,data/raw/insurer_sanlam_life_2025.md,note 3,Insurance service expenses by class: claims
+2025,2025,4,life,sanlamallianz_life_rw,sanlamallianz,Ordinary life,individual_life,insurance_revenue,6985709000.0,data/raw/insurer_sanlam_life_2025.md,note 3,Insurance revenue by class
+2025,2025,4,life,sanlamallianz_life_rw,sanlamallianz,Ordinary life,individual_life,gross_claims,4021623000.0,data/raw/insurer_sanlam_life_2025.md,note 3,Insurance service expenses by class: claims
+2025,2025,4,life,sanlamallianz_life_rw,sanlamallianz,Credit life,credit_life,insurance_revenue,6016380000.0,data/raw/insurer_sanlam_life_2025.md,note 3,Insurance revenue by class
+2025,2025,4,life,sanlamallianz_life_rw,sanlamallianz,Credit life,credit_life,gross_claims,2204759000.0,data/raw/insurer_sanlam_life_2025.md,note 3,Insurance service expenses by class: claims
+2025,2025,4,life,sanlamallianz_life_rw,sanlamallianz,Group life,group_life,insurance_revenue,1882021000.0,data/raw/insurer_sanlam_life_2025.md,note 3,Insurance revenue by class
+2025,2025,4,life,sanlamallianz_life_rw,sanlamallianz,Group life,group_life,gross_claims,1916628000.0,data/raw/insurer_sanlam_life_2025.md,note 3,Insurance service expenses by class: claims
+2025,2025,4,life,sanlamallianz_life_rw,sanlamallianz,claims,total,gross_claims,8143010000.0,data/raw/insurer_sanlam_life_2025.md,note 3,Insurance service expenses by class: claims
+2021,2021,4,life,sanlamallianz_life_rw,sanlamallianz,gross premium,total,gross_premium,15210596000.0,data/raw/insurer_sanlam_life_2021.md,statements,Statement of profit or loss / financial position
+2021,2021,4,life,sanlamallianz_life_rw,sanlamallianz,ceded premium,total,ceded_premium,898995000.0,data/raw/insurer_sanlam_life_2021.md,statements,Statement of profit or loss / financial position
+2021,2021,4,life,sanlamallianz_life_rw,sanlamallianz,net premium,total,net_premium,14311601000.0,data/raw/insurer_sanlam_life_2021.md,statements,Statement of profit or loss / financial position
+2021,2021,4,life,sanlamallianz_life_rw,sanlamallianz,net earned premium,total,net_earned_premium,13008194000.0,data/raw/insurer_sanlam_life_2021.md,statements,Statement of profit or loss / financial position
+2021,2021,4,life,sanlamallianz_life_rw,sanlamallianz,investment income,total,investment_income,3851924000.0,data/raw/insurer_sanlam_life_2021.md,statements,Statement of profit or loss / financial position
+2021,2021,4,life,sanlamallianz_life_rw,sanlamallianz,benefits,total,benefits,11790778000.0,data/raw/insurer_sanlam_life_2021.md,statements,Statement of profit or loss / financial position
+2021,2021,4,life,sanlamallianz_life_rw,sanlamallianz,claims,total,claims,2609786000.0,data/raw/insurer_sanlam_life_2021.md,statements,Statement of profit or loss / financial position
+2021,2021,4,life,sanlamallianz_life_rw,sanlamallianz,commission,total,commission,1222533000.0,data/raw/insurer_sanlam_life_2021.md,statements,Statement of profit or loss / financial position
+2021,2021,4,life,sanlamallianz_life_rw,sanlamallianz,management expenses,total,management_expenses,2622623000.0,data/raw/insurer_sanlam_life_2021.md,statements,Statement of profit or loss / financial position
+2021,2021,4,life,sanlamallianz_life_rw,sanlamallianz,profit before tax,total,profit_before_tax,1945647000.0,data/raw/insurer_sanlam_life_2021.md,statements,Statement of profit or loss / financial position
+2021,2021,4,life,sanlamallianz_life_rw,sanlamallianz,profit after tax,total,profit_after_tax,1285943000.0,data/raw/insurer_sanlam_life_2021.md,statements,Statement of profit or loss / financial position
+2021,2021,4,life,sanlamallianz_life_rw,sanlamallianz,total assets,total,total_assets,48626533000.0,data/raw/insurer_sanlam_life_2021.md,statements,Statement of profit or loss / financial position
+2021,2021,4,life,sanlamallianz_life_rw,sanlamallianz,Retirement,individual_life,gross_premium,595933000.0,data/raw/insurer_sanlam_life_2021.md,note 5,Gross written premium by product
+2021,2021,4,life,sanlamallianz_life_rw,sanlamallianz,Pension,pensions,gross_premium,3795002000.0,data/raw/insurer_sanlam_life_2021.md,note 5,Gross written premium by product
+2021,2021,4,life,sanlamallianz_life_rw,sanlamallianz,Education plan,individual_life,gross_premium,5197710000.0,data/raw/insurer_sanlam_life_2021.md,note 5,Gross written premium by product
+2021,2021,4,life,sanlamallianz_life_rw,sanlamallianz,Credit protection,credit_life,gross_premium,3038001000.0,data/raw/insurer_sanlam_life_2021.md,note 5,Gross written premium by product
+2021,2021,4,life,sanlamallianz_life_rw,sanlamallianz,Sponsored account,individual_life,gross_premium,773000.0,data/raw/insurer_sanlam_life_2021.md,note 5,Gross written premium by product
+2021,2021,4,life,sanlamallianz_life_rw,sanlamallianz,Safe family,individual_life,gross_premium,895418000.0,data/raw/insurer_sanlam_life_2021.md,note 5,Gross written premium by product
+2021,2021,4,life,sanlamallianz_life_rw,sanlamallianz,Group life,group_life,gross_premium,911721000.0,data/raw/insurer_sanlam_life_2021.md,note 5,Gross written premium by product
+2021,2021,4,life,sanlamallianz_life_rw,sanlamallianz,Funeral plan,funeral,gross_premium,775178000.0,data/raw/insurer_sanlam_life_2021.md,note 5,Gross written premium by product
+2021,2020,4,life,sanlamallianz_life_rw,sanlamallianz,gross premium,total,gross_premium,13667786000.0,data/raw/insurer_sanlam_life_2021.md,statements,Statement of profit or loss / financial position
+2021,2020,4,life,sanlamallianz_life_rw,sanlamallianz,ceded premium,total,ceded_premium,579426000.0,data/raw/insurer_sanlam_life_2021.md,statements,Statement of profit or loss / financial position
+2021,2020,4,life,sanlamallianz_life_rw,sanlamallianz,net premium,total,net_premium,13088360000.0,data/raw/insurer_sanlam_life_2021.md,statements,Statement of profit or loss / financial position
+2021,2020,4,life,sanlamallianz_life_rw,sanlamallianz,net earned premium,total,net_earned_premium,11918334000.0,data/raw/insurer_sanlam_life_2021.md,statements,Statement of profit or loss / financial position
+2021,2020,4,life,sanlamallianz_life_rw,sanlamallianz,investment income,total,investment_income,3500346000.0,data/raw/insurer_sanlam_life_2021.md,statements,Statement of profit or loss / financial position
+2021,2020,4,life,sanlamallianz_life_rw,sanlamallianz,benefits,total,benefits,10154509000.0,data/raw/insurer_sanlam_life_2021.md,statements,Statement of profit or loss / financial position
+2021,2020,4,life,sanlamallianz_life_rw,sanlamallianz,claims,total,claims,1900624000.0,data/raw/insurer_sanlam_life_2021.md,statements,Statement of profit or loss / financial position
+2021,2020,4,life,sanlamallianz_life_rw,sanlamallianz,commission,total,commission,1347736000.0,data/raw/insurer_sanlam_life_2021.md,statements,Statement of profit or loss / financial position
+2021,2020,4,life,sanlamallianz_life_rw,sanlamallianz,management expenses,total,management_expenses,2844259000.0,data/raw/insurer_sanlam_life_2021.md,statements,Statement of profit or loss / financial position
+2021,2020,4,life,sanlamallianz_life_rw,sanlamallianz,profit before tax,total,profit_before_tax,1081275000.0,data/raw/insurer_sanlam_life_2021.md,statements,Statement of profit or loss / financial position
+2021,2020,4,life,sanlamallianz_life_rw,sanlamallianz,profit after tax,total,profit_after_tax,393935000.0,data/raw/insurer_sanlam_life_2021.md,statements,Statement of profit or loss / financial position
+2021,2020,4,life,sanlamallianz_life_rw,sanlamallianz,total assets,total,total_assets,41640334000.0,data/raw/insurer_sanlam_life_2021.md,statements,Statement of profit or loss / financial position
+2021,2020,4,life,sanlamallianz_life_rw,sanlamallianz,Retirement,individual_life,gross_premium,671303000.0,data/raw/insurer_sanlam_life_2021.md,note 5,Gross written premium by product
+2021,2020,4,life,sanlamallianz_life_rw,sanlamallianz,Pension,pensions,gross_premium,3540482000.0,data/raw/insurer_sanlam_life_2021.md,note 5,Gross written premium by product
+2021,2020,4,life,sanlamallianz_life_rw,sanlamallianz,Education plan,individual_life,gross_premium,4927336000.0,data/raw/insurer_sanlam_life_2021.md,note 5,Gross written premium by product
+2021,2020,4,life,sanlamallianz_life_rw,sanlamallianz,Credit protection,credit_life,gross_premium,2281603000.0,data/raw/insurer_sanlam_life_2021.md,note 5,Gross written premium by product
+2021,2020,4,life,sanlamallianz_life_rw,sanlamallianz,Sponsored account,individual_life,gross_premium,566000.0,data/raw/insurer_sanlam_life_2021.md,note 5,Gross written premium by product
+2021,2020,4,life,sanlamallianz_life_rw,sanlamallianz,Safe family,individual_life,gross_premium,854315000.0,data/raw/insurer_sanlam_life_2021.md,note 5,Gross written premium by product
+2021,2020,4,life,sanlamallianz_life_rw,sanlamallianz,Group life,group_life,gross_premium,697680000.0,data/raw/insurer_sanlam_life_2021.md,note 5,Gross written premium by product
+2021,2020,4,life,sanlamallianz_life_rw,sanlamallianz,Funeral plan,funeral,gross_premium,694501000.0,data/raw/insurer_sanlam_life_2021.md,note 5,Gross written premium by product
+2025,2025,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_motor,nl_motor,gross_premium,11015269000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2025,2025,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_motor,nl_motor,ceded_premium,1071070000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2025,2025,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_motor,nl_motor,net_premium,9944199000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account (derived)
+2025,2025,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_motor,nl_motor,net_earned_premium,9325161000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account (derived)
+2025,2025,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_motor,nl_motor,claims,5481368000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2025,2025,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_motor,nl_motor,commission,1164581000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2025,2025,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_motor,nl_motor,management_expenses,2650523000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2025,2025,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_motor,nl_motor,underwriting_result,37702000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2025,2025,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_property,nl_property,gross_premium,2423998000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2025,2025,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_property,nl_property,ceded_premium,1057855000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2025,2025,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_property,nl_property,net_premium,1366143000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account (derived)
+2025,2025,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_property,nl_property,net_earned_premium,1217378000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account (derived)
+2025,2025,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_property,nl_property,claims,104689000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2025,2025,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_property,nl_property,commission,176331000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2025,2025,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_property,nl_property,management_expenses,510550000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2025,2025,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_property,nl_property,underwriting_result,722241000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2025,2025,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_liability,nl_liability,gross_premium,1361834000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2025,2025,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_liability,nl_liability,ceded_premium,859360000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2025,2025,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_liability,nl_liability,net_premium,502474000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account (derived)
+2025,2025,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_liability,nl_liability,net_earned_premium,484852000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account (derived)
+2025,2025,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_liability,nl_liability,claims,42211000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2025,2025,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_liability,nl_liability,commission,90802000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2025,2025,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_liability,nl_liability,management_expenses,285073000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2025,2025,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_liability,nl_liability,underwriting_result,183393000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2025,2025,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_marine_aviation,nl_marine_aviation,gross_premium,42070000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2025,2025,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_marine_aviation,nl_marine_aviation,ceded_premium,20853000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2025,2025,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_marine_aviation,nl_marine_aviation,net_premium,21217000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account (derived)
+2025,2025,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_marine_aviation,nl_marine_aviation,net_earned_premium,25383000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account (derived)
+2025,2025,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_marine_aviation,nl_marine_aviation,claims,92407000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2025,2025,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_marine_aviation,nl_marine_aviation,commission,3622000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2025,2025,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_marine_aviation,nl_marine_aviation,management_expenses,4636000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2025,2025,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_marine_aviation,nl_marine_aviation,underwriting_result,-73217000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2025,2025,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_accident,nl_accident,gross_premium,306826000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2025,2025,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_accident,nl_accident,ceded_premium,2049000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2025,2025,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_accident,nl_accident,net_premium,304777000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account (derived)
+2025,2025,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_accident,nl_accident,net_earned_premium,289227000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account (derived)
+2025,2025,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_accident,nl_accident,claims,-236000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2025,2025,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_accident,nl_accident,commission,33971000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2025,2025,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_accident,nl_accident,management_expenses,60845000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2025,2025,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_accident,nl_accident,underwriting_result,195161000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2025,2025,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_health,nl_health,gross_premium,11750831000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2025,2025,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_health,nl_health,ceded_premium,1170340000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2025,2025,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_health,nl_health,net_premium,10580491000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account (derived)
+2025,2025,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_health,nl_health,net_earned_premium,10112500000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account (derived)
+2025,2025,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_health,nl_health,claims,7654264000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2025,2025,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_health,nl_health,commission,670072000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2025,2025,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_health,nl_health,management_expenses,2747908000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2025,2025,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_health,nl_health,underwriting_result,-775328000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2025,2025,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_engineering,nl_engineering,gross_premium,739401000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2025,2025,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_engineering,nl_engineering,ceded_premium,412946000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2025,2025,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_engineering,nl_engineering,net_premium,326455000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account (derived)
+2025,2025,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_engineering,nl_engineering,net_earned_premium,334776000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account (derived)
+2025,2025,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_engineering,nl_engineering,claims,49337000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2025,2025,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_engineering,nl_engineering,commission,64181000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2025,2025,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_engineering,nl_engineering,management_expenses,152810000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2025,2025,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_engineering,nl_engineering,underwriting_result,188661000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2025,2025,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_bonds,nl_bonds,gross_premium,320664000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2025,2025,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_bonds,nl_bonds,ceded_premium,128497000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2025,2025,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_bonds,nl_bonds,net_premium,192167000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account (derived)
+2025,2025,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_bonds,nl_bonds,net_earned_premium,188924000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account (derived)
+2025,2025,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_bonds,nl_bonds,claims,802978000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2025,2025,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_bonds,nl_bonds,commission,24173000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2025,2025,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_bonds,nl_bonds,management_expenses,63706000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2025,2025,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_bonds,nl_bonds,underwriting_result,-651218000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2025,2025,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_total,nl_total,gross_premium,27960894000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2025,2025,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_total,nl_total,ceded_premium,4722970000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2025,2025,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_total,nl_total,net_premium,23237924000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account (derived)
+2025,2025,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_total,nl_total,net_earned_premium,21978203000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account (derived)
+2025,2025,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_total,nl_total,claims,14227017000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2025,2025,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_total,nl_total,commission,2227732000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2025,2025,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_total,nl_total,management_expenses,6476051000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2025,2025,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_total,nl_total,underwriting_result,-172606000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2024,2024,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_motor,nl_motor,gross_premium,9237652000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2024,2024,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_motor,nl_motor,ceded_premium,1052813000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2024,2024,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_motor,nl_motor,net_premium,8184839000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account (derived)
+2024,2024,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_motor,nl_motor,net_earned_premium,7957965000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account (derived)
+2024,2024,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_motor,nl_motor,claims,4651501000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2024,2024,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_motor,nl_motor,commission,1008920000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2024,2024,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_motor,nl_motor,management_expenses,2314855000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2024,2024,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_motor,nl_motor,underwriting_result,-14095000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2024,2024,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_property,nl_property,gross_premium,2539737000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2024,2024,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_property,nl_property,ceded_premium,1528442000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2024,2024,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_property,nl_property,net_premium,1011295000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account (derived)
+2024,2024,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_property,nl_property,net_earned_premium,870235000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account (derived)
+2024,2024,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_property,nl_property,claims,173779000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2024,2024,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_property,nl_property,commission,147042000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2024,2024,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_property,nl_property,management_expenses,545751000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2024,2024,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_property,nl_property,underwriting_result,423077000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2024,2024,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_liability,nl_liability,gross_premium,1450499000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2024,2024,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_liability,nl_liability,ceded_premium,1103399000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2024,2024,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_liability,nl_liability,net_premium,347100000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account (derived)
+2024,2024,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_liability,nl_liability,net_earned_premium,298863000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account (derived)
+2024,2024,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_liability,nl_liability,claims,92417000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2024,2024,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_liability,nl_liability,commission,81751000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2024,2024,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_liability,nl_liability,management_expenses,306955000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2024,2024,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_liability,nl_liability,underwriting_result,-49239000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2024,2024,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_marine_aviation,nl_marine_aviation,gross_premium,42463000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2024,2024,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_marine_aviation,nl_marine_aviation,ceded_premium,14412000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2024,2024,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_marine_aviation,nl_marine_aviation,net_premium,28051000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account (derived)
+2024,2024,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_marine_aviation,nl_marine_aviation,net_earned_premium,41575000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account (derived)
+2024,2024,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_marine_aviation,nl_marine_aviation,claims,20440000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2024,2024,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_marine_aviation,nl_marine_aviation,commission,10877000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2024,2024,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_marine_aviation,nl_marine_aviation,management_expenses,9056000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2024,2024,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_marine_aviation,nl_marine_aviation,underwriting_result,1202000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2024,2024,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_accident,nl_accident,gross_premium,286209000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2024,2024,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_accident,nl_accident,ceded_premium,6107000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2024,2024,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_accident,nl_accident,net_premium,280102000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account (derived)
+2024,2024,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_accident,nl_accident,net_earned_premium,299333000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account (derived)
+2024,2024,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_accident,nl_accident,claims,37941000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2024,2024,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_accident,nl_accident,commission,31332000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2024,2024,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_accident,nl_accident,management_expenses,62836000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2024,2024,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_accident,nl_accident,underwriting_result,168751000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2024,2024,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_health,nl_health,gross_premium,11525311000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2024,2024,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_health,nl_health,ceded_premium,1151849000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2024,2024,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_health,nl_health,net_premium,10373462000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account (derived)
+2024,2024,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_health,nl_health,net_earned_premium,10441375000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account (derived)
+2024,2024,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_health,nl_health,claims,7673180000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2024,2024,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_health,nl_health,commission,659021000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2024,2024,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_health,nl_health,management_expenses,2209038000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2024,2024,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_health,nl_health,underwriting_result,303612000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2024,2024,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_engineering,nl_engineering,gross_premium,2351372000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2024,2024,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_engineering,nl_engineering,ceded_premium,2051976000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2024,2024,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_engineering,nl_engineering,net_premium,299396000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account (derived)
+2024,2024,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_engineering,nl_engineering,net_earned_premium,289289000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account (derived)
+2024,2024,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_engineering,nl_engineering,claims,-11975000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2024,2024,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_engineering,nl_engineering,commission,54204000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2024,2024,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_engineering,nl_engineering,management_expenses,496962000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2024,2024,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_engineering,nl_engineering,underwriting_result,34563000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2024,2024,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_bonds,nl_bonds,gross_premium,-281705000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2024,2024,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_bonds,nl_bonds,ceded_premium,-442478000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2024,2024,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_bonds,nl_bonds,net_premium,160773000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account (derived)
+2024,2024,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_bonds,nl_bonds,net_earned_premium,207847000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account (derived)
+2024,2024,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_bonds,nl_bonds,claims,2786125000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2024,2024,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_bonds,nl_bonds,commission,28997000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2024,2024,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_bonds,nl_bonds,management_expenses,-54233000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2024,2024,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_bonds,nl_bonds,underwriting_result,-2585320000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2024,2024,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_total,nl_total,gross_premium,27151538000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2024,2024,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_total,nl_total,ceded_premium,6466520000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2024,2024,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_total,nl_total,net_premium,20685018000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account (derived)
+2024,2024,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_total,nl_total,net_earned_premium,20406482000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account (derived)
+2024,2024,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_total,nl_total,claims,15423408000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2024,2024,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_total,nl_total,commission,2022144000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2024,2024,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_total,nl_total,management_expenses,5891220000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2024,2024,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_total,nl_total,underwriting_result,-1717449000.0,data/raw/insurer_sanlam_gi_2025.md,appendix IV,Detailed revenue account
+2023,2023,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_motor,nl_motor,gross_premium,7497522000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2023,2023,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_motor,nl_motor,ceded_premium,1594830000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2023,2023,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_motor,nl_motor,net_premium,5902692000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account (derived)
+2023,2023,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_motor,nl_motor,net_earned_premium,5195428000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account (derived)
+2023,2023,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_motor,nl_motor,claims,4206620000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2023,2023,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_motor,nl_motor,commission,692757000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2023,2023,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_motor,nl_motor,management_expenses,2507301000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2023,2023,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_motor,nl_motor,underwriting_result,-2206719000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2023,2023,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_property,nl_property,gross_premium,2169222000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2023,2023,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_property,nl_property,ceded_premium,1356553000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2023,2023,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_property,nl_property,net_premium,812669000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account (derived)
+2023,2023,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_property,nl_property,net_earned_premium,737153000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account (derived)
+2023,2023,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_property,nl_property,claims,81068000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2023,2023,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_property,nl_property,commission,120988000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2023,2023,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_property,nl_property,management_expenses,611885000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2023,2023,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_property,nl_property,underwriting_result,304942000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2023,2023,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_liability,nl_liability,gross_premium,1187875000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2023,2023,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_liability,nl_liability,ceded_premium,875462000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2023,2023,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_liability,nl_liability,net_premium,312413000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account (derived)
+2023,2023,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_liability,nl_liability,net_earned_premium,315967000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account (derived)
+2023,2023,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_liability,nl_liability,claims,21291000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2023,2023,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_liability,nl_liability,commission,69486000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2023,2023,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_liability,nl_liability,management_expenses,328987000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2023,2023,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_liability,nl_liability,underwriting_result,-4614000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2023,2023,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_marine_aviation,nl_marine_aviation,gross_premium,25738000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2023,2023,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_marine_aviation,nl_marine_aviation,ceded_premium,16019000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2023,2023,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_marine_aviation,nl_marine_aviation,net_premium,9719000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account (derived)
+2023,2023,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_marine_aviation,nl_marine_aviation,net_earned_premium,17225000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account (derived)
+2023,2023,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_marine_aviation,nl_marine_aviation,claims,0.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2023,2023,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_marine_aviation,nl_marine_aviation,commission,7438000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2023,2023,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_marine_aviation,nl_marine_aviation,management_expenses,7143000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2023,2023,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_marine_aviation,nl_marine_aviation,underwriting_result,2804000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2023,2023,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_accident,nl_accident,gross_premium,324832000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2023,2023,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_accident,nl_accident,ceded_premium,15742000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2023,2023,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_accident,nl_accident,net_premium,309090000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account (derived)
+2023,2023,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_accident,nl_accident,net_earned_premium,309690000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account (derived)
+2023,2023,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_accident,nl_accident,claims,40493000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2023,2023,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_accident,nl_accident,commission,31725000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2023,2023,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_accident,nl_accident,management_expenses,93060000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2023,2023,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_accident,nl_accident,underwriting_result,200854000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2023,2023,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_health,nl_health,gross_premium,9582452000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2023,2023,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_health,nl_health,ceded_premium,956220000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2023,2023,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_health,nl_health,net_premium,8626232000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account (derived)
+2023,2023,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_health,nl_health,net_earned_premium,10311009000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account (derived)
+2023,2023,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_health,nl_health,claims,6729485000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2023,2023,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_health,nl_health,commission,631716000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2023,2023,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_health,nl_health,management_expenses,1527962000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2023,2023,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_health,nl_health,underwriting_result,1610859000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2023,2023,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_engineering,nl_engineering,gross_premium,2236956000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2023,2023,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_engineering,nl_engineering,ceded_premium,1972727000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2023,2023,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_engineering,nl_engineering,net_premium,264229000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account (derived)
+2023,2023,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_engineering,nl_engineering,net_earned_premium,240275000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account (derived)
+2023,2023,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_engineering,nl_engineering,claims,56525000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2023,2023,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_engineering,nl_engineering,commission,57186000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2023,2023,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_engineering,nl_engineering,management_expenses,618920000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2023,2023,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_engineering,nl_engineering,underwriting_result,-321729000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2023,2023,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_bonds,nl_bonds,gross_premium,963438000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2023,2023,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_bonds,nl_bonds,ceded_premium,769012000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2023,2023,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_bonds,nl_bonds,net_premium,194426000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account (derived)
+2023,2023,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_bonds,nl_bonds,net_earned_premium,204137000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account (derived)
+2023,2023,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_bonds,nl_bonds,claims,74082000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2023,2023,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_bonds,nl_bonds,commission,24141000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2023,2023,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_bonds,nl_bonds,management_expenses,274091000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2023,2023,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_bonds,nl_bonds,underwriting_result,-45448000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2023,2023,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_total,nl_total,gross_premium,23988035000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2023,2023,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_total,nl_total,ceded_premium,7556565000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2023,2023,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_total,nl_total,net_premium,16431470000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account (derived)
+2023,2023,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_total,nl_total,net_earned_premium,17330884000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account (derived)
+2023,2023,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_total,nl_total,claims,11209564000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2023,2023,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_total,nl_total,commission,1635437000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2023,2023,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_total,nl_total,management_expenses,5969349000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2023,2023,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_total,nl_total,underwriting_result,-459051000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2022,2022,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_motor,nl_motor,gross_premium,5509738000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2022,2022,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_motor,nl_motor,ceded_premium,1340588000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2022,2022,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_motor,nl_motor,net_premium,4169150000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account (derived)
+2022,2022,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_motor,nl_motor,net_earned_premium,4056347000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account (derived)
+2022,2022,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_motor,nl_motor,claims,4496708000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2022,2022,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_motor,nl_motor,commission,542653000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2022,2022,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_motor,nl_motor,management_expenses,2956321000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2022,2022,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_motor,nl_motor,underwriting_result,-3937080000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2022,2022,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_property,nl_property,gross_premium,1777179000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2022,2022,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_property,nl_property,ceded_premium,1143071000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2022,2022,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_property,nl_property,net_premium,634108000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account (derived)
+2022,2022,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_property,nl_property,net_earned_premium,595837000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account (derived)
+2022,2022,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_property,nl_property,claims,84780000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2022,2022,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_property,nl_property,commission,122313000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2022,2022,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_property,nl_property,management_expenses,846842000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2022,2022,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_property,nl_property,underwriting_result,-83113000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2022,2022,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_liability,nl_liability,gross_premium,899445000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2022,2022,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_liability,nl_liability,ceded_premium,691395000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2022,2022,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_liability,nl_liability,net_premium,208050000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account (derived)
+2022,2022,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_liability,nl_liability,net_earned_premium,223146000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account (derived)
+2022,2022,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_liability,nl_liability,claims,35956000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2022,2022,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_liability,nl_liability,commission,74664000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2022,2022,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_liability,nl_liability,management_expenses,421209000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2022,2022,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_liability,nl_liability,underwriting_result,-229329000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2022,2022,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_marine_aviation,nl_marine_aviation,gross_premium,109042000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2022,2022,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_marine_aviation,nl_marine_aviation,ceded_premium,55737000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2022,2022,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_marine_aviation,nl_marine_aviation,net_premium,53305000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account (derived)
+2022,2022,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_marine_aviation,nl_marine_aviation,net_earned_premium,29492000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account (derived)
+2022,2022,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_marine_aviation,nl_marine_aviation,claims,14000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2022,2022,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_marine_aviation,nl_marine_aviation,commission,4246000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2022,2022,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_marine_aviation,nl_marine_aviation,management_expenses,51008000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2022,2022,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_marine_aviation,nl_marine_aviation,underwriting_result,-14425000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2022,2022,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_accident,nl_accident,gross_premium,282753000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2022,2022,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_accident,nl_accident,ceded_premium,18015000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2022,2022,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_accident,nl_accident,net_premium,264738000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account (derived)
+2022,2022,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_accident,nl_accident,net_earned_premium,305611000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account (derived)
+2022,2022,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_accident,nl_accident,claims,33589000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2022,2022,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_accident,nl_accident,commission,30726000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2022,2022,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_accident,nl_accident,management_expenses,136809000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2022,2022,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_accident,nl_accident,underwriting_result,108991000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2022,2022,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_health,nl_health,gross_premium,9078423000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2022,2022,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_health,nl_health,ceded_premium,906858000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2022,2022,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_health,nl_health,net_premium,8171565000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account (derived)
+2022,2022,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_health,nl_health,net_earned_premium,7639802000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account (derived)
+2022,2022,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_health,nl_health,claims,5181240000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2022,2022,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_health,nl_health,commission,522065000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2022,2022,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_health,nl_health,management_expenses,1559771000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2022,2022,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_health,nl_health,underwriting_result,617687000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2022,2022,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_engineering,nl_engineering,gross_premium,2276552000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2022,2022,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_engineering,nl_engineering,ceded_premium,2075625000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2022,2022,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_engineering,nl_engineering,net_premium,200927000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account (derived)
+2022,2022,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_engineering,nl_engineering,net_earned_premium,200593000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account (derived)
+2022,2022,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_engineering,nl_engineering,claims,-1241000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2022,2022,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_engineering,nl_engineering,commission,40972000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2022,2022,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_engineering,nl_engineering,management_expenses,1064262000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2022,2022,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_engineering,nl_engineering,underwriting_result,-690489000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2022,2022,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_bonds,nl_bonds,gross_premium,299402000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2022,2022,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_bonds,nl_bonds,ceded_premium,150031000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2022,2022,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_bonds,nl_bonds,net_premium,149371000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account (derived)
+2022,2022,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_bonds,nl_bonds,net_earned_premium,157975000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account (derived)
+2022,2022,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_bonds,nl_bonds,claims,-436247000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2022,2022,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_bonds,nl_bonds,commission,18250000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2022,2022,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_bonds,nl_bonds,management_expenses,151004000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2022,2022,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_bonds,nl_bonds,underwriting_result,464130000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2022,2022,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_total,nl_total,gross_premium,20232534000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2022,2022,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_total,nl_total,ceded_premium,6381320000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2022,2022,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_total,nl_total,net_premium,13851214000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account (derived)
+2022,2022,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_total,nl_total,net_earned_premium,13208803000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account (derived)
+2022,2022,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_total,nl_total,claims,9394799000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2022,2022,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_total,nl_total,commission,1355889000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2022,2022,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_total,nl_total,management_expenses,7187227000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2022,2022,4,non_life,sanlamallianz_general_rw,sanlamallianz,nl_total,nl_total,underwriting_result,-3763627000.0,data/raw/insurer_sanlam_gi_2023.md,appendix IV,Detailed revenue account
+2021,2021,4,non_life,bk_general_rw,bk,nl_motor,nl_motor,gross_premium,9068527000.0,data/raw/insurer_short_statements.md,2021,Revenue account by class
+2021,2021,4,non_life,bk_general_rw,bk,nl_motor,nl_motor,ceded_premium,906122000.0,data/raw/insurer_short_statements.md,2021,Revenue account by class
+2021,2021,4,non_life,bk_general_rw,bk,nl_motor,nl_motor,net_earned_premium,7541337000.0,data/raw/insurer_short_statements.md,2021,Revenue account by class
+2021,2021,4,non_life,bk_general_rw,bk,nl_motor,nl_motor,commission,603056000.0,data/raw/insurer_short_statements.md,2021,Revenue account by class
+2021,2021,4,non_life,bk_general_rw,bk,nl_motor,nl_motor,claims,2969394000.0,data/raw/insurer_short_statements.md,2021,Revenue account by class
+2021,2021,4,non_life,bk_general_rw,bk,nl_motor,nl_motor,management_expenses,1883807000.0,data/raw/insurer_short_statements.md,2021,Revenue account by class
+2021,2021,4,non_life,bk_general_rw,bk,nl_motor,nl_motor,underwriting_result,2085080000.0,data/raw/insurer_short_statements.md,2021,Revenue account by class
+2021,2021,4,non_life,bk_general_rw,bk,nl_motor,nl_motor,net_premium,8162405000.0,data/raw/insurer_short_statements.md,2021,Revenue account by class (derived)
+2021,2021,4,non_life,bk_general_rw,bk,nl_property,nl_property,gross_premium,1158417000.0,data/raw/insurer_short_statements.md,2021,Revenue account by class
+2021,2021,4,non_life,bk_general_rw,bk,nl_property,nl_property,ceded_premium,495810000.0,data/raw/insurer_short_statements.md,2021,Revenue account by class
+2021,2021,4,non_life,bk_general_rw,bk,nl_property,nl_property,net_earned_premium,538638000.0,data/raw/insurer_short_statements.md,2021,Revenue account by class
+2021,2021,4,non_life,bk_general_rw,bk,nl_property,nl_property,commission,125949000.0,data/raw/insurer_short_statements.md,2021,Revenue account by class
+2021,2021,4,non_life,bk_general_rw,bk,nl_property,nl_property,claims,255985000.0,data/raw/insurer_short_statements.md,2021,Revenue account by class
+2021,2021,4,non_life,bk_general_rw,bk,nl_property,nl_property,management_expenses,152111000.0,data/raw/insurer_short_statements.md,2021,Revenue account by class
+2021,2021,4,non_life,bk_general_rw,bk,nl_property,nl_property,underwriting_result,168363000.0,data/raw/insurer_short_statements.md,2021,Revenue account by class
+2021,2021,4,non_life,bk_general_rw,bk,nl_property,nl_property,net_premium,662607000.0,data/raw/insurer_short_statements.md,2021,Revenue account by class (derived)
+2021,2021,4,non_life,bk_general_rw,bk,nl_bonds,nl_bonds,gross_premium,350816000.0,data/raw/insurer_short_statements.md,2021,Revenue account by class
+2021,2021,4,non_life,bk_general_rw,bk,nl_bonds,nl_bonds,ceded_premium,290890000.0,data/raw/insurer_short_statements.md,2021,Revenue account by class
+2021,2021,4,non_life,bk_general_rw,bk,nl_bonds,nl_bonds,net_earned_premium,83409000.0,data/raw/insurer_short_statements.md,2021,Revenue account by class
+2021,2021,4,non_life,bk_general_rw,bk,nl_bonds,nl_bonds,commission,5384000.0,data/raw/insurer_short_statements.md,2021,Revenue account by class
+2021,2021,4,non_life,bk_general_rw,bk,nl_bonds,nl_bonds,claims,16589000.0,data/raw/insurer_short_statements.md,2021,Revenue account by class
+2021,2021,4,non_life,bk_general_rw,bk,nl_bonds,nl_bonds,management_expenses,98886000.0,data/raw/insurer_short_statements.md,2021,Revenue account by class
+2021,2021,4,non_life,bk_general_rw,bk,nl_bonds,nl_bonds,underwriting_result,109451000.0,data/raw/insurer_short_statements.md,2021,Revenue account by class
+2021,2021,4,non_life,bk_general_rw,bk,nl_bonds,nl_bonds,net_premium,59926000.0,data/raw/insurer_short_statements.md,2021,Revenue account by class (derived)
+2021,2021,4,non_life,bk_general_rw,bk,nl_engineering,nl_engineering,gross_premium,796100000.0,data/raw/insurer_short_statements.md,2021,Revenue account by class
+2021,2021,4,non_life,bk_general_rw,bk,nl_engineering,nl_engineering,ceded_premium,503965000.0,data/raw/insurer_short_statements.md,2021,Revenue account by class
+2021,2021,4,non_life,bk_general_rw,bk,nl_engineering,nl_engineering,net_earned_premium,223160000.0,data/raw/insurer_short_statements.md,2021,Revenue account by class
+2021,2021,4,non_life,bk_general_rw,bk,nl_engineering,nl_engineering,commission,58415000.0,data/raw/insurer_short_statements.md,2021,Revenue account by class
+2021,2021,4,non_life,bk_general_rw,bk,nl_engineering,nl_engineering,claims,60361000.0,data/raw/insurer_short_statements.md,2021,Revenue account by class
+2021,2021,4,non_life,bk_general_rw,bk,nl_engineering,nl_engineering,management_expenses,121051000.0,data/raw/insurer_short_statements.md,2021,Revenue account by class
+2021,2021,4,non_life,bk_general_rw,bk,nl_engineering,nl_engineering,underwriting_result,133984000.0,data/raw/insurer_short_statements.md,2021,Revenue account by class
+2021,2021,4,non_life,bk_general_rw,bk,nl_engineering,nl_engineering,net_premium,292135000.0,data/raw/insurer_short_statements.md,2021,Revenue account by class (derived)
+2021,2021,4,non_life,bk_general_rw,bk,nl_liability,nl_liability,gross_premium,132384000.0,data/raw/insurer_short_statements.md,2021,Revenue account by class
+2021,2021,4,non_life,bk_general_rw,bk,nl_liability,nl_liability,ceded_premium,60979000.0,data/raw/insurer_short_statements.md,2021,Revenue account by class
+2021,2021,4,non_life,bk_general_rw,bk,nl_liability,nl_liability,net_earned_premium,57087000.0,data/raw/insurer_short_statements.md,2021,Revenue account by class
+2021,2021,4,non_life,bk_general_rw,bk,nl_liability,nl_liability,commission,11492000.0,data/raw/insurer_short_statements.md,2021,Revenue account by class
+2021,2021,4,non_life,bk_general_rw,bk,nl_liability,nl_liability,claims,41540000.0,data/raw/insurer_short_statements.md,2021,Revenue account by class
+2021,2021,4,non_life,bk_general_rw,bk,nl_liability,nl_liability,management_expenses,10574000.0,data/raw/insurer_short_statements.md,2021,Revenue account by class
+2021,2021,4,non_life,bk_general_rw,bk,nl_liability,nl_liability,underwriting_result,11704000.0,data/raw/insurer_short_statements.md,2021,Revenue account by class
+2021,2021,4,non_life,bk_general_rw,bk,nl_liability,nl_liability,net_premium,71405000.0,data/raw/insurer_short_statements.md,2021,Revenue account by class (derived)
+2021,2021,4,non_life,bk_general_rw,bk,nl_other,nl_other,gross_premium,517385000.0,data/raw/insurer_short_statements.md,2021,Revenue account by class
+2021,2021,4,non_life,bk_general_rw,bk,nl_other,nl_other,ceded_premium,346613000.0,data/raw/insurer_short_statements.md,2021,Revenue account by class
+2021,2021,4,non_life,bk_general_rw,bk,nl_other,nl_other,net_earned_premium,159209000.0,data/raw/insurer_short_statements.md,2021,Revenue account by class
+2021,2021,4,non_life,bk_general_rw,bk,nl_other,nl_other,commission,43869000.0,data/raw/insurer_short_statements.md,2021,Revenue account by class
+2021,2021,4,non_life,bk_general_rw,bk,nl_other,nl_other,claims,14427000.0,data/raw/insurer_short_statements.md,2021,Revenue account by class
+2021,2021,4,non_life,bk_general_rw,bk,nl_other,nl_other,management_expenses,69829000.0,data/raw/insurer_short_statements.md,2021,Revenue account by class
+2021,2021,4,non_life,bk_general_rw,bk,nl_other,nl_other,underwriting_result,77290000.0,data/raw/insurer_short_statements.md,2021,Revenue account by class
+2021,2021,4,non_life,bk_general_rw,bk,nl_other,nl_other,net_premium,170772000.0,data/raw/insurer_short_statements.md,2021,Revenue account by class (derived)
+2021,2021,4,non_life,bk_general_rw,bk,nl_accident,nl_accident,gross_premium,60670000.0,data/raw/insurer_short_statements.md,2021,Revenue account by class
+2021,2021,4,non_life,bk_general_rw,bk,nl_accident,nl_accident,ceded_premium,44161000.0,data/raw/insurer_short_statements.md,2021,Revenue account by class
+2021,2021,4,non_life,bk_general_rw,bk,nl_accident,nl_accident,net_earned_premium,12947000.0,data/raw/insurer_short_statements.md,2021,Revenue account by class
+2021,2021,4,non_life,bk_general_rw,bk,nl_accident,nl_accident,commission,2941000.0,data/raw/insurer_short_statements.md,2021,Revenue account by class
+2021,2021,4,non_life,bk_general_rw,bk,nl_accident,nl_accident,claims,-1962000.0,data/raw/insurer_short_statements.md,2021,Revenue account by class
+2021,2021,4,non_life,bk_general_rw,bk,nl_accident,nl_accident,management_expenses,17503000.0,data/raw/insurer_short_statements.md,2021,Revenue account by class
+2021,2021,4,non_life,bk_general_rw,bk,nl_accident,nl_accident,underwriting_result,19373000.0,data/raw/insurer_short_statements.md,2021,Revenue account by class
+2021,2021,4,non_life,bk_general_rw,bk,nl_accident,nl_accident,net_premium,16509000.0,data/raw/insurer_short_statements.md,2021,Revenue account by class (derived)
+2021,2021,4,non_life,bk_general_rw,bk,nl_marine_aviation,nl_marine_aviation,gross_premium,50116000.0,data/raw/insurer_short_statements.md,2021,Revenue account by class
+2021,2021,4,non_life,bk_general_rw,bk,nl_marine_aviation,nl_marine_aviation,ceded_premium,46444000.0,data/raw/insurer_short_statements.md,2021,Revenue account by class
+2021,2021,4,non_life,bk_general_rw,bk,nl_marine_aviation,nl_marine_aviation,net_earned_premium,5809000.0,data/raw/insurer_short_statements.md,2021,Revenue account by class
+2021,2021,4,non_life,bk_general_rw,bk,nl_marine_aviation,nl_marine_aviation,commission,2127000.0,data/raw/insurer_short_statements.md,2021,Revenue account by class
+2021,2021,4,non_life,bk_general_rw,bk,nl_marine_aviation,nl_marine_aviation,claims,3109000.0,data/raw/insurer_short_statements.md,2021,Revenue account by class
+2021,2021,4,non_life,bk_general_rw,bk,nl_marine_aviation,nl_marine_aviation,management_expenses,8150000.0,data/raw/insurer_short_statements.md,2021,Revenue account by class
+2021,2021,4,non_life,bk_general_rw,bk,nl_marine_aviation,nl_marine_aviation,underwriting_result,9021000.0,data/raw/insurer_short_statements.md,2021,Revenue account by class
+2021,2021,4,non_life,bk_general_rw,bk,nl_marine_aviation,nl_marine_aviation,net_premium,3672000.0,data/raw/insurer_short_statements.md,2021,Revenue account by class (derived)
+2021,2021,4,non_life,bk_general_rw,bk,nl_total,nl_total,gross_premium,12134415000.0,data/raw/insurer_short_statements.md,2021,Revenue account by class
+2021,2021,4,non_life,bk_general_rw,bk,nl_total,nl_total,ceded_premium,2694984000.0,data/raw/insurer_short_statements.md,2021,Revenue account by class
+2021,2021,4,non_life,bk_general_rw,bk,nl_total,nl_total,net_earned_premium,8621596000.0,data/raw/insurer_short_statements.md,2021,Revenue account by class
+2021,2021,4,non_life,bk_general_rw,bk,nl_total,nl_total,commission,853233000.0,data/raw/insurer_short_statements.md,2021,Revenue account by class
+2021,2021,4,non_life,bk_general_rw,bk,nl_total,nl_total,claims,3359442000.0,data/raw/insurer_short_statements.md,2021,Revenue account by class
+2021,2021,4,non_life,bk_general_rw,bk,nl_total,nl_total,management_expenses,2361911000.0,data/raw/insurer_short_statements.md,2021,Revenue account by class
+2021,2021,4,non_life,bk_general_rw,bk,nl_total,nl_total,underwriting_result,2614267000.0,data/raw/insurer_short_statements.md,2021,Revenue account by class
+2021,2021,4,non_life,bk_general_rw,bk,nl_total,nl_total,net_premium,9439431000.0,data/raw/insurer_short_statements.md,2021,Revenue account by class (derived)
+2022,2022,4,non_life,bk_general_rw,bk,nl_motor,nl_motor,gross_premium,6412084000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class
+2022,2022,4,non_life,bk_general_rw,bk,nl_motor,nl_motor,ceded_premium,822858000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class
+2022,2022,4,non_life,bk_general_rw,bk,nl_motor,nl_motor,net_earned_premium,6709256000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class
+2022,2022,4,non_life,bk_general_rw,bk,nl_motor,nl_motor,commission,378774000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class
+2022,2022,4,non_life,bk_general_rw,bk,nl_motor,nl_motor,claims,3086733000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class
+2022,2022,4,non_life,bk_general_rw,bk,nl_motor,nl_motor,management_expenses,1800368000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class
+2022,2022,4,non_life,bk_general_rw,bk,nl_motor,nl_motor,underwriting_result,1443381000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class
+2022,2022,4,non_life,bk_general_rw,bk,nl_motor,nl_motor,net_premium,5589226000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class (derived)
+2022,2022,4,non_life,bk_general_rw,bk,nl_property,nl_property,gross_premium,1448198000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class
+2022,2022,4,non_life,bk_general_rw,bk,nl_property,nl_property,ceded_premium,621160000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class
+2022,2022,4,non_life,bk_general_rw,bk,nl_property,nl_property,net_earned_premium,715082000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class
+2022,2022,4,non_life,bk_general_rw,bk,nl_property,nl_property,commission,197478000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class
+2022,2022,4,non_life,bk_general_rw,bk,nl_property,nl_property,claims,70374000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class
+2022,2022,4,non_life,bk_general_rw,bk,nl_property,nl_property,management_expenses,384597000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class
+2022,2022,4,non_life,bk_general_rw,bk,nl_property,nl_property,underwriting_result,308337000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class
+2022,2022,4,non_life,bk_general_rw,bk,nl_property,nl_property,net_premium,827038000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class (derived)
+2022,2022,4,non_life,bk_general_rw,bk,nl_bonds,nl_bonds,gross_premium,480152000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class
+2022,2022,4,non_life,bk_general_rw,bk,nl_bonds,nl_bonds,ceded_premium,373273000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class
+2022,2022,4,non_life,bk_general_rw,bk,nl_bonds,nl_bonds,net_earned_premium,49938000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class
+2022,2022,4,non_life,bk_general_rw,bk,nl_bonds,nl_bonds,commission,9984000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class
+2022,2022,4,non_life,bk_general_rw,bk,nl_bonds,nl_bonds,claims,-16393000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class
+2022,2022,4,non_life,bk_general_rw,bk,nl_bonds,nl_bonds,management_expenses,130035000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class
+2022,2022,4,non_life,bk_general_rw,bk,nl_bonds,nl_bonds,underwriting_result,104251000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class
+2022,2022,4,non_life,bk_general_rw,bk,nl_bonds,nl_bonds,net_premium,106879000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class (derived)
+2022,2022,4,non_life,bk_general_rw,bk,nl_engineering,nl_engineering,gross_premium,815298000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class
+2022,2022,4,non_life,bk_general_rw,bk,nl_engineering,nl_engineering,ceded_premium,523534000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class
+2022,2022,4,non_life,bk_general_rw,bk,nl_engineering,nl_engineering,net_earned_premium,276968000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class
+2022,2022,4,non_life,bk_general_rw,bk,nl_engineering,nl_engineering,commission,32485000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class
+2022,2022,4,non_life,bk_general_rw,bk,nl_engineering,nl_engineering,claims,33144000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class
+2022,2022,4,non_life,bk_general_rw,bk,nl_engineering,nl_engineering,management_expenses,255391000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class
+2022,2022,4,non_life,bk_general_rw,bk,nl_engineering,nl_engineering,underwriting_result,204750000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class
+2022,2022,4,non_life,bk_general_rw,bk,nl_engineering,nl_engineering,net_premium,291764000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class (derived)
+2022,2022,4,non_life,bk_general_rw,bk,nl_liability,nl_liability,gross_premium,271013000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class
+2022,2022,4,non_life,bk_general_rw,bk,nl_liability,nl_liability,ceded_premium,137986000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class
+2022,2022,4,non_life,bk_general_rw,bk,nl_liability,nl_liability,net_earned_premium,92875000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class
+2022,2022,4,non_life,bk_general_rw,bk,nl_liability,nl_liability,commission,15896000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class
+2022,2022,4,non_life,bk_general_rw,bk,nl_liability,nl_liability,claims,-1648000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class
+2022,2022,4,non_life,bk_general_rw,bk,nl_liability,nl_liability,management_expenses,79448000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class
+2022,2022,4,non_life,bk_general_rw,bk,nl_liability,nl_liability,underwriting_result,63695000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class
+2022,2022,4,non_life,bk_general_rw,bk,nl_liability,nl_liability,net_premium,133027000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class (derived)
+2022,2022,4,non_life,bk_general_rw,bk,nl_other,nl_other,gross_premium,16806000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class
+2022,2022,4,non_life,bk_general_rw,bk,nl_other,nl_other,ceded_premium,16350000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class
+2022,2022,4,non_life,bk_general_rw,bk,nl_other,nl_other,net_earned_premium,444000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class
+2022,2022,4,non_life,bk_general_rw,bk,nl_other,nl_other,commission,0.0,data/raw/insurer_short_statements.md,2022,Revenue account by class
+2022,2022,4,non_life,bk_general_rw,bk,nl_other,nl_other,claims,-364000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class
+2022,2022,4,non_life,bk_general_rw,bk,nl_other,nl_other,management_expenses,3908000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class
+2022,2022,4,non_life,bk_general_rw,bk,nl_other,nl_other,underwriting_result,3133000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class
+2022,2022,4,non_life,bk_general_rw,bk,nl_other,nl_other,net_premium,456000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class (derived)
+2022,2022,4,non_life,bk_general_rw,bk,nl_accident,nl_accident,gross_premium,58222000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class
+2022,2022,4,non_life,bk_general_rw,bk,nl_accident,nl_accident,ceded_premium,4078000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class
+2022,2022,4,non_life,bk_general_rw,bk,nl_accident,nl_accident,net_earned_premium,39373000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class
+2022,2022,4,non_life,bk_general_rw,bk,nl_accident,nl_accident,commission,2365000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class
+2022,2022,4,non_life,bk_general_rw,bk,nl_accident,nl_accident,claims,15065000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class
+2022,2022,4,non_life,bk_general_rw,bk,nl_accident,nl_accident,management_expenses,12903000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class
+2022,2022,4,non_life,bk_general_rw,bk,nl_accident,nl_accident,underwriting_result,10345000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class
+2022,2022,4,non_life,bk_general_rw,bk,nl_accident,nl_accident,net_premium,54144000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class (derived)
+2022,2022,4,non_life,bk_general_rw,bk,nl_marine_aviation,nl_marine_aviation,gross_premium,169757000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class
+2022,2022,4,non_life,bk_general_rw,bk,nl_marine_aviation,nl_marine_aviation,ceded_premium,132544000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class
+2022,2022,4,non_life,bk_general_rw,bk,nl_marine_aviation,nl_marine_aviation,net_earned_premium,34175000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class
+2022,2022,4,non_life,bk_general_rw,bk,nl_marine_aviation,nl_marine_aviation,commission,18187000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class
+2022,2022,4,non_life,bk_general_rw,bk,nl_marine_aviation,nl_marine_aviation,claims,10572000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class
+2022,2022,4,non_life,bk_general_rw,bk,nl_marine_aviation,nl_marine_aviation,management_expenses,24861000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class
+2022,2022,4,non_life,bk_general_rw,bk,nl_marine_aviation,nl_marine_aviation,underwriting_result,19931000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class
+2022,2022,4,non_life,bk_general_rw,bk,nl_marine_aviation,nl_marine_aviation,net_premium,37213000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class (derived)
+2022,2022,4,non_life,bk_general_rw,bk,nl_agriculture,nl_agriculture,gross_premium,1241731000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class
+2022,2022,4,non_life,bk_general_rw,bk,nl_agriculture,nl_agriculture,ceded_premium,969387000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class
+2022,2022,4,non_life,bk_general_rw,bk,nl_agriculture,nl_agriculture,net_earned_premium,234348000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class
+2022,2022,4,non_life,bk_general_rw,bk,nl_agriculture,nl_agriculture,commission,152470000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class
+2022,2022,4,non_life,bk_general_rw,bk,nl_agriculture,nl_agriculture,claims,50110000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class
+2022,2022,4,non_life,bk_general_rw,bk,nl_agriculture,nl_agriculture,management_expenses,164736000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class
+2022,2022,4,non_life,bk_general_rw,bk,nl_agriculture,nl_agriculture,underwriting_result,132071000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class
+2022,2022,4,non_life,bk_general_rw,bk,nl_agriculture,nl_agriculture,net_premium,272344000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class (derived)
+2022,2022,4,non_life,bk_general_rw,bk,nl_aviation,nl_aviation,gross_premium,143862000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class
+2022,2022,4,non_life,bk_general_rw,bk,nl_aviation,nl_aviation,ceded_premium,143701000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class
+2022,2022,4,non_life,bk_general_rw,bk,nl_aviation,nl_aviation,net_earned_premium,161000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class
+2022,2022,4,non_life,bk_general_rw,bk,nl_aviation,nl_aviation,commission,0.0,data/raw/insurer_short_statements.md,2022,Revenue account by class
+2022,2022,4,non_life,bk_general_rw,bk,nl_aviation,nl_aviation,claims,52000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class
+2022,2022,4,non_life,bk_general_rw,bk,nl_aviation,nl_aviation,management_expenses,4267000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class
+2022,2022,4,non_life,bk_general_rw,bk,nl_aviation,nl_aviation,underwriting_result,3421000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class
+2022,2022,4,non_life,bk_general_rw,bk,nl_aviation,nl_aviation,net_premium,161000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class (derived)
+2022,2022,4,non_life,bk_general_rw,bk,nl_total,nl_total,gross_premium,11057122000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class
+2022,2022,4,non_life,bk_general_rw,bk,nl_total,nl_total,ceded_premium,3744871000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class
+2022,2022,4,non_life,bk_general_rw,bk,nl_total,nl_total,net_earned_premium,8152620000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class
+2022,2022,4,non_life,bk_general_rw,bk,nl_total,nl_total,commission,807638000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class
+2022,2022,4,non_life,bk_general_rw,bk,nl_total,nl_total,claims,3247645000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class
+2022,2022,4,non_life,bk_general_rw,bk,nl_total,nl_total,management_expenses,2860513000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class
+2022,2022,4,non_life,bk_general_rw,bk,nl_total,nl_total,underwriting_result,2293315000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class
+2022,2022,4,non_life,bk_general_rw,bk,nl_total,nl_total,net_premium,7312251000.0,data/raw/insurer_short_statements.md,2022,Revenue account by class (derived)
+2021,2020,4,non_life,bk_general_rw,bk,gross_premium,nl_total,gross_premium,9153316000.0,data/raw/insurer_short_statements.md,2021,Statement of comprehensive income
+2021,2020,4,non_life,bk_general_rw,bk,ceded_premium,nl_total,ceded_premium,1647235000.0,data/raw/insurer_short_statements.md,2021,Statement of comprehensive income
+2021,2020,4,non_life,bk_general_rw,bk,net_premium,nl_total,net_premium,7506081000.0,data/raw/insurer_short_statements.md,2021,Statement of comprehensive income
+2021,2020,4,non_life,bk_general_rw,bk,net_earned_premium,nl_total,net_earned_premium,6783752000.0,data/raw/insurer_short_statements.md,2021,Statement of comprehensive income
+2021,2020,4,non_life,bk_general_rw,bk,commission,nl_total,commission,512051000.0,data/raw/insurer_short_statements.md,2021,Statement of comprehensive income
+2021,2020,4,non_life,bk_general_rw,bk,claims,nl_total,claims,2982621000.0,data/raw/insurer_short_statements.md,2021,Statement of comprehensive income
+2021,2020,4,non_life,bk_general_rw,bk,management_expenses,nl_total,management_expenses,1850173000.0,data/raw/insurer_short_statements.md,2021,Statement of comprehensive income
+2021,2020,4,non_life,bk_general_rw,bk,underwriting_result,nl_total,underwriting_result,1544614000.0,data/raw/insurer_short_statements.md,2021,Statement of comprehensive income
+2021,2020,4,non_life,bk_general_rw,bk,investment_income,nl_total,investment_income,912163000.0,data/raw/insurer_short_statements.md,2021,Statement of comprehensive income
+2021,2020,4,non_life,bk_general_rw,bk,profit_before_tax,nl_total,profit_before_tax,2532793000.0,data/raw/insurer_short_statements.md,2021,Statement of comprehensive income
+2021,2020,4,non_life,bk_general_rw,bk,profit_after_tax,nl_total,profit_after_tax,1735380000.0,data/raw/insurer_short_statements.md,2021,Statement of comprehensive income
+2021,2020,4,non_life,bk_general_rw,bk,total_assets,nl_total,total_assets,15429120000.0,data/raw/insurer_short_statements.md,2021,Statement of comprehensive income
+2021,2021,4,non_life,bk_general_rw,bk,investment_income,nl_total,investment_income,1244482000.0,data/raw/insurer_short_statements.md,2021,Statement of comprehensive income
+2021,2021,4,non_life,bk_general_rw,bk,profit_before_tax,nl_total,profit_before_tax,3940692000.0,data/raw/insurer_short_statements.md,2021,Statement of comprehensive income
+2021,2021,4,non_life,bk_general_rw,bk,profit_after_tax,nl_total,profit_after_tax,2740456000.0,data/raw/insurer_short_statements.md,2021,Statement of comprehensive income
+2021,2021,4,non_life,bk_general_rw,bk,total_assets,nl_total,total_assets,21673262000.0,data/raw/insurer_short_statements.md,2021,Statement of comprehensive income

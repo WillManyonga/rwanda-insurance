@@ -1,0 +1,10 @@
+order,pattern,company_id,valid_from,valid_to,notes
+10,^SANLAMALLIANZ LIFE RW$,sanlamallianz_life_rw,,,ids are resolved in tools/build_figures.py
+20,^SONARWA LIFE RW$,sonarwa_life_rw,,,ids are resolved in tools/build_figures.py
+30,^PRIME LIFE RW$,prime_life_rw,,,ids are resolved in tools/build_figures.py
+40,^SANLAMALLIANZ GENERAL RW$,sanlamallianz_general_rw,,,ids are resolved in tools/build_figures.py
+50,^PRIME GENERAL RW$,prime_general_rw,,,ids are resolved in tools/build_figures.py
+60,^RADIANT GENERAL RW$,radiant_general_rw,,,ids are resolved in tools/build_figures.py
+70,^OLDMUTUAL GENERAL RW$,oldmutual_general_rw,,,ids are resolved in tools/build_figures.py
+80,^BK GENERAL RW$,bk_general_rw,,,ids are resolved in tools/build_figures.py
+90,^MAYFAIR GENERAL RW$,mayfair_general_rw,,,ids are resolved in tools/build_figures.py
