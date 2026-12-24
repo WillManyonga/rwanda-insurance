@@ -4,6 +4,8 @@ Rwanda's life and non-life insurance market, from the National Bank of Rwanda (B
 
 **Explorer:** https://claude.ai/artifact/APu2brY3nfRyNGD6Es4EQQ
 
+**Country profile:** [COUNTRY_PROFILE.md](COUNTRY_PROFILE.md) has the main indicators, premium by class and every insurer's premium for the latest two years, in local currency and US dollars. The explorer's Country profile page shows the same for every year, and `data/processed/country_profile.csv` holds the table. Rebuild with `python tools/country_profile.py`.
+
 ## What is here
 
 BNR's financial stability statements give market premium, claims, expenses and profit for private and public insurers, and premium, net earned premium and claims by product, including credit life and term life. Nine insurers' own accounts add company figures; SanlamAllianz Life's accounts split revenue and claims into ordinary, credit and group life.
